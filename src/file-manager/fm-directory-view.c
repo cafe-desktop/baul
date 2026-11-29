@@ -6527,6 +6527,22 @@ action_rename_select_all_callback (CtkAction *action G_GNUC_UNUSED,
 	real_action_rename (FM_DIRECTORY_VIEW (callback_data), TRUE);
 }
 
+/**
+ * fm_directory_view_start_renaming_selected_file:
+ * @view: an #FMDirectoryView
+ *
+ * Starts the inline renaming of the first selected file of @view, the
+ * same way the "Rename" action (F2) does.  Nothing happens when the
+ * selection is empty.
+ **/
+void
+fm_directory_view_start_renaming_selected_file (FMDirectoryView *view)
+{
+	g_return_if_fail (FM_IS_DIRECTORY_VIEW (view));
+
+	real_action_rename (view, FALSE);
+}
+
 static void
 file_mount_callback (BaulFile *file G_GNUC_UNUSED,
 		     GFile    *result_location G_GNUC_UNUSED,
