@@ -6502,12 +6502,16 @@ real_action_rename (FMDirectoryView *view,
 
 		file = BAUL_FILE (selection->data);
 
-		if (!select_all) {
-			/* directories don't have a file extension, so
-			 * they are always pre-selected as a whole */
-			select_all = baul_file_is_directory (file);
+		/* the rename starts only when the view can rename the file,
+		 * whatever action or caller starts it */
+		if (fm_directory_view_can_rename_file (view, file)) {
+			if (!select_all) {
+				/* directories don't have a file extension, so
+				 * they are always pre-selected as a whole */
+				select_all = baul_file_is_directory (file);
+			}
+			EEL_CALL_METHOD (FM_DIRECTORY_VIEW_CLASS, view, start_renaming_file, (view, file, select_all));
 		}
-		EEL_CALL_METHOD (FM_DIRECTORY_VIEW_CLASS, view, start_renaming_file, (view, file, select_all));
 	}
 
 	baul_file_list_free (selection);
@@ -6533,7 +6537,7 @@ action_rename_select_all_callback (CtkAction *action G_GNUC_UNUSED,
  *
  * Starts the inline renaming of the first selected file of @view, the
  * same way the "Rename" action (F2) does.  Nothing happens when the
- * selection is empty.
+ * selection is empty or the file cannot be renamed.
  **/
 void
 fm_directory_view_start_renaming_selected_file (FMDirectoryView *view)
