@@ -278,6 +278,7 @@ enum
     ICON_REMOVED,
     CLEARED,
     START_INTERACTIVE_SEARCH,
+    RENAME_SELECT_ALL,
     LAST_SIGNAL
 };
 
@@ -5703,16 +5704,24 @@ baul_icon_container_search_key_press_event (CtkWidget *widget,
         return TRUE;
     }
 
-    /* F2: close the search and start renaming the selected item, with
-     * its basename pre-selected (eel_filename_get_rename_region()), the
-     * same region the Rename accelerator (F2) of the file manager
-     * pre-selects for files.  The search popup owns the keyboard while
-     * it is mapped, so the accelerator never sees the key press. */
+    /* F2: close the search and start renaming the selected item,
+     * pre-selecting the same part of the name the Rename accelerator
+     * (F2) pre-selects.  The search popup owns the keyboard while it
+     * is mapped, so the accelerator never sees the key press, and the
+     * container only sees file names, so the view is asked which part
+     * of the name the rename pre-selects. */
     if (event->keyval == CDK_KEY_F2 &&
             (event->state & ctk_accelerator_get_default_mod_mask ()) == 0)
     {
+        gboolean select_all;
+
         baul_icon_container_search_dialog_hide (widget, container);
-        baul_icon_container_start_renaming_selected_item (container, FALSE);
+
+        /* directories don't have a file extension, so
+         * they are always pre-selected as a whole */
+        select_all = FALSE;
+        g_signal_emit (container, signals[RENAME_SELECT_ALL], 0, &select_all);
+        baul_icon_container_start_renaming_selected_item (container, select_all);
         return TRUE;
     }
 
@@ -6675,6 +6684,15 @@ baul_icon_container_class_init (BaulIconContainerClass *class)
                         G_SIGNAL_RUN_LAST | G_SIGNAL_ACTION,
                         G_STRUCT_OFFSET (BaulIconContainerClass,
                                          start_interactive_search),
+                        NULL, NULL,
+                        baul_marshal_BOOLEAN__VOID,
+                        G_TYPE_BOOLEAN, 0);
+    signals[RENAME_SELECT_ALL]
+        = g_signal_new ("rename_select_all",
+                        G_TYPE_FROM_CLASS (class),
+                        G_SIGNAL_RUN_LAST,
+                        G_STRUCT_OFFSET (BaulIconContainerClass,
+                                         rename_select_all),
                         NULL, NULL,
                         baul_marshal_BOOLEAN__VOID,
                         G_TYPE_BOOLEAN, 0);

@@ -239,6 +239,7 @@ typedef struct
             BaulIconData *data);
     void         (* cleared)                  (BaulIconContainer *container);
     gboolean     (* start_interactive_search) (BaulIconContainer *container);
+    gboolean     (* rename_select_all)        (BaulIconContainer *container);
 } BaulIconContainerClass;
 
 /* CtkObject */
