@@ -1968,12 +1968,14 @@ construct_gfile_list (const GList * urilist, GFile * parent)
   GList *file_list = NULL;
   GFile *file = NULL;
 
+  /* Prepend is constant time per element and the creation order
+   * is restored once before returning. */
   for (l = urilist; l != NULL; l = l->next) {
     file = g_file_get_child (parent, l->data);
-    file_list = g_list_append (file_list, file);
+    file_list = g_list_prepend (file_list, file);
   }
 
-  return file_list;
+  return g_list_reverse (file_list);
 }
 
 /** ---------------------------------------------------------------- */
@@ -1997,12 +1999,14 @@ uri_list_to_gfile_list (GList * urilist)
   GList *file_list = NULL;
   GFile *file = NULL;
 
+  /* Prepend is constant time per element and the creation order
+   * is restored once before returning. */
   for (l = urilist; l != NULL; l = l->next) {
     file = g_file_new_for_uri (l->data);
-    file_list = g_list_append (file_list, file);
+    file_list = g_list_prepend (file_list, file);
   }
 
-  return file_list;
+  return g_list_reverse (file_list);
 }
 
 /** ---------------------------------------------------------------- */
