@@ -279,6 +279,7 @@ enum
     CLEARED,
     START_INTERACTIVE_SEARCH,
     RENAME_SELECT_ALL,
+    CAN_RENAME_SELECTED,
     LAST_SIGNAL
 };
 
@@ -5709,11 +5710,13 @@ baul_icon_container_search_key_press_event (CtkWidget *widget,
      * (F2) pre-selects.  The search popup owns the keyboard while it
      * is mapped, so the accelerator never sees the key press, and the
      * container only sees file names, so the view is asked which part
-     * of the name the rename pre-selects. */
+     * of the name the rename pre-selects, and whether the rename can
+     * start at all. */
     if (event->keyval == CDK_KEY_F2 &&
             (event->state & ctk_accelerator_get_default_mod_mask ()) == 0)
     {
         gboolean select_all;
+        gboolean can_rename;
 
         baul_icon_container_search_dialog_hide (widget, container);
 
@@ -5721,7 +5724,12 @@ baul_icon_container_search_key_press_event (CtkWidget *widget,
          * they are always pre-selected as a whole */
         select_all = FALSE;
         g_signal_emit (container, signals[RENAME_SELECT_ALL], 0, &select_all);
-        baul_icon_container_start_renaming_selected_item (container, select_all);
+        can_rename = FALSE;
+        g_signal_emit (container, signals[CAN_RENAME_SELECTED], 0, &can_rename);
+        if (can_rename)
+        {
+            baul_icon_container_start_renaming_selected_item (container, select_all);
+        }
         return TRUE;
     }
 
@@ -6693,6 +6701,15 @@ baul_icon_container_class_init (BaulIconContainerClass *class)
                         G_SIGNAL_RUN_LAST,
                         G_STRUCT_OFFSET (BaulIconContainerClass,
                                          rename_select_all),
+                        NULL, NULL,
+                        baul_marshal_BOOLEAN__VOID,
+                        G_TYPE_BOOLEAN, 0);
+    signals[CAN_RENAME_SELECTED]
+        = g_signal_new ("can_rename_selected",
+                        G_TYPE_FROM_CLASS (class),
+                        G_SIGNAL_RUN_LAST,
+                        G_STRUCT_OFFSET (BaulIconContainerClass,
+                                         can_rename_selected),
                         NULL, NULL,
                         baul_marshal_BOOLEAN__VOID,
                         G_TYPE_BOOLEAN, 0);

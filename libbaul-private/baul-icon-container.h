@@ -240,6 +240,7 @@ typedef struct
     void         (* cleared)                  (BaulIconContainer *container);
     gboolean     (* start_interactive_search) (BaulIconContainer *container);
     gboolean     (* rename_select_all)        (BaulIconContainer *container);
+    gboolean     (* can_rename_selected)      (BaulIconContainer *container);
 } BaulIconContainerClass;
 
 /* CtkObject */

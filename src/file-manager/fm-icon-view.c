@@ -2455,6 +2455,25 @@ rename_select_all_callback (BaulIconContainer *container G_GNUC_UNUSED,
     return select_all;
 }
 
+static gboolean
+can_rename_selected_callback (BaulIconContainer *container G_GNUC_UNUSED,
+                              gpointer           callback_data)
+{
+    FMDirectoryView *directory_view;
+    GList *selection;
+    gboolean can_rename;
+
+    directory_view = FM_DIRECTORY_VIEW (callback_data);
+    selection = fm_directory_view_get_selection (directory_view);
+
+    can_rename = selection != NULL
+                 && FM_DIRECTORY_VIEW_GET_CLASS (directory_view)->can_rename_file (directory_view,
+                                                                                   BAUL_FILE (selection->data));
+    baul_file_list_free (selection);
+
+    return can_rename;
+}
+
 int
 fm_icon_view_compare_files (FMIconView   *icon_view,
                             BaulFile *a,
@@ -3114,6 +3133,8 @@ create_icon_container (FMIconView *icon_view)
                              G_CALLBACK (renaming_icon_callback), icon_view, 0);
     g_signal_connect_object (icon_container, "rename_select_all",
                              G_CALLBACK (rename_select_all_callback), icon_view, 0);
+    g_signal_connect_object (icon_container, "can_rename_selected",
+                             G_CALLBACK (can_rename_selected_callback), icon_view, 0);
     g_signal_connect_object (icon_container, "icon_stretch_started",
                              G_CALLBACK (fm_directory_view_update_menus), icon_view,
                              G_CONNECT_SWAPPED);
