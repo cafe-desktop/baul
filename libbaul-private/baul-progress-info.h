@@ -50,9 +50,7 @@ GType baul_progress_info_get_type (void) G_GNUC_CONST;
    All methods are threadsafe.
  */
 
-BaulProgressInfo *baul_progress_info_new (gboolean should_start, gboolean can_pause);
-void baul_progress_info_get_ready (BaulProgressInfo *info);
-void baul_progress_info_disable_pause (BaulProgressInfo *info);
+BaulProgressInfo *baul_progress_info_new (void);
 
 GList *       baul_get_all_progress_info (void);
 

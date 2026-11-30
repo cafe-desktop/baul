@@ -947,12 +947,11 @@ f (const char *format, ...) {
 	return res;
 }
 
-#define op_job_new(__type, parent_window, should_start, can_pause) ((__type *)(init_common (sizeof(__type), parent_window, should_start, can_pause)))
+#define op_job_new(__type, parent_window) ((__type *)(init_common (sizeof(__type), parent_window)))
 
 static gpointer
 init_common (gsize job_size,
-	     CtkWindow *parent_window,
-	     gboolean should_start, gboolean can_pause)
+	     CtkWindow *parent_window)
 {
 	CommonJob *common;
 
@@ -970,7 +969,7 @@ init_common (gsize job_size,
 		common->parent_window = parent_window;
 		eel_add_weak_pointer (&common->parent_window);
 	}
-	common->progress = baul_progress_info_new (should_start, can_pause);
+	common->progress = baul_progress_info_new ();
 	common->cancellable = baul_progress_info_get_cancellable (common->progress);
 	common->time = g_timer_new ();
 	common->inhibit_cookie = -1;
@@ -1888,8 +1887,6 @@ trash_files (CommonJob *job, GList *files, int *files_skipped)
 	for (l = files;
 	     l != NULL && !job_aborted (job);
 	     l = l->next) {
-        baul_progress_info_get_ready (job->progress);
-
 		file = l->data;
 
 		error = NULL;
@@ -2085,7 +2082,7 @@ trash_or_delete_internal (GList                  *files,
 
 	/* TODO: special case desktop icon link files ... */
 
-	job = op_job_new (DeleteJob, parent_window, TRUE, FALSE);
+	job = op_job_new (DeleteJob, parent_window);
 	job->files = g_list_copy_deep (files, (GCopyFunc) g_object_ref, NULL);
 	job->try_trash = try_trash;
 	job->user_cancel = FALSE;
@@ -2401,7 +2398,7 @@ baul_file_operations_unmount_mount_full (CtkWindow                      *parent_
 		if (response == CTK_RESPONSE_ACCEPT) {
 			EmptyTrashJob *job;
 
-			job = op_job_new (EmptyTrashJob, parent_window, TRUE, FALSE);
+			job = op_job_new (EmptyTrashJob, parent_window);
 			job->should_confirm = FALSE;
 			job->trash_dirs = get_trash_dirs_for_mount (mount);
 			job->done_callback = (BaulOpCallback)do_unmount;
@@ -3445,8 +3442,7 @@ static void copy_move_file (CopyMoveJob *job,
 			    CdkPoint *point,
 			    gboolean overwrite,
 			    gboolean *skipped_file,
-			    gboolean readonly_source_fs,
-			    gboolean last_item);
+			    gboolean readonly_source_fs);
 
 typedef enum {
 	CREATE_DEST_DIR_RETRY,
@@ -3559,10 +3555,9 @@ copy_move_directory (CopyMoveJob *copy_job,
 		     TransferInfo *transfer_info,
 		     GHashTable *debuting_files,
 		     gboolean *skipped_file,
-		     gboolean readonly_source_fs,
-		     gboolean last_item_above)
+		     gboolean readonly_source_fs)
 {
-	GFileInfo *info, *nextinfo;
+	GFileInfo *info;
 	GError *error;
 	GFile *src_file;
 	GFileEnumerator *enumerator;
@@ -3573,7 +3568,6 @@ copy_move_directory (CopyMoveJob *copy_job,
 	gboolean local_skipped_file;
 	CommonJob *job;
 	GFileCopyFlags flags;
-	gboolean last_item;
 
 	job = (CommonJob *)copy_job;
 
@@ -3615,25 +3609,16 @@ copy_move_directory (CopyMoveJob *copy_job,
 	if (enumerator) {
 		error = NULL;
 
-		nextinfo = g_file_enumerator_next_file (enumerator, job->cancellable, skip_error?NULL:&error);
 		while (!job_aborted (job) &&
-		       (info = nextinfo) != NULL) {
-			baul_progress_info_get_ready (job->progress);
-
-			nextinfo = g_file_enumerator_next_file (enumerator, job->cancellable, skip_error?NULL:&error);
+		       (info = g_file_enumerator_next_file (enumerator, job->cancellable, skip_error?NULL:&error)) != NULL) {
 			src_file = g_file_get_child (src,
 						     g_file_info_get_name (info));
-
-			last_item = (last_item_above) && (!nextinfo);
 			copy_move_file (copy_job, src_file, *dest, same_fs, FALSE, &dest_fs_type,
 					source_info, transfer_info, NULL, NULL, FALSE, &local_skipped_file,
-					readonly_source_fs, last_item);
+					readonly_source_fs);
 			g_object_unref (src_file);
 			g_object_unref (info);
 		}
-		if (nextinfo)
-			g_object_unref (nextinfo);
-
 		g_file_enumerator_close (enumerator, job->cancellable, NULL);
 		g_object_unref (enumerator);
 
@@ -4138,8 +4123,7 @@ copy_move_file (CopyMoveJob *copy_job,
 		CdkPoint *position,
 		gboolean overwrite,
 		gboolean *skipped_file,
-		gboolean readonly_source_fs,
-		gboolean last_item)
+		gboolean readonly_source_fs)
 {
 	GFile *dest, *new_dest;
 	GError *error;
@@ -4245,6 +4229,7 @@ copy_move_file (CopyMoveJob *copy_job,
 
 
  retry:
+
 	error = NULL;
 	flags = G_FILE_COPY_NOFOLLOW_SYMLINKS;
 	if (overwrite) {
@@ -4258,10 +4243,6 @@ copy_move_file (CopyMoveJob *copy_job,
 	pdata.last_size = 0;
 	pdata.source_info = source_info;
 	pdata.transfer_info = transfer_info;
-
-	if (!is_dir(src) && last_item)
-		/* this is the last file for this operation, cannot pause anymore */
-		baul_progress_info_disable_pause (job->progress);
 
 	if (copy_job->is_move) {
 		res = g_file_move (src, dest,
@@ -4491,8 +4472,7 @@ copy_move_file (CopyMoveJob *copy_job,
 					  would_recurse, dest_fs_type,
 					  source_info, transfer_info,
 					  debuting_files, skipped_file,
-					  readonly_source_fs,
-					  last_item)) {
+					  readonly_source_fs)) {
 			/* destination changed, since it was an invalid file name */
 			g_assert (*dest_fs_type != NULL);
 			handled_invalid_filename = TRUE;
@@ -4586,8 +4566,6 @@ copy_files (CopyMoveJob *job,
 	for (l = job->files;
 	     l != NULL && !job_aborted (common);
 	     l = l->next) {
-		baul_progress_info_get_ready (common->progress);
-
 		src = l->data;
 
 		if (i < job->n_icon_positions) {
@@ -4610,15 +4588,13 @@ copy_files (CopyMoveJob *job,
 		}
 		if (dest) {
 			skipped_file = FALSE;
-
 			copy_move_file (job, src, dest,
 					same_fs, unique_names,
 					&dest_fs_type,
 					source_info, transfer_info,
 					job->debuting_files,
 					point, FALSE, &skipped_file,
-					readonly_source_fs,
-					!l->next);
+					readonly_source_fs);
 			g_object_unref (dest);
 		}
 		i++;
@@ -4718,24 +4694,6 @@ copy_job (GIOSchedulerJob *io_job,
 	return FALSE;
 }
 
-static gboolean
-contains_multiple_items (GList *files)
-{
-	GFile *first;
-
-	if (g_list_length (files) > 1) {
-		return TRUE;
-	} else {
-		if (files) {
-			first = files->data;
-			if (is_dir (first))
-				return TRUE;
-		}
-	}
-
-	return FALSE;
-}
-
 void
 baul_file_operations_copy (GList *files,
 			       GArray *relative_item_points,
@@ -4746,7 +4704,7 @@ baul_file_operations_copy (GList *files,
 {
 	CopyMoveJob *job;
 
-	job = op_job_new (CopyMoveJob, parent_window, FALSE,  contains_multiple_items (files));
+	job = op_job_new (CopyMoveJob, parent_window);
 	job->desktop_location = baul_get_desktop_location ();
 	job->done_callback = done_callback;
 	job->done_callback_data = done_callback_data;
@@ -4906,7 +4864,6 @@ move_file_prepare (CopyMoveJob *move_job,
 	}
 
  retry:
-    baul_progress_info_get_ready (job->progress);
 
 	flags = G_FILE_COPY_NOFOLLOW_SYMLINKS | G_FILE_COPY_NO_FALLBACK_FOR_MOVE;
 	if (overwrite) {
@@ -5072,7 +5029,6 @@ move_files_prepare (CopyMoveJob *job,
 	CommonJob *common;
 	GList *l;
 	gboolean same_fs;
-	gboolean last_item;
 	int i;
 	CdkPoint *point;
 	int total, left;
@@ -5082,7 +5038,6 @@ move_files_prepare (CopyMoveJob *job,
 
 	total = left = g_list_length (job->files);
 
-	baul_progress_info_get_ready (common->progress);
 	report_move_progress (job, total, left);
 
 	i = 0;
@@ -5090,11 +5045,6 @@ move_files_prepare (CopyMoveJob *job,
 	     l != NULL && !job_aborted (common);
 	     l = l->next) {
 		src = l->data;
-
-		last_item = (!l->next) && (!is_dir(src)) && (!(*fallbacks));
-		if (last_item)
-			/* this is the last file and there are no fallbacks to process, cannot pause anymore */
-			baul_progress_info_disable_pause (common->progress);
 
 		if (i < job->n_icon_positions) {
 			point = &job->icon_positions[i];
@@ -5148,8 +5098,6 @@ move_files (CopyMoveJob *job,
 	for (l = fallbacks;
 	     l != NULL && !job_aborted (common);
 	     l = l->next) {
-		baul_progress_info_get_ready (common->progress);
-
 		fallback = l->data;
 		src = fallback->file;
 
@@ -5171,8 +5119,7 @@ move_files (CopyMoveJob *job,
 				same_fs, FALSE, dest_fs_type,
 				source_info, transfer_info,
 				job->debuting_files,
-				point, fallback->overwrite, &skipped_file, FALSE,
-				!l->next);
+				point, fallback->overwrite, &skipped_file, FALSE);
 		i++;
 	}
 }
@@ -5291,7 +5238,7 @@ baul_file_operations_move (GList *files,
 {
 	CopyMoveJob *job;
 
-	job = op_job_new (CopyMoveJob, parent_window, FALSE,  contains_multiple_items (files));
+	job = op_job_new (CopyMoveJob, parent_window);
 	job->is_move = TRUE;
 	job->done_callback = done_callback;
 	job->done_callback_data = done_callback_data;
@@ -5571,8 +5518,6 @@ link_job (GIOSchedulerJob *io_job,
 	for (l = job->files;
 	     l != NULL && !job_aborted (common);
 	     l = l->next) {
-        baul_progress_info_get_ready (common->progress);
-
 		src = l->data;
 
 		if (i < job->n_icon_positions) {
@@ -5611,7 +5556,7 @@ baul_file_operations_link (GList *files,
 {
 	CopyMoveJob *job;
 
-	job = op_job_new (CopyMoveJob, parent_window, TRUE, FALSE);
+	job = op_job_new (CopyMoveJob, parent_window);
 	job->done_callback = done_callback;
 	job->done_callback_data = done_callback_data;
 	job->files = g_list_copy_deep (files, (GCopyFunc) g_object_ref, NULL);
@@ -5652,7 +5597,7 @@ baul_file_operations_duplicate (GList *files,
 {
 	CopyMoveJob *job;
 
-	job = op_job_new (CopyMoveJob, parent_window, FALSE, contains_multiple_items (files));
+	job = op_job_new (CopyMoveJob, parent_window);
 	job->done_callback = done_callback;
 	job->done_callback_data = done_callback_data;
 	job->files = g_list_copy_deep (files, (GCopyFunc) g_object_ref, NULL);
@@ -5714,8 +5659,6 @@ set_permissions_file (SetPermissionsJob *job,
 	common = (CommonJob *)job;
 
 	baul_progress_info_pulse_progress (common->progress);
-
-	baul_progress_info_get_ready (common->progress);
 
 	free_info = FALSE;
 	if (info == NULL) {
@@ -5825,7 +5768,7 @@ baul_file_set_permissions_recursive (const char *directory,
 {
 	SetPermissionsJob *job;
 
-	job = op_job_new (SetPermissionsJob, NULL, TRUE, FALSE);
+	job = op_job_new (SetPermissionsJob, NULL);
 	job->file = g_file_new_for_uri (directory);
 	job->file_permissions = file_permissions;
 	job->file_mask = file_mask;
@@ -6083,7 +6026,6 @@ create_job (GIOSchedulerJob *io_job,
 	count = 1;
 
  retry:
-    baul_progress_info_get_ready (common->progress);
 
 	error = NULL;
 	if (job->make_dir) {
@@ -6295,7 +6237,7 @@ baul_file_operations_new_folder (CtkWidget *parent_view,
 		parent_window = (CtkWindow *)ctk_widget_get_ancestor (parent_view, CTK_TYPE_WINDOW);
 	}
 
-	job = op_job_new (CreateJob, parent_window, TRUE, FALSE);
+	job = op_job_new (CreateJob, parent_window);
 	job->done_callback = done_callback;
 	job->done_callback_data = done_callback_data;
 	job->dest_dir = g_file_new_for_uri (parent_dir);
@@ -6335,7 +6277,7 @@ baul_file_operations_new_file_from_template (CtkWidget *parent_view,
 		parent_window = (CtkWindow *)ctk_widget_get_ancestor (parent_view, CTK_TYPE_WINDOW);
 	}
 
-	job = op_job_new (CreateJob, parent_window, TRUE, FALSE);
+	job = op_job_new (CreateJob, parent_window);
 	job->done_callback = done_callback;
 	job->done_callback_data = done_callback_data;
 	job->dest_dir = g_file_new_for_uri (parent_dir);
@@ -6380,7 +6322,7 @@ baul_file_operations_new_file (CtkWidget *parent_view,
 		parent_window = (CtkWindow *)ctk_widget_get_ancestor (parent_view, CTK_TYPE_WINDOW);
 	}
 
-	job = op_job_new (CreateJob, parent_window, TRUE, FALSE);
+	job = op_job_new (CreateJob, parent_window);
 	job->done_callback = done_callback;
 	job->done_callback_data = done_callback_data;
 	job->dest_dir = g_file_new_for_uri (parent_dir);
@@ -6413,7 +6355,6 @@ delete_trash_file (CommonJob *job,
 		   gboolean del_file,
 		   gboolean del_children)
 {
-	baul_progress_info_get_ready (job->progress);
 
 	if (job_aborted (job)) {
 		return;
@@ -6517,7 +6458,7 @@ baul_file_operations_empty_trash (CtkWidget *parent_view)
 		parent_window = (CtkWindow *)ctk_widget_get_ancestor (parent_view, CTK_TYPE_WINDOW);
 	}
 
-	job = op_job_new (EmptyTrashJob, parent_window, TRUE, FALSE);
+	job = op_job_new (EmptyTrashJob, parent_window);
 	job->trash_dirs = g_list_prepend (job->trash_dirs,
 					  g_file_new_for_uri ("trash:"));
 	job->should_confirm = TRUE;
@@ -6562,8 +6503,6 @@ mark_desktop_file_trusted (CommonJob *common,
 	GFileInfo *info;
 
  retry:
-    baul_progress_info_get_ready (common->progress);
-
 	error = NULL;
 	if (!g_file_load_contents (file,
 				  cancellable,
@@ -6743,7 +6682,7 @@ baul_file_mark_desktop_file_trusted (GFile *file,
 {
 	MarkTrustedJob *job;
 
-	job = op_job_new (MarkTrustedJob, parent_window, TRUE, FALSE);
+	job = op_job_new (MarkTrustedJob, parent_window);
 	job->file = g_object_ref (file);
 	job->interactive = interactive;
 	job->done_callback = done_callback;
