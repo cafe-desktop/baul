@@ -820,11 +820,12 @@ baul_undostack_manager_trash_has_emptied (BaulUndoStackManager *
     action = (BaulUndoStackActionData *) l->data;
 
     if (action->trashed) {
-      GList *keys;
+      GHashTableIter iter;
+      gpointer key;
 
-      for (keys = g_hash_table_get_keys (action->trashed);
-           keys != NULL; keys = keys->next)
-        g_hash_table_add (trash_uris, g_strdup (keys->data));
+      g_hash_table_iter_init (&iter, action->trashed);
+      while (g_hash_table_iter_next (&iter, &key, NULL))
+        g_hash_table_add (trash_uris, g_strdup (key));
     }
   }
 
