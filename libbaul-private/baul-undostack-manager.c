@@ -792,45 +792,6 @@ baul_undostack_manager_add_action (BaulUndoStackManager * manager,
   do_menu_update (manager);
 }
 
-static GList *
-get_all_trashed_items (GQueue *stack)
-{
-  BaulUndoStackActionData *action = NULL;
-  GList *trash = NULL;
-  GList *l;
-  GQueue *tmp_stack = g_queue_copy(stack);
-
-  while ((action = (BaulUndoStackActionData *) g_queue_pop_tail (tmp_stack)) != NULL)
-    if (action->trashed)
-        for (l = g_hash_table_get_keys (action->trashed); l != NULL; l=l->next) {
-                trash = g_list_append(trash, l->data);
-        }
-
-  g_queue_free (tmp_stack);
-  return (trash);
-}
-
-static gboolean
-is_destination_uri_action_partof_trashed(GList *trash, GList *g)
-{
-    GList *l;
-    char *uri;
-
-    for (l = trash; l != NULL; l=l->next) {
-        for (; g != NULL; g=g->next) {
-            //printf ("destinations: %s\n", g_file_get_uri(l->data));
-            uri = g_file_get_uri(g->data);
-            if (!strcmp (uri, l->data)) {
-               //printf ("GG %s\nZZ %s\n", uri, l->data);
-               g_free (uri);
-               return TRUE;
-            }
-            g_free (uri);
-        }
-    }
-
-    return FALSE;
-}
 /** ****************************************************************
  * Callback after emptying the trash
  ** ****************************************************************/
@@ -839,35 +800,66 @@ baul_undostack_manager_trash_has_emptied (BaulUndoStackManager *
     manager)
 {
   BaulUndoStackManagerPrivate *priv = manager->priv;
+  BaulUndoStackActionData *action = NULL;
+  GHashTable *trash_uris;
+  GList *l;
+  GList *d;
+  GList *next;
 
   /* Clear actions from the oldest to the newest move to trash */
 
   g_mutex_lock (&priv->mutex);
 
   clear_redo_actions (priv);
-  BaulUndoStackActionData *action = NULL;
 
-  GList *g;
-  GQueue *tmp_stack = g_queue_copy(priv->stack);
-  GList *trash = get_all_trashed_items (tmp_stack);
-  while ((action = (BaulUndoStackActionData *) g_queue_pop_tail (tmp_stack)) != NULL)
-  {
-    if (action->destinations && action->dest_dir) {
-        /* what a pain rebuild again and again an uri
-        ** TODO change the struct add uri elements */
-        g = construct_gfile_list (action->destinations, action->dest_dir);
-        /* remove action for trashed item uris == destination action */
-        if (is_destination_uri_action_partof_trashed(trash, g)) {
-                g_queue_remove (priv->stack, action);
-                continue;
-        }
-    }
-    if (action->type == BAUL_UNDOSTACK_MOVETOTRASH) {
-        g_queue_remove (priv->stack, action);
+  /* Set with the URIs of every trashed item of the stack, so the
+   * check below is one hash lookup per destination. */
+  trash_uris = g_hash_table_new_full (g_str_hash, g_str_equal,
+                                      g_free, NULL);
+  for (l = g_queue_peek_tail_link (priv->stack); l != NULL; l = l->prev) {
+    action = (BaulUndoStackActionData *) l->data;
+
+    if (action->trashed) {
+      GList *keys;
+
+      for (keys = g_hash_table_get_keys (action->trashed);
+           keys != NULL; keys = keys->next)
+        g_hash_table_add (trash_uris, g_strdup (keys->data));
     }
   }
 
-  g_queue_free (tmp_stack);
+  /* Links are removed while walking the stack, so the next one is
+   * captured before any removal. */
+  for (l = g_queue_peek_tail_link (priv->stack); l != NULL; l = next) {
+    gboolean part_of_trash = FALSE;
+
+    next = l->prev;
+    action = (BaulUndoStackActionData *) l->data;
+
+    if (action->destinations && action->dest_dir) {
+      for (d = action->destinations;
+           d != NULL && !part_of_trash; d = d->next) {
+        GFile *dest = g_file_get_child (action->dest_dir, d->data);
+        char *uri = g_file_get_uri (dest);
+
+        part_of_trash = g_hash_table_contains (trash_uris, uri);
+        g_free (uri);
+        g_object_unref (dest);
+      }
+
+      /* remove action for trashed item uris == destination action */
+      if (part_of_trash) {
+        g_queue_remove (priv->stack, action);
+        continue;
+      }
+    }
+
+    if (action->type == BAUL_UNDOSTACK_MOVETOTRASH) {
+      g_queue_remove (priv->stack, action);
+    }
+  }
+
+  g_hash_table_unref (trash_uris);
   g_mutex_unlock (&priv->mutex);
   do_menu_update (manager);
 }
