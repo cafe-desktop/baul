@@ -2078,31 +2078,35 @@ retrieve_files_to_restore (GHashTable * trashed)
     while ((info = g_file_enumerator_next_file (enumerator, NULL, NULL)) != NULL) {
       /* Retrieve the original file uri */
       const char *origpath = g_file_info_get_attribute_byte_string (info, G_FILE_ATTRIBUTE_TRASH_ORIG_PATH);
-      if (origpath == NULL) {
-        g_warning ("The item cannot be restored from trash: could not determine original location");
-        continue;
-      }
 
-      GFile *origfile = g_file_new_for_path (origpath);
-      char *origuri = g_file_get_uri (origfile);
-      g_object_unref (origfile);
+      if (origpath != NULL) {
+        GFile *origfile = g_file_new_for_path (origpath);
+        char *origuri = g_file_get_uri (origfile);
+        g_object_unref (origfile);
 
-      gboolean origuri_inserted = FALSE;
-      gpointer lookupvalue = g_hash_table_lookup (trashed, origuri);
+        gboolean origuri_inserted = FALSE;
+        gpointer lookupvalue = g_hash_table_lookup (trashed, origuri);
 
-      if (lookupvalue) {
-        guint64 *mtime = (guint64 *) lookupvalue;
-        guint64 mtime_item = g_file_info_get_attribute_uint64(info, G_FILE_ATTRIBUTE_TIME_MODIFIED);
-        if (*mtime == mtime_item) {
-          GFile *item = g_file_get_child (trash, g_file_info_get_name (info)); /* File in the trash */
-          g_hash_table_insert (to_restore, item, origuri);
-          origuri_inserted = TRUE;
+        if (lookupvalue) {
+          guint64 *mtime = (guint64 *) lookupvalue;
+          guint64 mtime_item = g_file_info_get_attribute_uint64(info, G_FILE_ATTRIBUTE_TIME_MODIFIED);
+          if (*mtime == mtime_item) {
+            GFile *item = g_file_get_child (trash, g_file_info_get_name (info)); /* File in the trash */
+            g_hash_table_insert (to_restore, item, origuri);
+            origuri_inserted = TRUE;
+          }
         }
+
+        if (!origuri_inserted) {
+          g_free (origuri);
+        }
+      } else {
+        g_warning ("The item cannot be restored from trash: could not determine original location");
       }
 
-      if (!origuri_inserted) {
-        g_free (origuri);
-      }
+      /* The enumerator hands over each info to this loop, so the
+       * loop releases it once the item is processed. */
+      g_object_unref (info);
     }
 
     g_file_enumerator_close (enumerator, FALSE, NULL);
