@@ -792,6 +792,21 @@ baul_undostack_manager_add_action (BaulUndoStackManager * manager,
   do_menu_update (manager);
 }
 
+/** ---------------------------------------------------------------- */
+static void
+remove_action_from_stack (GQueue * stack, BaulUndoStackActionData * action)
+{
+  g_queue_remove (stack, action);
+
+  /* An undo or redo still references the action, defer its free
+   * until the operation callback runs. */
+  if (action->locked) {
+    action->freed = TRUE;
+  } else {
+    free_undostack_action (action, NULL);
+  }
+}
+
 /** ****************************************************************
  * Callback after emptying the trash
  ** ****************************************************************/
@@ -850,13 +865,13 @@ baul_undostack_manager_trash_has_emptied (BaulUndoStackManager *
 
       /* remove action for trashed item uris == destination action */
       if (part_of_trash) {
-        g_queue_remove (priv->stack, action);
+        remove_action_from_stack (priv->stack, action);
         continue;
       }
     }
 
     if (action->type == BAUL_UNDOSTACK_MOVETOTRASH) {
-      g_queue_remove (priv->stack, action);
+      remove_action_from_stack (priv->stack, action);
     }
   }
 
@@ -1755,6 +1770,8 @@ undo_redo_done_transfer_callback (GHashTable *debuting_uris G_GNUC_UNUSED,
 
   action = (BaulUndoStackActionData *) data;
 
+  BaulUndoStackManager *manager = action->manager;
+
   /* If the action needed to be freed but was locked, free now */
   if (action->freed) {
     free_undostack_action (action, NULL);
@@ -1762,11 +1779,10 @@ undo_redo_done_transfer_callback (GHashTable *debuting_uris G_GNUC_UNUSED,
     action->locked = FALSE;
   }
 
-  BaulUndoStackManager *manager = action->manager;
   manager->priv->undo_redo_flag = FALSE;
 
   /* Update menus */
-  do_menu_update (action->manager);
+  do_menu_update (manager);
 }
 
 /** ---------------------------------------------------------------- */
