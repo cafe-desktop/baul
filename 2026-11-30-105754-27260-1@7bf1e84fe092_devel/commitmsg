@@ -1,0 +1,25 @@
+baul-progress-info: drop the pause and queue system inherited from caja
+
+Reverts the machinery that arrived with caja PR 568 and its follow-ups:
+the start/pause/queue buttons in the operations window, the widget-state
+scheduler (STATE_RUNNING/STATE_PAUSED/STATE_QUEUED and friends), the
+worker-thread GCond wait behind baul_progress_info_get_ready(), the
+should_start/can_pause arguments of baul_progress_info_new(),
+baul_progress_info_disable_pause() and the last_item plumbing that fed
+the pause button.
+
+The design anchored the operation scheduler to the widgets of the
+progress window: an operation could only leave its queue while a row
+existed, every paste was forced into that serialized queue, and the job
+threads blocked on a condition variable signalled from the UI layer.
+That coupled file operations to widget lifetime, let the UI pause worker
+threads, and it is what made holding Control+V useless: one paste on
+press, one on release.
+
+The stock behavior returns: operations start immediately and run in
+parallel, rows are only built for operations still alive two seconds
+after start (short pastes never build one), and the delete/copy jobs
+keep their own cancel and completion notification paths. baul's own
+additions in this file are kept: the process-stop cancel icon with its
+accessibility name and tooltip, and the completion notification behind
+BAUL_PREFERENCES_SHOW_NOTIFICATIONS.

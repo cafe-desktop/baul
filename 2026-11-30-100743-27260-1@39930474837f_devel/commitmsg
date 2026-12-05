@@ -1,0 +1,12 @@
+fm-directory-view: launch one paste per keystroke burst
+
+The Paste action carries the Control+V accelerator, and holding the keys
+fires the callback on every keyboard auto-repeat, requesting the
+clipboard and launching a full paste operation each time. Dozens of
+operations ended queued, so releasing the keys kept pasting for seconds
+while the operations drained one by one and their rows piled up in the
+progress window.
+
+Each paste event now restarts a short timer, and the clipboard request
+launches once the keystrokes stop arriving: one keystroke burst produces
+a single paste operation.

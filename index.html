@@ -1,0 +1,185 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="icon" href="https://github.com/cafe-desktop/cafe-icon-theme/raw/master/cafe/16x16/apps/system-file-manager.png" />
+  <title>baul Code Analyzer results</title>
+</head>
+<body>
+<h1>
+  <a href="https://github.com/cafe-desktop">cafe-desktop</a>/<a href="https://github.com/cafe-desktop/baul">baul</a> Static analyzer results
+</h1>
+  <a href="https://github.com/cafe-desktop/baul" title="Github"><i class="fa fa-github fa-2x"></i>GitHub</a>
+  <a href="https://github.com/cafe-desktop/baul/actions/workflows/main.yml" title="Gihub Actions"><img src="https://github.com/cafe-desktop/baul/actions/workflows/main.yml/badge.svg" alt="Build Status" /></a>
+<hr/>
+Commit: <a href="https://github.com/cafe-desktop/baul/commit/dd53bbe80fd453e2e02cba360d61c7373fec7524">dd53bbe80fd453e2e02cba360d61c7373fec7524</a><br/>
+Compare: <a href="https://github.com/cafe-desktop/baul/compare/"></a><br/>
+Branch: <a href="https://github.com/cafe-desktop/baul/tree/devel">devel</a><br/>
+Time: 2026-12-05 15:28:37+00:00<br/>
+Messages:<br/>
+<pre>
+file-operations: account for in-flight operations in the free-space check
+</pre>
+<a href="https://cafe-desktop.github.io/baul/output_dd53bbe80fd453e2e02cba360d61c7373fec7524">Logs</a><br/>
+<br/>
+Warnings: 1275<br/>
+<hr/>
+<ul>
+<li><a href="2026-12-05-152837-1644-cppcheck@dd53bbe80fd4_devel">2026-12-05-152837-1644-cppcheck@dd53bbe80fd4_devel</a></li>
+<li><a href="2026-12-05-152435-27389-1@dd53bbe80fd4_devel">2026-12-05-152435-27389-1@dd53bbe80fd4_devel</a></li>
+<li><a href=2026-12-05-144646-3011-cppcheck@7bf1e84fe092_master title="baul-progress-info: drop the pause and queue system inherited from caja
+
+Reverts the machinery that arrived with caja PR 568 and its follow-ups:
+the start/pause/queue buttons in the operations window, the widget-state
+scheduler (STATE_RUNNING/STATE_PAUSED/STATE_QUEUED and friends), the
+worker-thread GCond wait behind baul_progress_info_get_ready(), the
+should_start/can_pause arguments of baul_progress_info_new(),
+baul_progress_info_disable_pause() and the last_item plumbing that fed
+the pause button.
+
+The design anchored the operation scheduler to the widgets of the
+progress window: an operation could only leave its queue while a row
+existed, every paste was forced into that serialized queue, and the job
+threads blocked on a condition variable signalled from the UI layer.
+That coupled file operations to widget lifetime, let the UI pause worker
+threads, and it is what made holding Control+V useless: one paste on
+press, one on release.
+
+The stock behavior returns: operations start immediately and run in
+parallel, rows are only built for operations still alive two seconds
+after start (short pastes never build one), and the delete/copy jobs
+keep their own cancel and completion notification paths. baul's own
+additions in this file are kept: the process-stop cancel icon with its
+accessibility name and tooltip, and the completion notification behind
+BAUL_PREFERENCES_SHOW_NOTIFICATIONS.">2026-12-05-144646-3011-cppcheck@7bf1e84fe092_master</a> <a href="2026-12-05-144646-3011-cppcheck@7bf1e84fe092_master/output_7bf1e84fe092af52de56c7ee58f2cefce2f1b35b">logs</a> 1275</li>
+<li><a href=2026-12-05-144140-27286-1@7bf1e84fe092_master title="baul-progress-info: drop the pause and queue system inherited from caja
+
+Reverts the machinery that arrived with caja PR 568 and its follow-ups:
+the start/pause/queue buttons in the operations window, the widget-state
+scheduler (STATE_RUNNING/STATE_PAUSED/STATE_QUEUED and friends), the
+worker-thread GCond wait behind baul_progress_info_get_ready(), the
+should_start/can_pause arguments of baul_progress_info_new(),
+baul_progress_info_disable_pause() and the last_item plumbing that fed
+the pause button.
+
+The design anchored the operation scheduler to the widgets of the
+progress window: an operation could only leave its queue while a row
+existed, every paste was forced into that serialized queue, and the job
+threads blocked on a condition variable signalled from the UI layer.
+That coupled file operations to widget lifetime, let the UI pause worker
+threads, and it is what made holding Control+V useless: one paste on
+press, one on release.
+
+The stock behavior returns: operations start immediately and run in
+parallel, rows are only built for operations still alive two seconds
+after start (short pastes never build one), and the delete/copy jobs
+keep their own cancel and completion notification paths. baul's own
+additions in this file are kept: the process-stop cancel icon with its
+accessibility name and tooltip, and the completion notification behind
+BAUL_PREFERENCES_SHOW_NOTIFICATIONS.">2026-12-05-144140-27286-1@7bf1e84fe092_master</a> <a href="2026-12-05-144140-27286-1@7bf1e84fe092_master/output_7bf1e84fe092af52de56c7ee58f2cefce2f1b35b">logs</a> 1275</li>
+<li><a href=2026-11-30-110431-0974-cppcheck@7bf1e84fe092_devel title="baul-progress-info: drop the pause and queue system inherited from caja
+
+Reverts the machinery that arrived with caja PR 568 and its follow-ups:
+the start/pause/queue buttons in the operations window, the widget-state
+scheduler (STATE_RUNNING/STATE_PAUSED/STATE_QUEUED and friends), the
+worker-thread GCond wait behind baul_progress_info_get_ready(), the
+should_start/can_pause arguments of baul_progress_info_new(),
+baul_progress_info_disable_pause() and the last_item plumbing that fed
+the pause button.
+
+The design anchored the operation scheduler to the widgets of the
+progress window: an operation could only leave its queue while a row
+existed, every paste was forced into that serialized queue, and the job
+threads blocked on a condition variable signalled from the UI layer.
+That coupled file operations to widget lifetime, let the UI pause worker
+threads, and it is what made holding Control+V useless: one paste on
+press, one on release.
+
+The stock behavior returns: operations start immediately and run in
+parallel, rows are only built for operations still alive two seconds
+after start (short pastes never build one), and the delete/copy jobs
+keep their own cancel and completion notification paths. baul's own
+additions in this file are kept: the process-stop cancel icon with its
+accessibility name and tooltip, and the completion notification behind
+BAUL_PREFERENCES_SHOW_NOTIFICATIONS.">2026-11-30-110431-0974-cppcheck@7bf1e84fe092_devel</a> <a href="2026-11-30-110431-0974-cppcheck@7bf1e84fe092_devel/output_7bf1e84fe092af52de56c7ee58f2cefce2f1b35b">logs</a> 1275</li>
+<li><a href=2026-11-30-105754-27260-1@7bf1e84fe092_devel title="baul-progress-info: drop the pause and queue system inherited from caja
+
+Reverts the machinery that arrived with caja PR 568 and its follow-ups:
+the start/pause/queue buttons in the operations window, the widget-state
+scheduler (STATE_RUNNING/STATE_PAUSED/STATE_QUEUED and friends), the
+worker-thread GCond wait behind baul_progress_info_get_ready(), the
+should_start/can_pause arguments of baul_progress_info_new(),
+baul_progress_info_disable_pause() and the last_item plumbing that fed
+the pause button.
+
+The design anchored the operation scheduler to the widgets of the
+progress window: an operation could only leave its queue while a row
+existed, every paste was forced into that serialized queue, and the job
+threads blocked on a condition variable signalled from the UI layer.
+That coupled file operations to widget lifetime, let the UI pause worker
+threads, and it is what made holding Control+V useless: one paste on
+press, one on release.
+
+The stock behavior returns: operations start immediately and run in
+parallel, rows are only built for operations still alive two seconds
+after start (short pastes never build one), and the delete/copy jobs
+keep their own cancel and completion notification paths. baul's own
+additions in this file are kept: the process-stop cancel icon with its
+accessibility name and tooltip, and the completion notification behind
+BAUL_PREFERENCES_SHOW_NOTIFICATIONS.">2026-11-30-105754-27260-1@7bf1e84fe092_devel</a> <a href="2026-11-30-105754-27260-1@7bf1e84fe092_devel/output_7bf1e84fe092af52de56c7ee58f2cefce2f1b35b">logs</a> 1275</li>
+<li><a href=2026-11-30-101136-9590-cppcheck@39930474837f_devel title="fm-directory-view: launch one paste per keystroke burst
+
+The Paste action carries the Control+V accelerator, and holding the keys
+fires the callback on every keyboard auto-repeat, requesting the
+clipboard and launching a full paste operation each time. Dozens of
+operations ended queued, so releasing the keys kept pasting for seconds
+while the operations drained one by one and their rows piled up in the
+progress window.
+
+Each paste event now restarts a short timer, and the clipboard request
+launches once the keystrokes stop arriving: one keystroke burst produces
+a single paste operation.">2026-11-30-101136-9590-cppcheck@39930474837f_devel</a> <a href="2026-11-30-101136-9590-cppcheck@39930474837f_devel/output_39930474837f142324854d68dea816f50948bcf8">logs</a> 1275</li>
+<li><a href=2026-11-30-100743-27260-1@39930474837f_devel title="fm-directory-view: launch one paste per keystroke burst
+
+The Paste action carries the Control+V accelerator, and holding the keys
+fires the callback on every keyboard auto-repeat, requesting the
+clipboard and launching a full paste operation each time. Dozens of
+operations ended queued, so releasing the keys kept pasting for seconds
+while the operations drained one by one and their rows piled up in the
+progress window.
+
+Each paste event now restarts a short timer, and the clipboard request
+launches once the keystrokes stop arriving: one keystroke burst produces
+a single paste operation.">2026-11-30-100743-27260-1@39930474837f_devel</a> <a href="2026-11-30-100743-27260-1@39930474837f_devel/output_39930474837f142324854d68dea816f50948bcf8">logs</a> 1275</li>
+<li><a href=2026-11-30-071508-0802-cppcheck@2f85b77b4321_devel title="baul-progress-info: defer the progress rows until the pastes settle
+
+A rapid sequence of pastes (holding Ctrl+V) built a full row of widgets
+for every operation on start, even while queued, piling rows in the
+window and slowing the main loop. The operation scheduler lived inside
+those rows, so the scheduling now runs on a plain list of operations
+that works without widgets, and the rows are built only after one
+second without a new operation starting. Operations that finish before
+that never build any row. The file work itself is never delayed.">2026-11-30-071508-0802-cppcheck@2f85b77b4321_devel</a> <a href="2026-11-30-071508-0802-cppcheck@2f85b77b4321_devel/output_2f85b77b43219e4e0ac562afbc72a59fdcd94f96">logs</a> 1275</li>
+<li><a href=2026-11-30-071009-27260-1@2f85b77b4321_devel title="baul-progress-info: defer the progress rows until the pastes settle
+
+A rapid sequence of pastes (holding Ctrl+V) built a full row of widgets
+for every operation on start, even while queued, piling rows in the
+window and slowing the main loop. The operation scheduler lived inside
+those rows, so the scheduling now runs on a plain list of operations
+that works without widgets, and the rows are built only after one
+second without a new operation starting. Operations that finish before
+that never build any row. The file work itself is never delayed.">2026-11-30-071009-27260-1@2f85b77b4321_devel</a> <a href="2026-11-30-071009-27260-1@2f85b77b4321_devel/output_2f85b77b43219e4e0ac562afbc72a59fdcd94f96">logs</a> 1275</li>
+<li><a href=2026-11-30-003402-9406-cppcheck@5348436afeb5_devel title="baul-undostack-manager: unref the info of the trash enumerator">2026-11-30-003402-9406-cppcheck@5348436afeb5_devel</a> <a href="2026-11-30-003402-9406-cppcheck@5348436afeb5_devel/output_5348436afeb571be84af1690f2f3b3905d30857b">logs</a> 1275</li>
+<li><a href=2026-11-30-002906-27260-1@5348436afeb5_devel title="baul-undostack-manager: unref the info of the trash enumerator">2026-11-30-002906-27260-1@5348436afeb5_devel</a> <a href="2026-11-30-002906-27260-1@5348436afeb5_devel/output_5348436afeb571be84af1690f2f3b3905d30857b">logs</a> 1275</li>
+<li><a href=2026-11-30-002809-0443-cppcheck@aac9abdd3e09_devel title="baul-undostack-manager: unref the info of the trash enumerator">2026-11-30-002809-0443-cppcheck@aac9abdd3e09_devel</a> <a href="2026-11-30-002809-0443-cppcheck@aac9abdd3e09_devel/output_aac9abdd3e0976f21426338ac2b56314d0f2a9e2">logs</a> 1275</li>
+<li><a href=2026-11-30-002312-27260-1@aac9abdd3e09_devel title="baul-undostack-manager: unref the info of the trash enumerator">2026-11-30-002312-27260-1@aac9abdd3e09_devel</a> <a href="2026-11-30-002312-27260-1@aac9abdd3e09_devel/output_aac9abdd3e0976f21426338ac2b56314d0f2a9e2">logs</a> 1275</li>
+<li><a href=2026-11-30-000950-5421-cppcheck@3b456c305f4f_devel title="baul-undostack-manager: free the actions removed by the trash clean">2026-11-30-000950-5421-cppcheck@3b456c305f4f_devel</a> <a href="2026-11-30-000950-5421-cppcheck@3b456c305f4f_devel/output_3b456c305f4fea29baba9741849cdba18b389b49">logs</a> 1275</li>
+<li><a href=2026-11-30-000753-7897-cppcheck@b99ffac2d6bc_devel title="baul-undostack-manager: clean the emptied trash actions in linear time">2026-11-30-000753-7897-cppcheck@b99ffac2d6bc_devel</a> <a href="2026-11-30-000753-7897-cppcheck@b99ffac2d6bc_devel/output_b99ffac2d6bcac2adf7ea19f2785d47eb8aae6e7">logs</a> 1275</li>
+<li><a href=2026-11-30-000525-27261-1@3b456c305f4f_devel title="baul-undostack-manager: free the actions removed by the trash clean">2026-11-30-000525-27261-1@3b456c305f4f_devel</a> <a href="2026-11-30-000525-27261-1@3b456c305f4f_devel/output_3b456c305f4fea29baba9741849cdba18b389b49">logs</a> 1275</li>
+<li><a href=2026-11-30-000355-27260-1@b99ffac2d6bc_devel title="baul-undostack-manager: clean the emptied trash actions in linear time">2026-11-30-000355-27260-1@b99ffac2d6bc_devel</a> <a href="2026-11-30-000355-27260-1@b99ffac2d6bc_devel/output_b99ffac2d6bcac2adf7ea19f2785d47eb8aae6e7">logs</a> 1275</li>
+<li><a href=2026-11-29-234911-2822-cppcheck@57a1ded7553d_devel title="baul-undostack-manager: clean the emptied trash actions in linear time">2026-11-29-234911-2822-cppcheck@57a1ded7553d_devel</a> <a href="2026-11-29-234911-2822-cppcheck@57a1ded7553d_devel/output_57a1ded7553dd6a2a1e0109c8f943f9d75ba75d2">logs</a> 1275</li>
+<li><a href=2026-11-29-234817-5175-cppcheck@96fa58fd6f3f_devel title="baul-undostack-manager: rebuild the undo file lists in linear time">2026-11-29-234817-5175-cppcheck@96fa58fd6f3f_devel</a> <a href="2026-11-29-234817-5175-cppcheck@96fa58fd6f3f_devel/output_96fa58fd6f3f3a46a84331070cb5ad646edc481d">logs</a> 1275</li>
+</ul>
+741M
+</body>
+</html>

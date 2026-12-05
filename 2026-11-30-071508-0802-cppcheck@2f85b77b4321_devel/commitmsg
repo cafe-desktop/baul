@@ -1,0 +1,9 @@
+baul-progress-info: defer the progress rows until the pastes settle
+
+A rapid sequence of pastes (holding Ctrl+V) built a full row of widgets
+for every operation on start, even while queued, piling rows in the
+window and slowing the main loop. The operation scheduler lived inside
+those rows, so the scheduling now runs on a plain list of operations
+that works without widgets, and the rows are built only after one
+second without a new operation starting. Operations that finish before
+that never build any row. The file work itself is never delayed.

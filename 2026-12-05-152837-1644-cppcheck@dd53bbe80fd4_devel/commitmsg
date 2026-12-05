@@ -1,0 +1,1 @@
+file-operations: account for in-flight operations in the free-space check
