@@ -2837,6 +2837,97 @@ scan_sources (GList *files,
 	report_count_progress (job, source_info);
 }
 
+/* Concurrent operations heading to the same filesystem share their space
+ * requirements, so that a copy launched while another one is still in
+ * flight takes the space that the in-flight one has not written yet into
+ * account. */
+
+typedef struct {
+	char *fs_id;
+	goffset num_bytes;
+	BaulProgressInfo *progress;
+} ActiveTransfer;
+
+static GList *active_transfers = NULL;
+static GMutex active_transfers_mutex;
+
+static void
+register_active_transfer (const char *fs_id,
+		    goffset num_bytes,
+		    BaulProgressInfo *progress)
+{
+	ActiveTransfer *transfer;
+
+	transfer = g_new0 (ActiveTransfer, 1);
+	transfer->fs_id = g_strdup (fs_id);
+	transfer->num_bytes = num_bytes;
+	transfer->progress = g_object_ref (progress);
+
+	g_mutex_lock (&active_transfers_mutex);
+	active_transfers = g_list_prepend (active_transfers, transfer);
+	g_mutex_unlock (&active_transfers_mutex);
+}
+
+static void
+unregister_active_transfer (BaulProgressInfo *progress)
+{
+	GList *l;
+
+	g_mutex_lock (&active_transfers_mutex);
+
+	for (l = active_transfers; l != NULL; l = l->next) {
+		ActiveTransfer *transfer = l->data;
+
+		if (transfer->progress == progress) {
+			active_transfers = g_list_remove_link (active_transfers, l);
+			g_list_free (l);
+			g_free (transfer->fs_id);
+			g_object_unref (transfer->progress);
+			g_free (transfer);
+			break;
+		}
+	}
+
+	g_mutex_unlock (&active_transfers_mutex);
+}
+
+/* Returns the bytes that the in-flight transfers heading to the filesystem
+ * with the given id still need to write. */
+static goffset
+active_transfers_committed_size (const char *fs_id)
+{
+	GList *l;
+	goffset committed = 0;
+
+	if (fs_id == NULL) {
+		return 0;
+	}
+
+	g_mutex_lock (&active_transfers_mutex);
+
+	for (l = active_transfers; l != NULL; l = l->next) {
+		ActiveTransfer *transfer = l->data;
+		double progress;
+		goffset remaining;
+
+		if (transfer->fs_id == NULL || strcmp (transfer->fs_id, fs_id) != 0) {
+			continue;
+		}
+
+		remaining = transfer->num_bytes;
+		progress = baul_progress_info_get_progress (transfer->progress);
+		if (progress > 0 && progress <= 1) {
+			remaining = (goffset) (transfer->num_bytes * (1.0 - progress));
+		}
+
+		committed += remaining;
+	}
+
+	g_mutex_unlock (&active_transfers_mutex);
+
+	return committed;
+}
+
 static void
 verify_destination (CommonJob *job,
 		    GFile *dest,
@@ -2846,6 +2937,7 @@ verify_destination (CommonJob *job,
 	GFileInfo *info, *fsinfo;
 	GError *error;
 	guint64 free_size;
+	goffset committed_size;
 	char *primary, *secondary, *details;
 	int response;
 	GFileType file_type;
@@ -2944,11 +3036,20 @@ verify_destination (CommonJob *job,
 		free_size = g_file_info_get_attribute_uint64 (fsinfo,
 							      G_FILE_ATTRIBUTE_FILESYSTEM_FREE);
 
-		if (free_size < required_size) {
+		/* The space that the in-flight operations heading to this
+		 * filesystem still need to write is not free anymore. */
+		committed_size = active_transfers_committed_size (dest_fs_id != NULL ? *dest_fs_id : NULL);
+
+		if (free_size < required_size + committed_size) {
 			primary = f (_("Error while copying to \"%B\"."), dest);
 			secondary = f(_("There is not enough space on the destination. Try to remove files to make space."));
 
-			details = f (_("There is %S available, but %S is required."), free_size, required_size);
+			if (committed_size > 0) {
+				details = f (_("There is %S available, but %S is required. %S of that is needed by the other operations in progress."),
+				      free_size, required_size + committed_size, committed_size);
+			} else {
+				details = f (_("There is %S available, but %S is required."), free_size, required_size);
+			}
 
 			response = run_warning (job,
 						primary,
@@ -2969,6 +3070,14 @@ verify_destination (CommonJob *job,
 			} else {
 				g_assert_not_reached ();
 			}
+		}
+
+		/* Track this operation, so that the ones launched afterwards
+		 * take the space that it still needs into account. */
+		if (!job_aborted (job)) {
+			register_active_transfer (dest_fs_id != NULL ? *dest_fs_id : NULL,
+				    required_size,
+				    job->progress);
 		}
 	}
 
@@ -4684,6 +4793,8 @@ copy_job (GIOSchedulerJob *io_job,
 
  aborted:
 
+	unregister_active_transfer (job->common.progress);
+
 	g_free (dest_fs_id);
 
 	g_io_scheduler_job_send_to_mainloop_async (io_job,
@@ -5158,6 +5269,7 @@ move_job (GIOSchedulerJob *io_job,
 	TransferInfo transfer_info;
 	char *dest_fs_id;
 	char *dest_fs_type;
+	char *move_dest_fs_id;
 	GList *fallback_files;
 
 	job = user_data;
@@ -5166,6 +5278,7 @@ move_job (GIOSchedulerJob *io_job,
 
 	dest_fs_id = NULL;
 	dest_fs_type = NULL;
+	move_dest_fs_id = NULL;
 
 	fallbacks = NULL;
 
@@ -5200,10 +5313,13 @@ move_job (GIOSchedulerJob *io_job,
 		goto aborted;
 	}
 
+	move_dest_fs_id = NULL;
 	verify_destination (&job->common,
 			    job->destination,
-			    NULL,
+			    &move_dest_fs_id,
 			    source_info.num_bytes);
+	g_free (move_dest_fs_id);
+	move_dest_fs_id = NULL;
 	if (job_aborted (common)) {
 		goto aborted;
 	}
@@ -5215,6 +5331,9 @@ move_job (GIOSchedulerJob *io_job,
 		    &source_info, &transfer_info);
 
  aborted:
+
+	unregister_active_transfer (job->common.progress);
+
     	g_list_free_full (fallbacks, g_free);
 
 	g_free (dest_fs_id);
