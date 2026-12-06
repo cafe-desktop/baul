@@ -2857,14 +2857,31 @@ register_active_transfer (const char *fs_id,
 		    BaulProgressInfo *progress)
 {
 	ActiveTransfer *transfer;
+	GList *l;
+
+	g_mutex_lock (&active_transfers_mutex);
+
+	/* A job can go through here more than once (retrying the space
+	 * check), so keep a single entry per job. */
+	for (l = active_transfers; l != NULL; l = l->next) {
+		transfer = l->data;
+
+		if (transfer->progress == progress) {
+			g_free (transfer->fs_id);
+			transfer->fs_id = g_strdup (fs_id);
+			transfer->num_bytes = num_bytes;
+			g_mutex_unlock (&active_transfers_mutex);
+			return;
+		}
+	}
 
 	transfer = g_new0 (ActiveTransfer, 1);
 	transfer->fs_id = g_strdup (fs_id);
 	transfer->num_bytes = num_bytes;
 	transfer->progress = g_object_ref (progress);
 
-	g_mutex_lock (&active_transfers_mutex);
 	active_transfers = g_list_prepend (active_transfers, transfer);
+
 	g_mutex_unlock (&active_transfers_mutex);
 }
 
@@ -2892,12 +2909,21 @@ unregister_active_transfer (BaulProgressInfo *progress)
 }
 
 /* Returns the bytes that the in-flight transfers heading to the filesystem
- * with the given id still need to write. */
+ * with the given id still need to write, and in @n_transfers how many of
+ * them there are. The caller identifies itself with @skip, so that its own
+ * requirement is not counted. */
 static goffset
-active_transfers_committed_size (const char *fs_id)
+active_transfers_committed_size (const char *fs_id,
+				 BaulProgressInfo *skip,
+				 int *n_transfers)
 {
 	GList *l;
 	goffset committed = 0;
+	int n = 0;
+
+	if (n_transfers != NULL) {
+		*n_transfers = 0;
+	}
 
 	if (fs_id == NULL) {
 		return 0;
@@ -2910,6 +2936,10 @@ active_transfers_committed_size (const char *fs_id)
 		double progress;
 		goffset remaining;
 
+		if (transfer->progress == skip) {
+			continue;
+		}
+
 		if (transfer->fs_id == NULL || strcmp (transfer->fs_id, fs_id) != 0) {
 			continue;
 		}
@@ -2921,9 +2951,14 @@ active_transfers_committed_size (const char *fs_id)
 		}
 
 		committed += remaining;
+		n++;
 	}
 
 	g_mutex_unlock (&active_transfers_mutex);
+
+	if (n_transfers != NULL) {
+		*n_transfers = n;
+	}
 
 	return committed;
 }
@@ -2938,6 +2973,7 @@ verify_destination (CommonJob *job,
 	GError *error;
 	guint64 free_size;
 	goffset committed_size;
+	int committed_ops;
 	char *primary, *secondary, *details;
 	int response;
 	GFileType file_type;
@@ -3036,9 +3072,20 @@ verify_destination (CommonJob *job,
 		free_size = g_file_info_get_attribute_uint64 (fsinfo,
 							      G_FILE_ATTRIBUTE_FILESYSTEM_FREE);
 
+		/* Track this operation before the check, so that the ones
+		 * checking at the same time, or showing their own warning
+		 * right now, take the space that it still needs into
+		 * account. The entry is kept until the job finishes, even
+		 * if its warning is cancelled. */
+		register_active_transfer (dest_fs_id != NULL ? *dest_fs_id : NULL,
+					  required_size,
+					  job->progress);
+
 		/* The space that the in-flight operations heading to this
 		 * filesystem still need to write is not free anymore. */
-		committed_size = active_transfers_committed_size (dest_fs_id != NULL ? *dest_fs_id : NULL);
+		committed_size = active_transfers_committed_size (dest_fs_id != NULL ? *dest_fs_id : NULL,
+								  job->progress,
+								  &committed_ops);
 
 		if (free_size < required_size + committed_size) {
 			primary = f (_("Error while copying to \"%B\"."), dest);
@@ -3070,14 +3117,6 @@ verify_destination (CommonJob *job,
 			} else {
 				g_assert_not_reached ();
 			}
-		}
-
-		/* Track this operation, so that the ones launched afterwards
-		 * take the space that it still needs into account. */
-		if (!job_aborted (job)) {
-			register_active_transfer (dest_fs_id != NULL ? *dest_fs_id : NULL,
-				    required_size,
-				    job->progress);
 		}
 	}
 
