@@ -1508,6 +1508,7 @@ report_delete_progress (CommonJob *job,
 {
 	int files_left;
 	double elapsed;
+	double transfer_rate;
 	gint64 now;
 	char *files_left_s;
 
@@ -1534,15 +1535,15 @@ report_delete_progress (CommonJob *job,
 					    f (_("Deleting files")));
 
 	elapsed = g_timer_elapsed (job->time, NULL);
-	if (elapsed < SECONDS_NEEDED_FOR_RELIABLE_TRANSFER_RATE) {
+	transfer_rate = transfer_info->num_files / elapsed;
+	if (elapsed < SECONDS_NEEDED_FOR_RELIABLE_TRANSFER_RATE ||
+	    transfer_rate <= 0) {
 
 		baul_progress_info_set_details (job->progress, files_left_s);
 	} else {
 		char *details, *time_left_s;
 		int remaining_time;
-		double transfer_rate;
 
-		transfer_rate = transfer_info->num_files / elapsed;
 		remaining_time = files_left / transfer_rate;
 
 		/* Translators: %T will expand to a time like "2 minutes".
@@ -3249,13 +3250,8 @@ report_copy_progress (CopyMoveJob *copy_job,
 		transfer_rate = transfer_info->num_bytes / elapsed;
 	}
 
-	if (elapsed < SECONDS_NEEDED_FOR_RELIABLE_TRANSFER_RATE &&
+	if (elapsed >= SECONDS_NEEDED_FOR_RELIABLE_TRANSFER_RATE &&
 	    transfer_rate > 0) {
-		char *s;
-		/* Translators: %S will expand to a size like "2 bytes" or "3 MB", so something like "4 kb of 4 MB" */
-		s = f (_("%S of %S"), transfer_info->num_bytes, total_size);
-		baul_progress_info_take_details (job->progress, s);
-	} else {
 		int remaining_time;
 		char *s;
 
@@ -3272,6 +3268,12 @@ report_copy_progress (CopyMoveJob *copy_job,
 		       transfer_info->num_bytes, total_size,
 		       remaining_time,
 		       (goffset)transfer_rate);
+		baul_progress_info_take_details (job->progress, s);
+	} else {
+		char *s;
+
+		/* Translators: %S will expand to a size like "2 bytes" or "3 MB", so something like "4 kb of 4 MB" */
+		s = f (_("%S of %S"), transfer_info->num_bytes, total_size);
 		baul_progress_info_take_details (job->progress, s);
 	}
 
