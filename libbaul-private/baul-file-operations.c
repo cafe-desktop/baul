@@ -4069,6 +4069,127 @@ copy_file_progress_callback (goffset  current_num_bytes,
 	}
 }
 
+/* Size of the buffer streamed by copy_file_with_progress (). It gives the
+ * progress dialog at least one update per buffer, which on a slow device
+ * like a USB stick means a live transfer rate. */
+#define LOCAL_COPY_BUFFER_SIZE (1024 * 1024)
+
+static gboolean
+copy_file_with_progress (CopyMoveJob *copy_job,
+			GFile *src,
+			GFile *dest,
+			GFileCopyFlags flags,
+			GCancellable *cancellable,
+			ProgressData *pdata,
+			GError **error)
+{
+	GFileInfo *info;
+	GInputStream *in;
+	GOutputStream *out;
+	char *buffer;
+	gsize n_written;
+	gssize n_read;
+	gboolean res;
+
+	/* Plain regular files on native filesystems are streamed by baul
+	 * itself, one buffer at a time, so the transfer counters (and the
+	 * reported transfer rate) advance while the file is being written.
+	 *
+	 * g_file_copy () may instead take fast paths that hand the whole
+	 * file to the kernel with a single call (copy_file_range, splice,
+	 * reflinks) depending on kernel, filesystem and GLib version. On
+	 * those paths the progress callback fires late or not at all, and
+	 * the dialog sits at 0 bytes/sec with the progress bar stuck while
+	 * the destination file is in fact growing. Anything that is not a
+	 * plain local regular file (symlinks, special files, non-native
+	 * locations) keeps using g_file_copy (), which knows how to deal
+	 * with it. */
+	if (g_file_equal (src, dest)) {
+		return g_file_copy (src, dest, flags, cancellable,
+				   copy_file_progress_callback, pdata, error);
+	}
+
+	info = g_file_query_info (src,
+				 G_FILE_ATTRIBUTE_STANDARD_TYPE,
+				 G_FILE_QUERY_INFO_NOFOLLOW_SYMLINKS,
+				 cancellable, NULL);
+	if (info == NULL ||
+	    !g_file_is_native (src) ||
+	    !g_file_is_native (dest) ||
+	    g_file_info_get_file_type (info) != G_FILE_TYPE_REGULAR) {
+		g_clear_object (&info);
+		return g_file_copy (src, dest, flags, cancellable,
+				   copy_file_progress_callback, pdata, error);
+	}
+	g_object_unref (info);
+
+	in = G_INPUT_STREAM (g_file_read (src, cancellable, error));
+	if (in == NULL) {
+		return FALSE;
+	}
+
+	if (flags & G_FILE_COPY_OVERWRITE) {
+		out = G_OUTPUT_STREAM (g_file_replace (dest, NULL,
+					       (flags & G_FILE_COPY_BACKUP) != 0,
+					       G_FILE_CREATE_REPLACE_DESTINATION,
+					       cancellable, error));
+	} else {
+		out = G_OUTPUT_STREAM (g_file_create (dest, G_FILE_CREATE_NONE,
+					       cancellable, error));
+	}
+	if (out == NULL) {
+		g_input_stream_close (in, cancellable, NULL);
+		g_object_unref (in);
+		return FALSE;
+	}
+
+	buffer = g_malloc (LOCAL_COPY_BUFFER_SIZE);
+	res = TRUE;
+
+	while (TRUE) {
+		if (g_cancellable_set_error_if_cancelled (cancellable, error)) {
+			res = FALSE;
+			break;
+		}
+
+		n_read = g_input_stream_read (in, buffer, LOCAL_COPY_BUFFER_SIZE,
+					     cancellable, error);
+		if (n_read < 0) {
+			res = FALSE;
+			break;
+		}
+		if (n_read == 0) {
+			break;
+		}
+
+		if (!g_output_stream_write_all (out, buffer, n_read, &n_written,
+					       cancellable, error)) {
+			res = FALSE;
+			break;
+		}
+
+		pdata->transfer_info->num_bytes += n_written;
+		pdata->last_size += n_written;
+		report_copy_progress (copy_job,
+				      pdata->source_info,
+				      pdata->transfer_info);
+	}
+
+	g_free (buffer);
+
+	if (res) {
+		res = g_output_stream_close (out, cancellable, error);
+	} else {
+		g_output_stream_close (out, cancellable, NULL);
+	}
+	g_object_unref (out);
+
+	g_input_stream_close (in, cancellable, NULL);
+	g_object_unref (in);
+
+	return res;
+}
+
 static gboolean
 test_dir_is_parent (GFile *child, GFile *root)
 {
@@ -4407,12 +4528,11 @@ copy_move_file (CopyMoveJob *copy_job,
 				   &pdata,
 				   &error);
 	} else {
-		res = g_file_copy (src, dest,
-				   flags,
-				   job->cancellable,
-				   copy_file_progress_callback,
-				   &pdata,
-				   &error);
+		res = copy_file_with_progress (copy_job, src, dest,
+					      flags,
+					      job->cancellable,
+					      &pdata,
+					      &error);
 	}
 
 	if (res) {
