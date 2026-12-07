@@ -3114,6 +3114,8 @@ verify_destination (CommonJob *job,
 						RETRY,
 						NULL);
 
+			g_free (details);
+
 			if (response == 0 || response == CTK_RESPONSE_DELETE_EVENT) {
 				abort_job (job);
 			} else if (response == 2) {
@@ -5524,13 +5526,13 @@ move_job (GIOSchedulerJob *io_job,
 		goto aborted;
 	}
 
-	move_dest_fs_id = NULL;
 	verify_destination (&job->common,
 			    job->destination,
 			    &move_dest_fs_id,
 			    source_info.num_bytes);
+
 	g_free (move_dest_fs_id);
-	move_dest_fs_id = NULL;
+
 	if (job_aborted (common)) {
 		goto aborted;
 	}
