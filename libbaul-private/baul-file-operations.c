@@ -4521,12 +4521,57 @@ copy_move_file (CopyMoveJob *copy_job,
 	pdata.transfer_info = transfer_info;
 
 	if (copy_job->is_move) {
+		GFileCopyFlags move_flags;
+
+		/* A cross-device move cannot rename () the file: GLib would
+		 * then fall back to an internal copy through copy_file_range
+		 * or splice, which hand whole files to the kernel and fire
+		 * the progress callback only once at the end. The dialog
+		 * would sit at 0 bytes/sec with a stuck bar while the
+		 * destination file grows. Ask GLib not to fall back for
+		 * plain files (rename () is still tried first) and stream
+		 * the copy ourselves below, where every buffer updates the
+		 * progress counters. Directories keep the fallback: they
+		 * report the recursion instead and are handled below. */
+		move_flags = flags;
+		if (!is_dir (src)) {
+			move_flags |= G_FILE_COPY_NO_FALLBACK_FOR_MOVE;
+		}
+
 		res = g_file_move (src, dest,
-				   flags,
+				   move_flags,
 				   job->cancellable,
 				   copy_file_progress_callback,
 				   &pdata,
 				   &error);
+
+		if (!res &&
+		    IS_IO_ERROR (error, NOT_SUPPORTED)) {
+			/* rename () failed with EXDEV: copy the file here,
+			 * where the progress is real, and then delete the
+			 * source, exactly what the GLib-internal fallback
+			 * does but with a live transfer rate. */
+			g_error_free (error);
+			error = NULL;
+
+			pdata.last_size = 0;
+			res = copy_file_with_progress (copy_job, src, dest,
+						      flags,
+						      job->cancellable,
+						      &pdata,
+						      &error);
+			if (res) {
+				/* Best effort, like GLib's own fallback:
+				 * attributes are copied but failures in
+				 * them do not cancel the move. */
+				g_file_copy_attributes (src, dest,
+							flags | G_FILE_COPY_ALL_METADATA,
+							job->cancellable,
+							NULL);
+
+				res = g_file_delete (src, job->cancellable, &error);
+			}
+		}
 	} else {
 		res = copy_file_with_progress (copy_job, src, dest,
 					      flags,
