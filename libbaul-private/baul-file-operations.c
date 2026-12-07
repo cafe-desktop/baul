@@ -3092,8 +3092,13 @@ verify_destination (CommonJob *job,
 			secondary = f(_("There is not enough space on the destination. Try to remove files to make space."));
 
 			if (committed_size > 0) {
-				details = f (_("There is %S available, but %S is required. %S of that is needed by the other operations in progress."),
-				      free_size, required_size + committed_size, committed_size);
+				details = f (ngettext ("There is %S available, but %S is required.\n"
+						       "%S of that is needed by the other operation in progress.",
+
+						       "There is %S available, but %S is required.\n"
+						       "%S of that is needed by the other %'d operations in progress.",
+						       committed_ops),
+					     free_size, required_size + committed_size, committed_size, committed_ops);
 			} else {
 				details = f (_("There is %S available, but %S is required."), free_size, required_size);
 			}
