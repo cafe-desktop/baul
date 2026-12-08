@@ -248,6 +248,57 @@ get_max_height (CtkWidget *widget)
     return geometry.height * 85 / 100;
 }
 
+/* ctk_window_set_position() computes the centered position only while
+   the window is being mapped, and get_progress_window() maps the
+   window while it is still empty, before any operation is packed
+   into it. Every size change that follows keeps the top left corner
+   in place, so the window drifts away from the center as it grows.
+   This recenters the window on every allocation instead, with the
+   width and height that it actually has, in the workarea of the
+   primary monitor, the same monitor and workarea that ctk uses to
+   center a window itself. The position is clamped to the workarea,
+   so that a window wider or taller than it keeps its top left
+   corner at the workarea origin. */
+static void
+center_progress_window (CtkWidget *window)
+{
+    CdkMonitor *monitor;
+    CdkRectangle workarea;
+    CdkRectangle allocation;
+    gint x, y;
+
+    monitor = cdk_display_get_primary_monitor (ctk_widget_get_display (window));
+    if (monitor == NULL)
+    {
+        return;
+    }
+
+    cdk_monitor_get_workarea (monitor, &workarea);
+    ctk_widget_get_allocation (window, &allocation);
+
+    x = workarea.x + (workarea.width - allocation.width) / 2;
+    y = workarea.y + (workarea.height - allocation.height) / 2;
+
+    if (x < workarea.x)
+    {
+        x = workarea.x;
+    }
+    if (y < workarea.y)
+    {
+        y = workarea.y;
+    }
+
+    ctk_window_move (CTK_WINDOW (window), x, y);
+}
+
+static void
+progress_window_size_allocate (CtkWidget    *window,
+                               CdkRectangle *allocation G_GNUC_UNUSED,
+                               gpointer      user_data G_GNUC_UNUSED)
+{
+    center_progress_window (window);
+}
+
 static CtkWidget *
 get_progress_window (void)
 {
@@ -390,6 +441,10 @@ get_progress_window (void)
     g_signal_connect (progress_window,
                       "delete_event",
                       (GCallback)delete_event, NULL);
+
+    g_signal_connect (progress_window,
+                      "size-allocate",
+                      (GCallback)progress_window_size_allocate, NULL);
 
     status_icon = ctk_status_icon_new_from_icon_name ("system-file-manager");
     g_signal_connect (status_icon, "activate",
