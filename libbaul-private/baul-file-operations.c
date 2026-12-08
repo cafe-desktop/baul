@@ -2964,6 +2964,110 @@ active_transfers_committed_size (const char *fs_id,
 	return committed;
 }
 
+/* Only one not-enough-space warning dialog is shown per destination: the
+ * first operation that finds too little space shows the dialog, and every
+ * other operation heading to the same filesystem waits for and reuses its
+ * answer, instead of stacking one dialog per operation. The slot is
+ * removed as soon as the answer arrives, so an operation that arrives
+ * later and still does not fit opens a fresh dialog with its own
+ * numbers. */
+typedef struct {
+	int ref_count;
+	char *fs_id;
+	int response;
+	gboolean answered;
+} SpaceDialogSlot;
+
+static GHashTable *space_dialog_slots = NULL;
+static GMutex space_dialog_mutex;
+static GCond space_dialog_cond;
+
+static int
+warn_not_enough_space (CommonJob *job,
+		       const char *fs_id,
+		       char *primary_text,
+		       char *secondary_text,
+		       const char *details_text)
+{
+	SpaceDialogSlot *slot;
+	int response;
+
+	if (fs_id == NULL || fs_id[0] == '\0') {
+		return run_warning (job,
+				    primary_text,
+				    secondary_text,
+				    details_text,
+				    FALSE,
+				    CANCEL,
+				    COPY_FORCE,
+				    RETRY,
+				    NULL);
+	}
+
+	g_mutex_lock (&space_dialog_mutex);
+
+	if (space_dialog_slots == NULL) {
+		space_dialog_slots = g_hash_table_new (g_str_hash, g_str_equal);
+	}
+
+	slot = g_hash_table_lookup (space_dialog_slots, fs_id);
+	if (slot != NULL) {
+		/* Another operation is already asking the user about this
+		 * destination, so wait for its answer and reuse it. */
+		slot->ref_count++;
+		while (!slot->answered &&
+		       !g_cancellable_is_cancelled (job->cancellable)) {
+			g_cond_wait_until (&space_dialog_cond,
+					   &space_dialog_mutex,
+					   g_get_monotonic_time () + G_TIME_SPAN_SECOND);
+		}
+		response = slot->response;
+		slot->ref_count--;
+		if (slot->ref_count == 0) {
+			g_hash_table_remove (space_dialog_slots, slot->fs_id);
+			g_free (slot->fs_id);
+			g_free (slot);
+		}
+		g_mutex_unlock (&space_dialog_mutex);
+
+		g_free (primary_text);
+		g_free (secondary_text);
+
+		return response;
+	}
+
+	slot = g_new0 (SpaceDialogSlot, 1);
+	slot->fs_id = g_strdup (fs_id);
+	slot->ref_count = 1;
+	g_hash_table_insert (space_dialog_slots, slot->fs_id, slot);
+
+	g_mutex_unlock (&space_dialog_mutex);
+
+	response = run_warning (job,
+				primary_text,
+				secondary_text,
+				details_text,
+				FALSE,
+				CANCEL,
+				COPY_FORCE,
+				RETRY,
+				NULL);
+
+	g_mutex_lock (&space_dialog_mutex);
+	slot->response = response;
+	slot->answered = TRUE;
+	g_cond_broadcast (&space_dialog_cond);
+	g_hash_table_remove (space_dialog_slots, slot->fs_id);
+	slot->ref_count--;
+	if (slot->ref_count == 0) {
+		g_free (slot->fs_id);
+		g_free (slot);
+	}
+	g_mutex_unlock (&space_dialog_mutex);
+
+	return response;
+}
+
 static void
 verify_destination (CommonJob *job,
 		    GFile *dest,
@@ -3104,15 +3208,11 @@ verify_destination (CommonJob *job,
 				details = f (_("There is %S available, but %S is required."), free_size, required_size);
 			}
 
-			response = run_warning (job,
+			response = warn_not_enough_space (job,
+						dest_fs_id != NULL ? *dest_fs_id : NULL,
 						primary,
 						secondary,
-						details,
-						FALSE,
-						CANCEL,
-						COPY_FORCE,
-						RETRY,
-						NULL);
+						details);
 
 			g_free (details);
 
