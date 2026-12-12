@@ -269,6 +269,11 @@
       <summary>Whether to show desktop notifications</summary>
       <description>If set to true, Baul will show desktop notifications.</description>
     </key>
+    <key name="auto-center-progress-window" type="b">
+      <default>true</default>
+      <summary>Keep the progress window centered</summary>
+      <description>If set to true, Baul keeps the file operations progress window centered on every size change. If set to false, the window is only centered when it is shown for the first time.</description>
+    </key>
   </schema>
 
   <schema id="org.cafe.baul.icon-view" path="/org/cafe/baul/icon-view/" gettext-domain="baul">

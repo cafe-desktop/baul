@@ -258,7 +258,8 @@ get_max_height (CtkWidget *widget)
    primary monitor, the same monitor and workarea that ctk uses to
    center a window itself. The position is clamped to the workarea,
    so that a window wider or taller than it keeps its top left
-   corner at the workarea origin. */
+   corner at the workarea origin. The recentering only happens while
+   the "auto-center-progress-window" key is enabled. */
 static void
 center_progress_window (CtkWidget *window)
 {
@@ -296,6 +297,12 @@ progress_window_size_allocate (CtkWidget    *window,
                                CdkRectangle *allocation G_GNUC_UNUSED,
                                gpointer      user_data G_GNUC_UNUSED)
 {
+    if (!g_settings_get_boolean (baul_preferences,
+                                 BAUL_PREFERENCES_AUTO_CENTER_PROGRESS_WINDOW))
+    {
+        return;
+    }
+
     center_progress_window (window);
 }
 
