@@ -1101,6 +1101,7 @@ do_run_simple_dialog (gpointer _data)
 {
 	RunSimpleDialogData *data = _data;
         CtkWidget *dialog;
+	CdkScreen *screen;
 	int result;
 	int response_id;
 
@@ -1140,6 +1141,15 @@ do_run_simple_dialog (gpointer _data)
 		eel_ctk_message_dialog_set_details_label (CTK_MESSAGE_DIALOG (dialog),
 							  data->details_text);
 	}
+
+	/* Make transient for the window group, so that the dialog
+	   stacks above every other window of the application, like
+	   the progress window, which presents itself again each time
+	   an operation is added to it. */
+	screen = ctk_widget_get_screen (dialog);
+	ctk_widget_realize (dialog);
+	cdk_window_set_transient_for (ctk_widget_get_window (dialog),
+				      cdk_screen_get_root_window (screen));
 
 	/* Run it. */
         ctk_widget_show (dialog);
