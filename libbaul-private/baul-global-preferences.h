@@ -62,6 +62,9 @@ G_BEGIN_DECLS
 #define BAUL_PREFERENCES_DESKTOP_IS_HOME_DIR		"desktop-is-home-dir"
 #define BAUL_PREFERENCES_SHOW_NOTIFICATIONS             "show-notifications"
 
+/* Progress window */
+#define BAUL_PREFERENCES_AUTO_CENTER_PROGRESS_WINDOW	"auto-center-progress-window"
+
 /* Display  */
 #define BAUL_PREFERENCES_SHOW_HIDDEN_FILES  		"show-hidden-files"
 #define BAUL_PREFERENCES_SHOW_BACKUP_FILES  		"show-backup-files"
