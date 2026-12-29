@@ -17,9 +17,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: baul 2.2.0\n"
+"Project-Id-Version: baul 2.3.0\n"
 "Report-Msgid-Bugs-To: https://cafe-desktop.org\n"
-"POT-Creation-Date: 2026-07-29 10:42+0200\n"
+"POT-Creation-Date: 2026-12-12 17:46+0100\n"
 "PO-Revision-Date: 2018-03-11 14:48+0000\n"
 "Last-Translator: Микола Ткач <chistomov@gmail.com>, 2019\n"
 "Language-Team: Ukrainian (https://www.transifex.com/cafe/teams/13566/uk/)\n"
@@ -475,21 +475,21 @@ msgid ""
 msgstr "Позиція протилежного кінця виділення від вказівника у літерах."
 
 #: eel/eel-editable-label.c:3092 libbaul-private/baul-clipboard.c:456
-#: src/file-manager/fm-directory-view.c:7422
-#: src/file-manager/fm-directory-view.c:7589
+#: src/file-manager/fm-directory-view.c:7537
+#: src/file-manager/fm-directory-view.c:7704
 #: src/file-manager/fm-tree-view.c:1317
 msgid "Cu_t"
 msgstr "_Вирізати"
 
 #: eel/eel-editable-label.c:3094 libbaul-private/baul-clipboard.c:461
-#: src/file-manager/fm-directory-view.c:7426
-#: src/file-manager/fm-directory-view.c:7593
+#: src/file-manager/fm-directory-view.c:7541
+#: src/file-manager/fm-directory-view.c:7708
 #: src/file-manager/fm-tree-view.c:1326
 msgid "_Copy"
 msgstr "_Копіювати"
 
 #: eel/eel-editable-label.c:3096 libbaul-private/baul-clipboard.c:466
-#: src/file-manager/fm-directory-view.c:7430
+#: src/file-manager/fm-directory-view.c:7545
 msgid "_Paste"
 msgstr "Вст_авити"
 
@@ -512,17 +512,17 @@ msgstr "Показати _докладно"
 #: src/baul-connect-server-dialog.c:1119 src/baul-emblem-sidebar.c:295
 #: src/baul-emblem-sidebar.c:550 src/baul-location-dialog.c:199
 #: src/baul-property-browser.c:1118 src/baul-property-browser.c:1198
-#: src/file-manager/fm-directory-view.c:1215
-#: src/file-manager/fm-directory-view.c:1366
-#: src/file-manager/fm-directory-view.c:7070
-#: src/file-manager/fm-directory-view.c:10409
+#: src/file-manager/fm-directory-view.c:1216
+#: src/file-manager/fm-directory-view.c:1367
+#: src/file-manager/fm-directory-view.c:7185
+#: src/file-manager/fm-directory-view.c:10524
 msgid "_Cancel"
 msgstr "_Скасувати"
 
 #: eel/eel-stock-dialogs.c:241 libbaul-private/baul-open-with-dialog.c:986
 #: src/baul-location-dialog.c:204 src/baul-places-sidebar.c:2697
-#: src/file-manager/fm-directory-view.c:7386
-#: src/file-manager/fm-directory-view.c:8913
+#: src/file-manager/fm-directory-view.c:7501
+#: src/file-manager/fm-directory-view.c:9028
 #: src/file-manager/fm-tree-view.c:1277
 msgid "_Open"
 msgstr "_Відкрити"
@@ -540,7 +540,7 @@ msgstr "Ви можете зупинити цю операцію клацнув�
 #: libbaul-private/baul-mime-actions.c:1386 src/baul-emblem-sidebar.c:300
 #: src/baul-emblem-sidebar.c:555 src/baul-property-browser.c:1123
 #: src/baul-property-browser.c:1203 src/baul-query-editor.c:780
-#: src/file-manager/fm-directory-view.c:1220
+#: src/file-manager/fm-directory-view.c:1221
 msgid "_OK"
 msgstr "_Так"
 
@@ -655,17 +655,17 @@ msgid "_Always perform this action"
 msgstr "Зав_жди виконувати цю дію"
 
 #: libbaul-private/baul-autorun.c:1171 src/baul-places-sidebar.c:2754
-#: src/file-manager/fm-directory-view.c:7513
-#: src/file-manager/fm-directory-view.c:7541
-#: src/file-manager/fm-directory-view.c:7622
+#: src/file-manager/fm-directory-view.c:7628
+#: src/file-manager/fm-directory-view.c:7656
+#: src/file-manager/fm-directory-view.c:7737
 #: src/file-manager/fm-tree-view.c:1375
 msgid "_Eject"
 msgstr "Вит_ягнути"
 
 #: libbaul-private/baul-autorun.c:1186 src/baul-places-sidebar.c:2747
-#: src/file-manager/fm-directory-view.c:7509
-#: src/file-manager/fm-directory-view.c:7537
-#: src/file-manager/fm-directory-view.c:7618
+#: src/file-manager/fm-directory-view.c:7624
+#: src/file-manager/fm-directory-view.c:7652
+#: src/file-manager/fm-directory-view.c:7733
 #: src/file-manager/fm-tree-view.c:1366
 msgid "_Unmount"
 msgstr "_Демонтувати"
@@ -683,7 +683,7 @@ msgid "Paste the text stored on the clipboard"
 msgstr "Вставити текст з буферу обміну"
 
 #: libbaul-private/baul-clipboard.c:471
-#: src/file-manager/fm-directory-view.c:7442
+#: src/file-manager/fm-directory-view.c:7557
 msgid "Select _All"
 msgstr "Виді_лити усе"
 
@@ -705,7 +705,7 @@ msgstr "Використовувати _типові"
 
 #: libbaul-private/baul-column-utilities.c:46
 #: libbaul-private/baul-mime-application-chooser.c:276
-#: src/file-manager/fm-list-view.c:1837
+#: src/file-manager/fm-list-view.c:1971
 msgid "Name"
 msgstr "Назва"
 
@@ -888,8 +888,8 @@ msgid "Set as _Background"
 msgstr "Встановити як _тло"
 
 #: libbaul-private/baul-dnd.c:823 libbaul-private/baul-dnd.c:876
-#: libbaul-private/baul-progress-info.c:849
-#: libbaul-private/baul-progress-info.c:850
+#: libbaul-private/baul-progress-info.c:691
+#: libbaul-private/baul-progress-info.c:692
 msgid "Cancel"
 msgstr "Скасувати"
 
@@ -1110,7 +1110,7 @@ msgstr "Заборонено встановлювати групу"
 msgid "Specified group '%s' doesn't exist"
 msgstr "Вказана група «%s» не існує"
 
-#: libbaul-private/baul-file.c:6207 src/file-manager/fm-directory-view.c:2393
+#: libbaul-private/baul-file.c:6207 src/file-manager/fm-directory-view.c:2394
 #, c-format
 msgid "%'u item"
 msgid_plural "%'u items"
@@ -1176,7 +1176,7 @@ msgid "link"
 msgstr "посилання"
 
 #: libbaul-private/baul-file.c:6786 libbaul-private/baul-file-operations.c:406
-#: src/file-manager/fm-directory-view.c:10655
+#: src/file-manager/fm-directory-view.c:10770
 #, c-format
 msgid "Link to %s"
 msgstr "Посилання на %s"
@@ -1342,9 +1342,9 @@ msgid "_Retry"
 msgstr "_Повторити"
 
 #: libbaul-private/baul-file-operations.c:187 src/baul-emblem-sidebar.c:380
-#: src/file-manager/fm-directory-view.c:7474
-#: src/file-manager/fm-directory-view.c:7606
-#: src/file-manager/fm-directory-view.c:9065
+#: src/file-manager/fm-directory-view.c:7589
+#: src/file-manager/fm-directory-view.c:7721
+#: src/file-manager/fm-directory-view.c:9180
 #: src/file-manager/fm-tree-view.c:1355
 msgid "_Delete"
 msgstr "В_илучити"
@@ -1536,11 +1536,11 @@ msgstr " ("
 msgid " (%'d"
 msgstr " (%'d"
 
-#: libbaul-private/baul-file-operations.c:1375
+#: libbaul-private/baul-file-operations.c:1384
 msgid "Are you sure you want to permanently delete \"%B\" from the trash?"
 msgstr "Ви справді бажаєте остаточно вилучити \"%B\" зі смітника?"
 
-#: libbaul-private/baul-file-operations.c:1378
+#: libbaul-private/baul-file-operations.c:1387
 #, c-format
 msgid ""
 "Are you sure you want to permanently delete the %'d selected item from the "
@@ -1557,30 +1557,30 @@ msgstr[2] ""
 msgstr[3] ""
 "Ви справді бажаєте остаточно вилучити %'d виділених елементів зі смітника?"
 
-#: libbaul-private/baul-file-operations.c:1388
-#: libbaul-private/baul-file-operations.c:1454
+#: libbaul-private/baul-file-operations.c:1397
+#: libbaul-private/baul-file-operations.c:1463
 msgid "If you delete an item, it will be permanently lost."
 msgstr "Якщо Ви вилучите елемент, він буде остаточно втрачений."
 
-#: libbaul-private/baul-file-operations.c:1408
+#: libbaul-private/baul-file-operations.c:1417
 msgid "Empty all items from Trash?"
 msgstr "Вилучити усі елементи зі смітника?"
 
-#: libbaul-private/baul-file-operations.c:1412
+#: libbaul-private/baul-file-operations.c:1421
 msgid "All items in the Trash will be permanently deleted."
 msgstr "Усі елементи у смітнику будуть повністю вилучені"
 
-#: libbaul-private/baul-file-operations.c:1415
-#: libbaul-private/baul-file-operations.c:2353 src/baul-places-sidebar.c:2791
+#: libbaul-private/baul-file-operations.c:1424
+#: libbaul-private/baul-file-operations.c:2361 src/baul-places-sidebar.c:2791
 #: src/baul-trash-bar.c:196
 msgid "Empty _Trash"
 msgstr "Спо_рожнити смітник"
 
-#: libbaul-private/baul-file-operations.c:1442
+#: libbaul-private/baul-file-operations.c:1451
 msgid "Are you sure you want to permanently delete \"%B\"?"
 msgstr "Ви впевнені, що бажаєте остаточно вилучити \"%B\"?"
 
-#: libbaul-private/baul-file-operations.c:1445
+#: libbaul-private/baul-file-operations.c:1454
 #, c-format
 msgid "Are you sure you want to permanently delete the %'d selected item?"
 msgid_plural ""
@@ -1590,11 +1590,11 @@ msgstr[1] "Ви справді бажаєте остаточно вилучит�
 msgstr[2] "Ви справді бажаєте остаточно вилучити %'d вибраних елементів?"
 msgstr[3] "Ви справді бажаєте остаточно вилучити %'d вибраних елементів?"
 
-#: libbaul-private/baul-file-operations.c:1484
+#: libbaul-private/baul-file-operations.c:1493
 msgid "Are you sure you want to trash \"%B\"?"
 msgstr "Ви впевнені, що волієте вилучити \"%B\"?"
 
-#: libbaul-private/baul-file-operations.c:1487
+#: libbaul-private/baul-file-operations.c:1496
 #, c-format
 msgid "Are you sure you want to trash the %'d selected item?"
 msgid_plural "Are you sure you want to trash the %'d selected items?"
@@ -1603,16 +1603,16 @@ msgstr[1] "Ви справді бажаєте вилучити у смітник
 msgstr[2] "Ви справді бажаєте вилучити у смітник %'d виділених елементів?"
 msgstr[3] "Ви справді бажаєте вилучити у смітник %'d виділених елементів?"
 
-#: libbaul-private/baul-file-operations.c:1496
+#: libbaul-private/baul-file-operations.c:1505
 msgid "Items moved to the trash may be recovered until the trash is emptied."
 msgstr ""
 "Об’єкти, спроваджені до смітника, можна відновити, поки смітник не очищено."
 
-#: libbaul-private/baul-file-operations.c:1499
+#: libbaul-private/baul-file-operations.c:1508
 msgid "Move to _Trash"
 msgstr "Спровадити у _смітник"
 
-#: libbaul-private/baul-file-operations.c:1529
+#: libbaul-private/baul-file-operations.c:1539
 #, c-format
 msgid "%'d file left to delete"
 msgid_plural "%'d files left to delete"
@@ -1621,14 +1621,14 @@ msgstr[1] "залишилося вилучити %'d файли"
 msgstr[2] "залишилося вилучити %'d файлів"
 msgstr[3] "залишилося вилучити %'d файлів"
 
-#: libbaul-private/baul-file-operations.c:1535
+#: libbaul-private/baul-file-operations.c:1545
 msgid "Deleting files"
 msgstr "Вилучення файлів"
 
 #. Translators: %T will expand to a time like "2 minutes".
 #. * The singular/plural form will be used depending on the remaining time (i.e. the %T argument).
 #.
-#: libbaul-private/baul-file-operations.c:1552
+#: libbaul-private/baul-file-operations.c:1562
 msgid "%T left"
 msgid_plural "%T left"
 msgstr[0] "%T залишилося"
@@ -1636,15 +1636,15 @@ msgstr[1] "%T залишилося"
 msgstr[2] "%T залишилося"
 msgstr[3] "%T залишилося"
 
-#: libbaul-private/baul-file-operations.c:1620
-#: libbaul-private/baul-file-operations.c:1654
-#: libbaul-private/baul-file-operations.c:1693
-#: libbaul-private/baul-file-operations.c:1770
-#: libbaul-private/baul-file-operations.c:2599
+#: libbaul-private/baul-file-operations.c:1630
+#: libbaul-private/baul-file-operations.c:1664
+#: libbaul-private/baul-file-operations.c:1703
+#: libbaul-private/baul-file-operations.c:1780
+#: libbaul-private/baul-file-operations.c:2607
 msgid "Error while deleting."
 msgstr "Помилка при вилученні."
 
-#: libbaul-private/baul-file-operations.c:1624
+#: libbaul-private/baul-file-operations.c:1634
 msgid ""
 "Files in the folder \"%B\" cannot be deleted because you do not have "
 "permissions to see them."
@@ -1652,43 +1652,43 @@ msgstr ""
 "Неможливо вилучити файли у теці «%B», оскільки в Вас немає прав на їх "
 "перегляд."
 
-#: libbaul-private/baul-file-operations.c:1627
-#: libbaul-private/baul-file-operations.c:2659
-#: libbaul-private/baul-file-operations.c:3654
+#: libbaul-private/baul-file-operations.c:1637
+#: libbaul-private/baul-file-operations.c:2667
+#: libbaul-private/baul-file-operations.c:3877
 msgid ""
 "There was an error getting information about the files in the folder \"%B\"."
 msgstr "Помилка при отриманні відомостей про файли у теці «%B»."
 
-#: libbaul-private/baul-file-operations.c:1636
-#: libbaul-private/baul-file-operations.c:3663
+#: libbaul-private/baul-file-operations.c:1646
+#: libbaul-private/baul-file-operations.c:3886
 msgid "_Skip files"
 msgstr "_Пропустити файли"
 
-#: libbaul-private/baul-file-operations.c:1657
+#: libbaul-private/baul-file-operations.c:1667
 msgid ""
 "The folder \"%B\" cannot be deleted because you do not have permissions to "
 "read it."
 msgstr "Неможливо вилучити теку «%B», оскільки в Вас немає прав на її читання."
 
-#: libbaul-private/baul-file-operations.c:1660
-#: libbaul-private/baul-file-operations.c:2698
-#: libbaul-private/baul-file-operations.c:3699
+#: libbaul-private/baul-file-operations.c:1670
+#: libbaul-private/baul-file-operations.c:2706
+#: libbaul-private/baul-file-operations.c:3922
 msgid "There was an error reading the folder \"%B\"."
 msgstr "Помилка при читанні теки «%B»."
 
-#: libbaul-private/baul-file-operations.c:1694
+#: libbaul-private/baul-file-operations.c:1704
 msgid "Could not remove the folder %B."
 msgstr "Не вдається вилучити теку %B."
 
-#: libbaul-private/baul-file-operations.c:1771
+#: libbaul-private/baul-file-operations.c:1781
 msgid "There was an error deleting %B."
 msgstr "Помилка при вилученні %B."
 
-#: libbaul-private/baul-file-operations.c:1851
+#: libbaul-private/baul-file-operations.c:1861
 msgid "Moving files to trash"
 msgstr "Триває переміщення файлів у смітник"
 
-#: libbaul-private/baul-file-operations.c:1853
+#: libbaul-private/baul-file-operations.c:1863
 #, c-format
 msgid "%'d file left to trash"
 msgid_plural "%'d files left to trash"
@@ -1697,45 +1697,45 @@ msgstr[1] "залишилося перемістити у смітник %'d ф�
 msgstr[2] "залишилося перемістити у смітник %'d файлів"
 msgstr[3] "залишилося перемістити у смітник %'d файлів"
 
-#: libbaul-private/baul-file-operations.c:1910
+#: libbaul-private/baul-file-operations.c:1918
 msgid "Cannot move file to trash, do you want to delete immediately?"
 msgstr ""
 "Не вдається перемістити файл у смітник, бажаєте остаточно його вилучити?"
 
-#: libbaul-private/baul-file-operations.c:1911
+#: libbaul-private/baul-file-operations.c:1919
 msgid "The file \"%B\" cannot be moved to the trash."
 msgstr "Файл «%B» неможливо перемістити у смітник."
 
-#: libbaul-private/baul-file-operations.c:2096
+#: libbaul-private/baul-file-operations.c:2104
 msgid "Trashing Files"
 msgstr "Переміщення файлів у смітник"
 
-#: libbaul-private/baul-file-operations.c:2098
+#: libbaul-private/baul-file-operations.c:2106
 msgid "Deleting Files"
 msgstr "Вилучення файлів"
 
-#: libbaul-private/baul-file-operations.c:2163 src/baul-places-sidebar.c:2266
+#: libbaul-private/baul-file-operations.c:2171 src/baul-places-sidebar.c:2266
 #: src/baul-places-sidebar.c:2302
 msgid "It is now safe to remove the drive"
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:2176
+#: libbaul-private/baul-file-operations.c:2184
 msgid "Unable to eject %V"
 msgstr "Не вдається витягнути %V"
 
-#: libbaul-private/baul-file-operations.c:2178
+#: libbaul-private/baul-file-operations.c:2186
 msgid "Unable to unmount %V"
 msgstr "Не вдається демонтувати %V"
 
-#: libbaul-private/baul-file-operations.c:2214 src/baul-places-sidebar.c:2336
+#: libbaul-private/baul-file-operations.c:2222 src/baul-places-sidebar.c:2336
 msgid "Writing data to the drive -- do not unplug"
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:2338
+#: libbaul-private/baul-file-operations.c:2346
 msgid "Do you want to empty the trash before you unmount?"
 msgstr "Спорожнити смітник перед демонтуванням?"
 
-#: libbaul-private/baul-file-operations.c:2340
+#: libbaul-private/baul-file-operations.c:2348
 msgid ""
 "In order to regain the free space on this volume the trash must be emptied. "
 "All trashed items on the volume will be permanently lost."
@@ -1744,16 +1744,16 @@ msgstr ""
 "елементи, що знаходяться у смітнику на цьому томі, будуть остаточно "
 "втрачені. "
 
-#: libbaul-private/baul-file-operations.c:2347
+#: libbaul-private/baul-file-operations.c:2355
 msgid "Do _not Empty Trash"
 msgstr "_Не спорожняти смітник"
 
-#: libbaul-private/baul-file-operations.c:2468
+#: libbaul-private/baul-file-operations.c:2476
 #, c-format
 msgid "Unable to mount %s"
 msgstr "Не вдається змонтувати %s"
 
-#: libbaul-private/baul-file-operations.c:2546
+#: libbaul-private/baul-file-operations.c:2554
 #, c-format
 msgid "Preparing to copy %'d file (%S)"
 msgid_plural "Preparing to copy %'d files (%S)"
@@ -1762,7 +1762,7 @@ msgstr[1] "Триває підготовка до копіювання %'d фа�
 msgstr[2] "Триває підготовка до копіювання %'d файлів (%S)"
 msgstr[3] "Триває підготовка до копіювання %'d файлів (%S)"
 
-#: libbaul-private/baul-file-operations.c:2552
+#: libbaul-private/baul-file-operations.c:2560
 #, c-format
 msgid "Preparing to move %'d file (%S)"
 msgid_plural "Preparing to move %'d files (%S)"
@@ -1771,7 +1771,7 @@ msgstr[1] "Триває підготовка до переміщення %'d ф�
 msgstr[2] "Триває підготовка до переміщення %'d файлів (%S)"
 msgstr[3] "Триває підготовка до переміщення %'d файлів (%S)"
 
-#: libbaul-private/baul-file-operations.c:2558
+#: libbaul-private/baul-file-operations.c:2566
 #, c-format
 msgid "Preparing to delete %'d file (%S)"
 msgid_plural "Preparing to delete %'d files (%S)"
@@ -1780,7 +1780,7 @@ msgstr[1] "Триває підготовка до вилучення %'d фай�
 msgstr[2] "Триває підготовка до вилучення %'d файлів (%S)"
 msgstr[3] "Триває підготовка до вилучення %'d файлів (%S)"
 
-#: libbaul-private/baul-file-operations.c:2564
+#: libbaul-private/baul-file-operations.c:2572
 #, c-format
 msgid "Preparing to trash %'d file"
 msgid_plural "Preparing to trash %'d files"
@@ -1789,66 +1789,66 @@ msgstr[1] "Триває підготовка до переміщення %'d ф�
 msgstr[2] "Триває підготовка до переміщення %'d файлів до смітника"
 msgstr[3] "Триває підготовка до переміщення %'d файлів до смітника"
 
-#: libbaul-private/baul-file-operations.c:2595
-#: libbaul-private/baul-file-operations.c:3506
-#: libbaul-private/baul-file-operations.c:3646
-#: libbaul-private/baul-file-operations.c:3691
+#: libbaul-private/baul-file-operations.c:2603
+#: libbaul-private/baul-file-operations.c:3740
+#: libbaul-private/baul-file-operations.c:3869
+#: libbaul-private/baul-file-operations.c:3914
 msgid "Error while copying."
 msgstr "Помилка при копіюванні."
 
-#: libbaul-private/baul-file-operations.c:2597
-#: libbaul-private/baul-file-operations.c:3644
-#: libbaul-private/baul-file-operations.c:3689
+#: libbaul-private/baul-file-operations.c:2605
+#: libbaul-private/baul-file-operations.c:3867
+#: libbaul-private/baul-file-operations.c:3912
 msgid "Error while moving."
 msgstr "Помилка при перенесенні."
 
-#: libbaul-private/baul-file-operations.c:2601
+#: libbaul-private/baul-file-operations.c:2609
 msgid "Error while moving files to trash."
 msgstr "Помилка при переміщенні файлів до смітника."
 
-#: libbaul-private/baul-file-operations.c:2656
+#: libbaul-private/baul-file-operations.c:2664
 msgid ""
 "Files in the folder \"%B\" cannot be handled because you do not have "
 "permissions to see them."
 msgstr ""
 "Неможливо опрацювати файли у теці «%B», бо Ви не маєте прав на їх перегляд."
 
-#: libbaul-private/baul-file-operations.c:2695
+#: libbaul-private/baul-file-operations.c:2703
 msgid ""
 "The folder \"%B\" cannot be handled because you do not have permissions to "
 "read it."
 msgstr "Неможливо опрацювати теку «%B», бо Ви не маєте прав на її читання."
 
-#: libbaul-private/baul-file-operations.c:2773
+#: libbaul-private/baul-file-operations.c:2781
 msgid ""
 "The file \"%B\" cannot be handled because you do not have permissions to "
 "read it."
 msgstr "Неможливо опрацювати файл «%B», бо Ви не маєте прав на його читання."
 
-#: libbaul-private/baul-file-operations.c:2776
+#: libbaul-private/baul-file-operations.c:2784
 msgid "There was an error getting information about \"%B\"."
 msgstr "Помилка при отриманні відомостей про «%B»."
 
-#: libbaul-private/baul-file-operations.c:2876
-#: libbaul-private/baul-file-operations.c:2918
-#: libbaul-private/baul-file-operations.c:2951
-#: libbaul-private/baul-file-operations.c:2981
+#: libbaul-private/baul-file-operations.c:3087
+#: libbaul-private/baul-file-operations.c:3129
+#: libbaul-private/baul-file-operations.c:3177
+#: libbaul-private/baul-file-operations.c:3215
 msgid "Error while copying to \"%B\"."
 msgstr "Помилка при копіюванні до «%B»."
 
-#: libbaul-private/baul-file-operations.c:2880
+#: libbaul-private/baul-file-operations.c:3091
 msgid "You do not have permissions to access the destination folder."
 msgstr "Ви не маєте прав доступу до теки призначення."
 
-#: libbaul-private/baul-file-operations.c:2882
+#: libbaul-private/baul-file-operations.c:3093
 msgid "There was an error getting information about the destination."
 msgstr "Помилка при отриманні відомостей про місце призначення."
 
-#: libbaul-private/baul-file-operations.c:2919
+#: libbaul-private/baul-file-operations.c:3130
 msgid "The destination is not a folder."
 msgstr "Місце призначення не є текою."
 
-#: libbaul-private/baul-file-operations.c:2952
+#: libbaul-private/baul-file-operations.c:3178
 msgid ""
 "There is not enough space on the destination. Try to remove files to make "
 "space."
@@ -1856,28 +1856,41 @@ msgstr ""
 "Бракує місця на цільовому пристрої. Спробуйте вилучити якісь файли, щоб "
 "звільнити місце."
 
-#: libbaul-private/baul-file-operations.c:2954
+#: libbaul-private/baul-file-operations.c:3181
+#, c-format
+msgid ""
+"There is %S available, but %S is required.\n"
+"%S of that is needed by the other operation in progress."
+msgid_plural ""
+"There is %S available, but %S is required.\n"
+"%S of that is needed by the other %'d operations in progress."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: libbaul-private/baul-file-operations.c:3189
 #, c-format
 msgid "There is %S available, but %S is required."
 msgstr "Доступно %S, а потрібно %S."
 
-#: libbaul-private/baul-file-operations.c:2982
+#: libbaul-private/baul-file-operations.c:3216
 msgid "The destination is read-only."
 msgstr "Цільовий пристрій доступний лише для читання."
 
-#: libbaul-private/baul-file-operations.c:3040
+#: libbaul-private/baul-file-operations.c:3274
 msgid "Moving \"%B\" to \"%B\""
 msgstr "«%B» переміщується до «%B»"
 
-#: libbaul-private/baul-file-operations.c:3041
+#: libbaul-private/baul-file-operations.c:3275
 msgid "Copying \"%B\" to \"%B\""
 msgstr "«%B» копіюється до «%B»"
 
-#: libbaul-private/baul-file-operations.c:3046
+#: libbaul-private/baul-file-operations.c:3280
 msgid "Duplicating \"%B\""
 msgstr "Дублюється «%B»"
 
-#: libbaul-private/baul-file-operations.c:3054
+#: libbaul-private/baul-file-operations.c:3288
 msgid "Moving %'d file (in \"%B\") to \"%B\""
 msgid_plural "Moving %'d files (in \"%B\") to \"%B\""
 msgstr[0] "Переміщується %'d файлів (з «%B») до «%B»"
@@ -1885,7 +1898,7 @@ msgstr[1] "Переміщується %'d файлів (з «%B») до «%B»"
 msgstr[2] "Переміщується %'d файлів (з «%B») до «%B»"
 msgstr[3] "Переміщується %'d файлів (з «%B») до «%B»"
 
-#: libbaul-private/baul-file-operations.c:3058
+#: libbaul-private/baul-file-operations.c:3292
 msgid "Copying %'d file (in \"%B\") to \"%B\""
 msgid_plural "Copying %'d files (in \"%B\") to \"%B\""
 msgstr[0] "Копіюється %'d файлів (з «%B») до «%B»"
@@ -1893,7 +1906,7 @@ msgstr[1] "Копіюється %'d файлів (з «%B») до «%B»"
 msgstr[2] "Копіюється %'d файлів (з «%B») до «%B»"
 msgstr[3] "Копіюється %'d файлів (з «%B») до «%B»"
 
-#: libbaul-private/baul-file-operations.c:3066
+#: libbaul-private/baul-file-operations.c:3300
 msgid "Duplicating %'d file (in \"%B\")"
 msgid_plural "Duplicating %'d files (in \"%B\")"
 msgstr[0] "Дублюється %'d файлів (у «%B»)"
@@ -1901,7 +1914,7 @@ msgstr[1] "Дублюється %'d файлів (у «%B»)"
 msgstr[2] "Дублюється %'d файлів (у «%B»)"
 msgstr[3] "Дублюється %'d файлів (у «%B»)"
 
-#: libbaul-private/baul-file-operations.c:3076
+#: libbaul-private/baul-file-operations.c:3310
 msgid "Moving %'d file to \"%B\""
 msgid_plural "Moving %'d files to \"%B\""
 msgstr[0] "Переміщується %'d файлів у «%B»"
@@ -1909,7 +1922,7 @@ msgstr[1] "Переміщується %'d файлів у «%B»"
 msgstr[2] "Переміщується %'d файлів у «%B»"
 msgstr[3] "Переміщується %'d файлів у «%B»"
 
-#: libbaul-private/baul-file-operations.c:3080
+#: libbaul-private/baul-file-operations.c:3314
 msgid "Copying %'d file to \"%B\""
 msgid_plural "Copying %'d files to \"%B\""
 msgstr[0] "Копіюється файлів %'d до \"%B\""
@@ -1917,7 +1930,7 @@ msgstr[1] "Копіюється файлів %'d до \"%B\""
 msgstr[2] "Копіюється файлів %'d до \"%B\""
 msgstr[3] "Копіюється файлів %'d до \"%B\""
 
-#: libbaul-private/baul-file-operations.c:3086
+#: libbaul-private/baul-file-operations.c:3320
 #, c-format
 msgid "Duplicating %'d file"
 msgid_plural "Duplicating %'d files"
@@ -1926,18 +1939,12 @@ msgstr[1] "Дублюється %'d файлів"
 msgstr[2] "Дублюється %'d файлів"
 msgstr[3] "Дублюється %'d файлів"
 
-#. Translators: %S will expand to a size like "2 bytes" or "3 MB", so something like "4 kb of 4 MB"
-#: libbaul-private/baul-file-operations.c:3106
-#, c-format
-msgid "%S of %S"
-msgstr "%S з %S"
-
 #. Translators: %S will expand to a size like "2 bytes" or "3 MB", %T to a time duration like
 #. * "2 minutes". So the whole thing will be something like "2 kb of 4 MB -- 2 hours left (4kb/sec)"
 #. *
 #. * The singular/plural form will be used depending on the remaining time (i.e. the %T argument).
 #.
-#: libbaul-private/baul-file-operations.c:3119
+#: libbaul-private/baul-file-operations.c:3348
 msgid "%S of %S — %T left (%S/sec)"
 msgid_plural "%S of %S — %T left (%S/sec)"
 msgstr[0] "%S з %S — залишилося %T (%S/с)"
@@ -1945,7 +1952,13 @@ msgstr[1] "%S з %S — залишилося %T (%S/с)"
 msgstr[2] "%S з %S — залишилося %T (%S/с)"
 msgstr[3] "%S з %S — залишилося %T (%S/с)"
 
-#: libbaul-private/baul-file-operations.c:3510
+#. Translators: %S will expand to a size like "2 bytes" or "3 MB", so something like "4 kb of 4 MB"
+#: libbaul-private/baul-file-operations.c:3359
+#, c-format
+msgid "%S of %S"
+msgstr "%S з %S"
+
+#: libbaul-private/baul-file-operations.c:3744
 msgid ""
 "The folder \"%B\" cannot be copied because you do not have permissions to "
 "create it in the destination."
@@ -1953,96 +1966,96 @@ msgstr ""
 "Неможливо скопіювати теку «%B», бо Ви не маєте прав на її створення за "
 "місцем призначення."
 
-#: libbaul-private/baul-file-operations.c:3513
+#: libbaul-private/baul-file-operations.c:3747
 msgid "There was an error creating the folder \"%B\"."
 msgstr "Помилка при створенні теки «%B»."
 
-#: libbaul-private/baul-file-operations.c:3651
+#: libbaul-private/baul-file-operations.c:3874
 msgid ""
 "Files in the folder \"%B\" cannot be copied because you do not have "
 "permissions to see them."
 msgstr ""
 "Неможливо скопіювати файли з теки «%B», бо в Вас немає прав на їх перегляд."
 
-#: libbaul-private/baul-file-operations.c:3696
+#: libbaul-private/baul-file-operations.c:3919
 msgid ""
 "The folder \"%B\" cannot be copied because you do not have permissions to "
 "read it."
 msgstr "Неможливо скопіювати теку «%B», бо Ви не маєте прав на її читання."
 
-#: libbaul-private/baul-file-operations.c:3741
-#: libbaul-private/baul-file-operations.c:4442
-#: libbaul-private/baul-file-operations.c:5037
+#: libbaul-private/baul-file-operations.c:3964
+#: libbaul-private/baul-file-operations.c:4826
+#: libbaul-private/baul-file-operations.c:5399
 msgid "Error while moving \"%B\"."
 msgstr "Помилка при перенесенні «%B»."
 
-#: libbaul-private/baul-file-operations.c:3742
+#: libbaul-private/baul-file-operations.c:3965
 msgid "Could not remove the source folder."
 msgstr "Не вдається вилучити первинну теку."
 
-#: libbaul-private/baul-file-operations.c:3827
-#: libbaul-private/baul-file-operations.c:3868
-#: libbaul-private/baul-file-operations.c:4444
-#: libbaul-private/baul-file-operations.c:4516
+#: libbaul-private/baul-file-operations.c:4050
+#: libbaul-private/baul-file-operations.c:4091
+#: libbaul-private/baul-file-operations.c:4828
+#: libbaul-private/baul-file-operations.c:4899
 msgid "Error while copying \"%B\"."
 msgstr "Помилка при копіюванні «%B»."
 
-#: libbaul-private/baul-file-operations.c:3828
+#: libbaul-private/baul-file-operations.c:4051
 #, c-format
 msgid "Could not remove files from the already existing folder %F."
 msgstr "Не вдається вилучити файли з вже наявної теки %F."
 
-#: libbaul-private/baul-file-operations.c:3869
+#: libbaul-private/baul-file-operations.c:4092
 #, c-format
 msgid "Could not remove the already existing file %F."
 msgstr "Не вдається вилучити вже наявний файл %F."
 
-#: libbaul-private/baul-file-operations.c:4188
-#: libbaul-private/baul-file-operations.c:4883
+#: libbaul-private/baul-file-operations.c:4531
+#: libbaul-private/baul-file-operations.c:5246
 msgid "You cannot move a folder into itself."
 msgstr "Не можна переміщувати теку саму у себе."
 
-#: libbaul-private/baul-file-operations.c:4189
-#: libbaul-private/baul-file-operations.c:4884
+#: libbaul-private/baul-file-operations.c:4532
+#: libbaul-private/baul-file-operations.c:5247
 msgid "You cannot copy a folder into itself."
 msgstr "Не можна копіювати теку саму у себе."
 
-#: libbaul-private/baul-file-operations.c:4190
-#: libbaul-private/baul-file-operations.c:4885
+#: libbaul-private/baul-file-operations.c:4533
+#: libbaul-private/baul-file-operations.c:5248
 msgid "The destination folder is inside the source folder."
 msgstr "Місце призначення знаходиться у середині первинної теки."
 
-#: libbaul-private/baul-file-operations.c:4221
+#: libbaul-private/baul-file-operations.c:4564
 msgid "You cannot move a file over itself."
 msgstr "Не можна переміщувати файл сам у себе."
 
-#: libbaul-private/baul-file-operations.c:4222
+#: libbaul-private/baul-file-operations.c:4565
 msgid "You cannot copy a file over itself."
 msgstr "Не можна копіювати файл сам у себе."
 
-#: libbaul-private/baul-file-operations.c:4223
+#: libbaul-private/baul-file-operations.c:4566
 msgid "The source file would be overwritten by the destination."
 msgstr "Початковий файл буде переписаний файлом призначення."
 
-#: libbaul-private/baul-file-operations.c:4446
+#: libbaul-private/baul-file-operations.c:4830
 #, c-format
 msgid "Could not remove the already existing file with the same name in %F."
 msgstr "Не вдається вилучити вже наявний файл з такою самою назвою у %F."
 
-#: libbaul-private/baul-file-operations.c:4517
+#: libbaul-private/baul-file-operations.c:4900
 #, c-format
 msgid "There was an error copying the file into %F."
 msgstr "Помилка при копіюванні файлу %F."
 
-#: libbaul-private/baul-file-operations.c:4764
+#: libbaul-private/baul-file-operations.c:5127
 msgid "Copying Files"
 msgstr "Копіювання файлів"
 
-#: libbaul-private/baul-file-operations.c:4793
+#: libbaul-private/baul-file-operations.c:5156
 msgid "Preparing to Move to \"%B\""
 msgstr "Підготовка до переміщення до «%B»"
 
-#: libbaul-private/baul-file-operations.c:4797
+#: libbaul-private/baul-file-operations.c:5160
 #, c-format
 msgid "Preparing to move %'d file"
 msgid_plural "Preparing to move %'d files"
@@ -2051,20 +2064,20 @@ msgstr[1] "Підготовка до переміщення %'d файлів"
 msgstr[2] "Підготовка до переміщення %'d файлів"
 msgstr[3] "Підготовка до переміщення %'d файлів"
 
-#: libbaul-private/baul-file-operations.c:5038
+#: libbaul-private/baul-file-operations.c:5400
 #, c-format
 msgid "There was an error moving the file into %F."
 msgstr "Помилка при переміщенні файлу до %F."
 
-#: libbaul-private/baul-file-operations.c:5309
+#: libbaul-private/baul-file-operations.c:5669
 msgid "Moving Files"
 msgstr "Переміщення файлів"
 
-#: libbaul-private/baul-file-operations.c:5340
+#: libbaul-private/baul-file-operations.c:5700
 msgid "Creating links in \"%B\""
 msgstr "Створення посилань у «%B»"
 
-#: libbaul-private/baul-file-operations.c:5344
+#: libbaul-private/baul-file-operations.c:5704
 #, c-format
 msgid "Making link to %'d file"
 msgid_plural "Making links to %'d files"
@@ -2073,58 +2086,58 @@ msgstr[1] "Триває створення посилань на %'d файли"
 msgstr[2] "Триває створення посилань на %'d файлів"
 msgstr[3] "Триває створення посилань на %'d файлів"
 
-#: libbaul-private/baul-file-operations.c:5476
+#: libbaul-private/baul-file-operations.c:5836
 msgid "Error while creating link to %B."
 msgstr "Помилка при створенні посилання на %B."
 
-#: libbaul-private/baul-file-operations.c:5478
+#: libbaul-private/baul-file-operations.c:5838
 msgid "Symbolic links only supported for local files"
 msgstr "Символьні посилання підтримуються лише для локальних файлів"
 
-#: libbaul-private/baul-file-operations.c:5481
+#: libbaul-private/baul-file-operations.c:5841
 msgid "The target doesn't support symbolic links."
 msgstr "Мета призначення не підтримує символьні посилання"
 
-#: libbaul-private/baul-file-operations.c:5484
+#: libbaul-private/baul-file-operations.c:5844
 #, c-format
 msgid "There was an error creating the symlink in %F."
 msgstr "Помилка при створенні символьного посилання у %F."
 
-#: libbaul-private/baul-file-operations.c:5801
+#: libbaul-private/baul-file-operations.c:6157
 msgid "Setting permissions"
 msgstr "Триває встановлення прав"
 
 #. Translators: the initial name of a new folder
-#: libbaul-private/baul-file-operations.c:6062
+#: libbaul-private/baul-file-operations.c:6418
 msgid "untitled folder"
 msgstr "неназвана тека"
 
 #. Translators: the initial name of a new empty file
-#: libbaul-private/baul-file-operations.c:6070
+#: libbaul-private/baul-file-operations.c:6426
 msgid "new file"
 msgstr "новий файл"
 
-#: libbaul-private/baul-file-operations.c:6242
+#: libbaul-private/baul-file-operations.c:6597
 msgid "Error while creating directory %B."
 msgstr "Помилка при створенні каталогу %B."
 
-#: libbaul-private/baul-file-operations.c:6244
+#: libbaul-private/baul-file-operations.c:6599
 msgid "Error while creating file %B."
 msgstr "Помилка при створенні файлу %B."
 
-#: libbaul-private/baul-file-operations.c:6246
+#: libbaul-private/baul-file-operations.c:6601
 #, c-format
 msgid "There was an error creating the directory in %F."
 msgstr "Помилка при створенні каталогу у %F."
 
-#: libbaul-private/baul-file-operations.c:6525
+#: libbaul-private/baul-file-operations.c:6879
 msgid "Emptying Trash"
 msgstr "Спорожнення смітника"
 
-#: libbaul-private/baul-file-operations.c:6574
-#: libbaul-private/baul-file-operations.c:6615
-#: libbaul-private/baul-file-operations.c:6650
-#: libbaul-private/baul-file-operations.c:6685
+#: libbaul-private/baul-file-operations.c:6926
+#: libbaul-private/baul-file-operations.c:6967
+#: libbaul-private/baul-file-operations.c:7002
+#: libbaul-private/baul-file-operations.c:7037
 msgid "Unable to mark launcher trusted (executable)"
 msgstr "Не вдається позначити пускач довіреним (виконуваним)"
 
@@ -2137,7 +2150,7 @@ msgstr "Не вдається визначити початкове розташ
 msgid "The item cannot be restored from trash"
 msgstr "Елемент неможливо відновити зі смітника."
 
-#: libbaul-private/baul-icon-container.c:2921
+#: libbaul-private/baul-icon-container.c:2926
 msgid "The selection rectangle"
 msgstr "Прямокутник вибору"
 
@@ -2161,10 +2174,10 @@ msgid "This link cannot be used, because its target \"%s\" doesn't exist."
 msgstr "Це посилання не може бути використане бо мети \"%s\" не існує."
 
 #: libbaul-private/baul-mime-actions.c:751
-#: src/file-manager/fm-directory-view.c:7470
-#: src/file-manager/fm-directory-view.c:7602
-#: src/file-manager/fm-directory-view.c:8711
-#: src/file-manager/fm-directory-view.c:9044
+#: src/file-manager/fm-directory-view.c:7585
+#: src/file-manager/fm-directory-view.c:7717
+#: src/file-manager/fm-directory-view.c:8826
+#: src/file-manager/fm-directory-view.c:9159
 #: src/file-manager/fm-tree-view.c:1346
 msgid "Mo_ve to Trash"
 msgstr "Пере_містити у смітник"
@@ -2192,7 +2205,7 @@ msgid "_Run"
 msgstr "_Виконати"
 
 #: libbaul-private/baul-mime-actions.c:1190
-#: src/file-manager/fm-directory-view.c:658
+#: src/file-manager/fm-directory-view.c:659
 msgid "Are you sure you want to open all files?"
 msgstr "Ви справді бажаєте відкрити усі файли?"
 
@@ -2214,10 +2227,10 @@ msgstr[1] "Буде відкрито %d окремих вікна."
 msgstr[2] "Буде відкрито %d окремих вікон."
 msgstr[3] "Буде відкрито %d окремих вікон."
 
-#: libbaul-private/baul-mime-actions.c:1277 src/baul-window-manage-views.c:2134
-#: src/baul-window-manage-views.c:2142 src/baul-window-manage-views.c:2162
-#: src/baul-window-manage-views.c:2176 src/baul-window-manage-views.c:2182
-#: src/baul-window-manage-views.c:2209
+#: libbaul-private/baul-mime-actions.c:1277 src/baul-window-manage-views.c:2356
+#: src/baul-window-manage-views.c:2364 src/baul-window-manage-views.c:2384
+#: src/baul-window-manage-views.c:2398 src/baul-window-manage-views.c:2404
+#: src/baul-window-manage-views.c:2431
 #, c-format
 msgid "Could not display \"%s\"."
 msgstr "Не вдається показати \"%s\"."
@@ -2275,12 +2288,12 @@ msgstr "Вважати _перевіреним"
 
 #: libbaul-private/baul-mime-actions.c:2038
 #: libbaul-private/baul-mime-actions.c:2349
-#: src/file-manager/fm-directory-view.c:6446
+#: src/file-manager/fm-directory-view.c:6561
 msgid "Unable to mount location"
 msgstr "Не вдається змонтувати місце розташування"
 
 #: libbaul-private/baul-mime-actions.c:2437
-#: src/file-manager/fm-directory-view.c:6620
+#: src/file-manager/fm-directory-view.c:6735
 msgid "Unable to start location"
 msgstr "Не вдається запустити місце розташування"
 
@@ -2527,37 +2540,11 @@ msgstr ""
 msgid "Details: "
 msgstr "Докладно: "
 
-#: libbaul-private/baul-progress-info.c:246
+#: libbaul-private/baul-progress-info.c:329
 msgid "File Operations"
 msgstr "Дії над файлами"
 
-#: libbaul-private/baul-progress-info.c:318
-msgid "paused"
-msgstr "зупинено"
-
-#: libbaul-private/baul-progress-info.c:321
-msgid "pausing"
-msgstr "зупиняється"
-
-#: libbaul-private/baul-progress-info.c:324
-msgid "queued"
-msgstr "поставлено в чергу"
-
-#: libbaul-private/baul-progress-info.c:327
-msgid "queuing"
-msgstr "ставиться в чергу"
-
-#: libbaul-private/baul-progress-info.c:415
-#: libbaul-private/baul-progress-info.c:416
-msgid "Pause"
-msgstr "Павза"
-
-#: libbaul-private/baul-progress-info.c:421
-#: libbaul-private/baul-progress-info.c:422
-msgid "Resume"
-msgstr "Продовжити"
-
-#: libbaul-private/baul-progress-info.c:609
+#: libbaul-private/baul-progress-info.c:522
 #, c-format
 msgid "%'d file operation active"
 msgid_plural "%'d file operations active"
@@ -2566,17 +2553,12 @@ msgstr[1] "Триває %'d дії над файлами"
 msgstr[2] "Триває %'d дій над файлами"
 msgstr[3] "Триває %'d дій над файлами"
 
-#: libbaul-private/baul-progress-info.c:631
+#: libbaul-private/baul-progress-info.c:544
 msgid "Process completed"
 msgstr "Процес завершено"
 
-#: libbaul-private/baul-progress-info.c:806
-#: libbaul-private/baul-progress-info.c:807
-msgid "Queue"
-msgstr "Черга"
-
-#: libbaul-private/baul-progress-info.c:1007
-#: libbaul-private/baul-progress-info.c:1028
+#: libbaul-private/baul-progress-info.c:837
+#: libbaul-private/baul-progress-info.c:858
 msgid "Preparing"
 msgstr "Триває підготовка"
 
@@ -2592,181 +2574,181 @@ msgstr "Пошук"
 msgid "Search for \"%s\""
 msgstr "Пошук \"%s\""
 
-#: libbaul-private/baul-undostack-manager.c:1239
+#: libbaul-private/baul-undostack-manager.c:1256
 #, c-format
 msgid "Delete %d copied items"
 msgstr "Вилучити %d скопійованих елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1242
-#: libbaul-private/baul-undostack-manager.c:1252
-#: libbaul-private/baul-undostack-manager.c:1283
+#: libbaul-private/baul-undostack-manager.c:1259
+#: libbaul-private/baul-undostack-manager.c:1269
+#: libbaul-private/baul-undostack-manager.c:1300
 #, c-format
 msgid "Delete '%s'"
 msgstr "Вилучити '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1249
+#: libbaul-private/baul-undostack-manager.c:1266
 #, c-format
 msgid "Delete %d duplicated items"
 msgstr "Вилучити %d дубльованих елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1260
+#: libbaul-private/baul-undostack-manager.c:1277
 #, c-format
 msgid "Move %d items back to '%s'"
 msgstr "Перемістити %d елементів назад у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1264
+#: libbaul-private/baul-undostack-manager.c:1281
 #, c-format
 msgid "Move '%s' back to '%s'"
 msgstr "Перемістити «%s» назад у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1273
-#: libbaul-private/baul-undostack-manager.c:1440
+#: libbaul-private/baul-undostack-manager.c:1290
+#: libbaul-private/baul-undostack-manager.c:1457
 #, c-format
 msgid "Rename '%s' as '%s'"
 msgstr "Змінити назву «%s» на «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1292
-#: libbaul-private/baul-undostack-manager.c:1487
+#: libbaul-private/baul-undostack-manager.c:1309
+#: libbaul-private/baul-undostack-manager.c:1504
 #, c-format
 msgid "Restore %d items from trash"
 msgstr "Повернути %d елементів зі смітника"
 
-#: libbaul-private/baul-undostack-manager.c:1300
+#: libbaul-private/baul-undostack-manager.c:1317
 #, c-format
 msgid "Restore '%s' to '%s'"
 msgstr "Повернути «%s» до «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1311
+#: libbaul-private/baul-undostack-manager.c:1328
 #, c-format
 msgid "Move %d items back to trash"
 msgstr "Перемістити %d елементів назад у смітник"
 
-#: libbaul-private/baul-undostack-manager.c:1314
+#: libbaul-private/baul-undostack-manager.c:1331
 #, c-format
 msgid "Move '%s' back to trash"
 msgstr "Перемістити «%s» назад у смітник"
 
-#: libbaul-private/baul-undostack-manager.c:1323
+#: libbaul-private/baul-undostack-manager.c:1340
 #, c-format
 msgid "Delete links to %d items"
 msgstr "Вилучити посилання на %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1326
+#: libbaul-private/baul-undostack-manager.c:1343
 #, c-format
 msgid "Delete link to '%s'"
 msgstr "Вилучити посилання на «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1336
+#: libbaul-private/baul-undostack-manager.c:1353
 #, c-format
 msgid "Restore original permissions of items enclosed in '%s'"
 msgstr "Повернути початкові права елементів, укладених у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1344
+#: libbaul-private/baul-undostack-manager.c:1361
 #, c-format
 msgid "Restore original permissions of '%s'"
 msgstr "Повернути початкові права у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1353
+#: libbaul-private/baul-undostack-manager.c:1370
 #, c-format
 msgid "Restore group of '%s' to '%s'"
 msgstr "Повернути групу «%s» на «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1363
+#: libbaul-private/baul-undostack-manager.c:1380
 #, c-format
 msgid "Restore owner of '%s' to '%s'"
 msgstr "Повернути власника «%s» на «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1402
+#: libbaul-private/baul-undostack-manager.c:1419
 #, c-format
 msgid "Copy %d items to '%s'"
 msgstr "Скопіювати %d елементів у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1406
+#: libbaul-private/baul-undostack-manager.c:1423
 #, c-format
 msgid "Copy '%s' to '%s'"
 msgstr "Скопіювати «%s» у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1414
+#: libbaul-private/baul-undostack-manager.c:1431
 #, c-format
 msgid "Duplicate of %d items in '%s'"
 msgstr "Дублікати %d елементів у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1419
+#: libbaul-private/baul-undostack-manager.c:1436
 #, c-format
 msgid "Duplicate '%s' in '%s'"
 msgstr "Дублікат «%s» у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1427
+#: libbaul-private/baul-undostack-manager.c:1444
 #, c-format
 msgid "Move %d items to '%s'"
 msgstr "Перемістити %d елементів у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1431
+#: libbaul-private/baul-undostack-manager.c:1448
 #, c-format
 msgid "Move '%s' to '%s'"
 msgstr "Перемістити «%s» у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1449
+#: libbaul-private/baul-undostack-manager.c:1466
 #, c-format
 msgid "Create new file '%s' from template "
 msgstr "Створити новий файл «%s» з шаблону"
 
-#: libbaul-private/baul-undostack-manager.c:1456
+#: libbaul-private/baul-undostack-manager.c:1473
 #, c-format
 msgid "Create an empty file '%s'"
 msgstr "Створити порожній файл «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1463
+#: libbaul-private/baul-undostack-manager.c:1480
 #, c-format
 msgid "Create a new folder '%s'"
 msgstr "Створити нову теку «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1471
+#: libbaul-private/baul-undostack-manager.c:1488
 #, c-format
 msgid "Move %d items to trash"
 msgstr "Перемістити %d елементів у смітник"
 
-#: libbaul-private/baul-undostack-manager.c:1477
+#: libbaul-private/baul-undostack-manager.c:1494
 #, c-format
 msgid "Move '%s' to trash"
 msgstr "Перемістити «%s» у смітник"
 
-#: libbaul-private/baul-undostack-manager.c:1490
+#: libbaul-private/baul-undostack-manager.c:1507
 #, c-format
 msgid "Restore '%s' from trash"
 msgstr "Повернути «%s» зі смітника"
 
-#: libbaul-private/baul-undostack-manager.c:1499
+#: libbaul-private/baul-undostack-manager.c:1516
 #, c-format
 msgid "Create links to %d items"
 msgstr "Створити посилання на %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1502
+#: libbaul-private/baul-undostack-manager.c:1519
 #, c-format
 msgid "Create link to '%s'"
 msgstr "Створити посилання на «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1511
+#: libbaul-private/baul-undostack-manager.c:1528
 #, c-format
 msgid "Set permissions of items enclosed in '%s'"
 msgstr "Виставити права на елементи, укладені у «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1519
+#: libbaul-private/baul-undostack-manager.c:1536
 #, c-format
 msgid "Set permissions of '%s'"
 msgstr "Виставити права на «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1528
+#: libbaul-private/baul-undostack-manager.c:1545
 #, c-format
 msgid "Set group of '%s' to '%s'"
 msgstr "Виставити групу «%s» як «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1538
+#: libbaul-private/baul-undostack-manager.c:1555
 #, c-format
 msgid "Set owner of '%s' to '%s'"
 msgstr "Виставити власника «%s» як «%s»"
 
-#: libbaul-private/baul-undostack-manager.c:1570
+#: libbaul-private/baul-undostack-manager.c:1587
 #, c-format
 msgid "_Undo copy of %d item"
 msgid_plural "_Undo copy of %d items"
@@ -2775,7 +2757,7 @@ msgstr[1] "_Скасувати копіювання %d елементів"
 msgstr[2] "_Скасувати копіювання %d елементів"
 msgstr[3] "_Скасувати копіювання %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1575
+#: libbaul-private/baul-undostack-manager.c:1592
 #, c-format
 msgid "_Undo duplicate of %d item"
 msgid_plural "_Undo duplicate of %d items"
@@ -2784,7 +2766,7 @@ msgstr[1] "_Скасувати дублювання %d елементів"
 msgstr[2] "_Скасувати дублювання %d елементів"
 msgstr[3] "_Скасувати дублювання %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1580
+#: libbaul-private/baul-undostack-manager.c:1597
 #, c-format
 msgid "_Undo move of %d item"
 msgid_plural "_Undo move of %d items"
@@ -2793,7 +2775,7 @@ msgstr[1] "_Скасувати переміщення %d елементів"
 msgstr[2] "_Скасувати переміщення %d елементів"
 msgstr[3] "_Скасувати переміщення %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1585
+#: libbaul-private/baul-undostack-manager.c:1602
 #, c-format
 msgid "_Undo rename of %d item"
 msgid_plural "_Undo rename of %d items"
@@ -2802,15 +2784,15 @@ msgstr[1] "_Скасувати зміну назв %d елементів"
 msgstr[2] "_Скасувати зміну назв %d елементів"
 msgstr[3] "_Скасувати зміну назв %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1589
+#: libbaul-private/baul-undostack-manager.c:1606
 msgid "_Undo creation of an empty file"
 msgstr "_Скасувати створення порожнього файлу"
 
-#: libbaul-private/baul-undostack-manager.c:1592
+#: libbaul-private/baul-undostack-manager.c:1609
 msgid "_Undo creation of a file from template"
 msgstr "_Скасувати створення файлу з шаблону"
 
-#: libbaul-private/baul-undostack-manager.c:1596
+#: libbaul-private/baul-undostack-manager.c:1613
 #, c-format
 msgid "_Undo creation of %d folder"
 msgid_plural "_Undo creation of %d folders"
@@ -2819,7 +2801,7 @@ msgstr[1] "_Скасувати створення %d тек"
 msgstr[2] "_Скасувати створення %d тек"
 msgstr[3] "_Скасувати створення %d тек"
 
-#: libbaul-private/baul-undostack-manager.c:1601
+#: libbaul-private/baul-undostack-manager.c:1618
 #, c-format
 msgid "_Undo move to trash of %d item"
 msgid_plural "_Undo move to trash of %d items"
@@ -2828,7 +2810,7 @@ msgstr[1] "_Скасувати переміщення у смітник %d ел�
 msgstr[2] "_Скасувати переміщення у смітник %d елементів"
 msgstr[3] "_Скасувати переміщення у смітник %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1606
+#: libbaul-private/baul-undostack-manager.c:1623
 #, c-format
 msgid "_Undo restore from trash of %d item"
 msgid_plural "_Undo restore from trash of %d items"
@@ -2837,7 +2819,7 @@ msgstr[1] "_Скасувати відновлення зі смітника %d �
 msgstr[2] "_Скасувати відновлення зі смітника %d елементів"
 msgstr[3] "_Скасувати відновлення зі смітника %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1611
+#: libbaul-private/baul-undostack-manager.c:1628
 #, c-format
 msgid "_Undo create link to %d item"
 msgid_plural "_Undo create link to %d items"
@@ -2846,7 +2828,7 @@ msgstr[1] "_Скасувати створення посилання на %d е�
 msgstr[2] "_Скасувати створення посилання на %d елементів"
 msgstr[3] "_Скасувати створення посилання на %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1616
+#: libbaul-private/baul-undostack-manager.c:1633
 #, c-format
 msgid "_Undo delete of %d item"
 msgid_plural "_Undo delete of %d items"
@@ -2855,7 +2837,7 @@ msgstr[1] "_Скасувати вилучення %d елементів"
 msgstr[2] "_Скасувати вилучення %d елементів"
 msgstr[3] "_Скасувати вилучення %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1621
+#: libbaul-private/baul-undostack-manager.c:1638
 #, c-format
 msgid "Undo recursive change permissions of %d item"
 msgid_plural "Undo recursive change permissions of %d items"
@@ -2864,7 +2846,7 @@ msgstr[1] "Скасувати рекурсивну зміну прав %d еле
 msgstr[2] "Скасувати рекурсивну зміну прав %d елементів"
 msgstr[3] "Скасувати рекурсивну зміну прав %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1627
+#: libbaul-private/baul-undostack-manager.c:1644
 #, c-format
 msgid "Undo change permissions of %d item"
 msgid_plural "Undo change permissions of %d items"
@@ -2873,7 +2855,7 @@ msgstr[1] "Скасувати зміну прав %d елементів"
 msgstr[2] "Скасувати зміну прав %d елементів"
 msgstr[3] "Скасувати зміну прав %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1632
+#: libbaul-private/baul-undostack-manager.c:1649
 #, c-format
 msgid "Undo change group of %d item"
 msgid_plural "Undo change group of %d items"
@@ -2882,7 +2864,7 @@ msgstr[1] "Скасувати зміну групи %d елементів"
 msgstr[2] "Скасувати зміну групи %d елементів"
 msgstr[3] "Скасувати зміну групи %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1637
+#: libbaul-private/baul-undostack-manager.c:1654
 #, c-format
 msgid "Undo change owner of %d item"
 msgid_plural "Undo change owner of %d items"
@@ -2891,7 +2873,7 @@ msgstr[1] "Скасувати зміну власника %d елементів"
 msgstr[2] "Скасувати зміну власника %d елементів"
 msgstr[3] "Скасувати зміну власника %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1665
+#: libbaul-private/baul-undostack-manager.c:1682
 #, c-format
 msgid "_Redo copy of %d item"
 msgid_plural "_Redo copy of %d items"
@@ -2900,7 +2882,7 @@ msgstr[1] "_Повернути копіювання %d елементів"
 msgstr[2] "_Повернути копіювання %d елементів"
 msgstr[3] "_Повернути копіювання %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1670
+#: libbaul-private/baul-undostack-manager.c:1687
 #, c-format
 msgid "_Redo duplicate of %d item"
 msgid_plural "_Redo duplicate of %d items"
@@ -2909,7 +2891,7 @@ msgstr[1] "_Повернути дублювання %d елементів"
 msgstr[2] "_Повернути дублювання %d елементів"
 msgstr[3] "_Повернути дублювання %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1675
+#: libbaul-private/baul-undostack-manager.c:1692
 #, c-format
 msgid "_Redo move of %d item"
 msgid_plural "_Redo move of %d items"
@@ -2918,7 +2900,7 @@ msgstr[1] "_Повернути переміщення %d елементів"
 msgstr[2] "_Повернути переміщення %d елементів"
 msgstr[3] "_Повернути переміщення %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1680
+#: libbaul-private/baul-undostack-manager.c:1697
 #, c-format
 msgid "_Redo rename of %d item"
 msgid_plural "_Redo rename of %d items"
@@ -2927,15 +2909,15 @@ msgstr[1] "_Повернути зміну назв %d елементів"
 msgstr[2] "_Повернути зміну назв %d елементів"
 msgstr[3] "_Повернути зміну назв %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1684
+#: libbaul-private/baul-undostack-manager.c:1701
 msgid "_Redo creation of an empty file"
 msgstr "_Повернути створення порожнього файлу"
 
-#: libbaul-private/baul-undostack-manager.c:1687
+#: libbaul-private/baul-undostack-manager.c:1704
 msgid "_Redo creation of a file from template"
 msgstr "_Повернути створення файлу з шаблону"
 
-#: libbaul-private/baul-undostack-manager.c:1691
+#: libbaul-private/baul-undostack-manager.c:1708
 #, c-format
 msgid "_Redo creation of %d folder"
 msgid_plural "_Redo creation of %d folders"
@@ -2944,7 +2926,7 @@ msgstr[1] "_Повернути створення %d тек"
 msgstr[2] "_Повернути створення %d тек"
 msgstr[3] "_Повернути створення %d тек"
 
-#: libbaul-private/baul-undostack-manager.c:1696
+#: libbaul-private/baul-undostack-manager.c:1713
 #, c-format
 msgid "_Redo move to trash of %d item"
 msgid_plural "_Redo move to trash of %d items"
@@ -2953,7 +2935,7 @@ msgstr[1] "_Повернути переміщення у смітник %d ел�
 msgstr[2] "_Повернути переміщення у смітник %d елементів"
 msgstr[3] "_Повернути переміщення у смітник %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1701
+#: libbaul-private/baul-undostack-manager.c:1718
 #, c-format
 msgid "_Redo restore from trash of %d item"
 msgid_plural "_Redo restore from trash of %d items"
@@ -2962,7 +2944,7 @@ msgstr[1] "_Повернути відновлення зі смітника %d �
 msgstr[2] "_Повернути відновлення зі смітника %d елементів"
 msgstr[3] "_Повернути відновлення зі смітника %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1706
+#: libbaul-private/baul-undostack-manager.c:1723
 #, c-format
 msgid "_Redo create link to %d item"
 msgid_plural "_Redo create link to %d items"
@@ -2971,7 +2953,7 @@ msgstr[1] "_Повернути створення посилання на %d е�
 msgstr[2] "_Повернути створення посилання на %d елементів"
 msgstr[3] "_Повернути створення посилання на %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1711
+#: libbaul-private/baul-undostack-manager.c:1728
 #, c-format
 msgid "_Redo delete of %d item"
 msgid_plural "_Redo delete of %d items"
@@ -2980,7 +2962,7 @@ msgstr[1] "_Повернути вилучення %d елементів"
 msgstr[2] "_Повернути вилучення %d елементів"
 msgstr[3] "_Повернути вилучення %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1716
+#: libbaul-private/baul-undostack-manager.c:1733
 #, c-format
 msgid "Redo recursive change permissions of %d item"
 msgid_plural "Redo recursive change permissions of %d items"
@@ -2989,7 +2971,7 @@ msgstr[1] "Повернути рекурсивну зміну прав %d еле
 msgstr[2] "Повернути рекурсивну зміну прав %d елементів"
 msgstr[3] "Повернути рекурсивну зміну прав %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1722
+#: libbaul-private/baul-undostack-manager.c:1739
 #, c-format
 msgid "Redo change permissions of %d item"
 msgid_plural "Redo change permissions of %d items"
@@ -2998,7 +2980,7 @@ msgstr[1] "Повернути зміну прав %d елементів"
 msgstr[2] "Повернути зміну прав %d елементів"
 msgstr[3] "Повернути зміну прав %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1727
+#: libbaul-private/baul-undostack-manager.c:1744
 #, c-format
 msgid "Redo change group of %d item"
 msgid_plural "Redo change group of %d items"
@@ -3007,7 +2989,7 @@ msgstr[1] "Повернути зміну групи %d елементів"
 msgstr[2] "Повернути зміну групи %d елементів"
 msgstr[3] "Повернути зміну групи %d елементів"
 
-#: libbaul-private/baul-undostack-manager.c:1732
+#: libbaul-private/baul-undostack-manager.c:1749
 #, c-format
 msgid "Redo change owner of %d item"
 msgid_plural "Redo change owner of %d items"
@@ -3498,11 +3480,22 @@ msgstr "Чи показувати сповіщення стільниці"
 msgid "If set to true, Baul will show desktop notifications."
 msgstr "Якщо встановлено значення true, Baul покаже сповіщення на стільниці."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:277
+#: libbaul-private/org.cafe.baul.gschema.xml:274
+msgid "Keep the progress window centered"
+msgstr ""
+
+#: libbaul-private/org.cafe.baul.gschema.xml:275
+msgid ""
+"If set to true, Baul keeps the file operations progress window centered on "
+"every size change. If set to false, the window is only centered when it is "
+"shown for the first time."
+msgstr ""
+
+#: libbaul-private/org.cafe.baul.gschema.xml:282
 msgid "List of possible captions on icons"
 msgstr "Перелік можливих підписів до піктограм"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:278
+#: libbaul-private/org.cafe.baul.gschema.xml:283
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -3516,49 +3509,49 @@ msgstr ""
 "\"date_accessed\", \"owner\", \"group\", \"permissions\", "
 "\"octal_permissions\" та \"mime_type\"."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:286
+#: libbaul-private/org.cafe.baul.gschema.xml:291
 msgid "Use tighter layout in new windows"
 msgstr "Використовувати щільне розташування піктограм у нових вікнах"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:287
+#: libbaul-private/org.cafe.baul.gschema.xml:292
 msgid "If true, icons will be laid out tighter by default in new windows."
 msgstr ""
 "Якщо встановлено, у нових вікнах буде використовуватися щільне розташування "
 "піктограм."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:291
+#: libbaul-private/org.cafe.baul.gschema.xml:296
 msgid "Put labels beside icons"
 msgstr "Показувати позначки поруч з пікторамами"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:292
+#: libbaul-private/org.cafe.baul.gschema.xml:297
 msgid ""
 "If true, labels will be placed beside icons rather than underneath them."
 msgstr ""
 "Якщо встановлено, підписи будуть розташовані збоку від піктограм, а не під "
 "ними."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:296
+#: libbaul-private/org.cafe.baul.gschema.xml:301
 msgid "Default icon zoom level"
 msgstr "Типове мірило піктограми"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:297
+#: libbaul-private/org.cafe.baul.gschema.xml:302
 msgid "Default zoom level used by the icon view."
 msgstr "Типове мірило для режиму перегляду у вигляді піктограми."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:301
+#: libbaul-private/org.cafe.baul.gschema.xml:306
 msgid "Default Thumbnail Icon Size"
 msgstr "Типовий розмір піктограми мініатюри"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:302
+#: libbaul-private/org.cafe.baul.gschema.xml:307
 msgid "The default size of an icon for a thumbnail in the icon view."
 msgstr "Типовий розмір мініатюри при перегляді мініатюр."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:306
-#: libbaul-private/org.cafe.baul.gschema.xml:425
+#: libbaul-private/org.cafe.baul.gschema.xml:311
+#: libbaul-private/org.cafe.baul.gschema.xml:430
 msgid "Text Ellipsis Limit"
 msgstr "Обмеження опускання у тексті"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:307
+#: libbaul-private/org.cafe.baul.gschema.xml:312
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
 "ellipses, depending on the zoom level. Each of the list entries is of the "
@@ -3590,19 +3583,19 @@ msgstr ""
 "(33%), smaller (50%), small (66%), standard (100%), large (150%), larger "
 "(200%), largest (400%)"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:332
+#: libbaul-private/org.cafe.baul.gschema.xml:337
 msgid "Default compact view zoom level"
 msgstr "Типове мірило компактного перегляду"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:333
+#: libbaul-private/org.cafe.baul.gschema.xml:338
 msgid "Default zoom level used by the compact view."
 msgstr "Типове мірило для режиму перегляду у компактному вигляді."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:337
+#: libbaul-private/org.cafe.baul.gschema.xml:342
 msgid "All columns have same width"
 msgstr "Усі стовпчики однакової ширини"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:338
+#: libbaul-private/org.cafe.baul.gschema.xml:343
 msgid ""
 "If this preference is set, all columns in the compact view have the same "
 "width. Otherwise, the width of each column is determined seperately."
@@ -3610,35 +3603,35 @@ msgstr ""
 "Якщо встановлено, усі стовпчики у компактному вигляді мають однакову ширину. "
 "У иньшому випадку, ширина кожного стовпчика визначається окремо."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:345
+#: libbaul-private/org.cafe.baul.gschema.xml:350
 msgid "Default list zoom level"
 msgstr "Типове мірило переліку"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:346
+#: libbaul-private/org.cafe.baul.gschema.xml:351
 msgid "Default zoom level used by the list view."
 msgstr "Типове мірило для режиму перегляду у вигляді переліку."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:350
+#: libbaul-private/org.cafe.baul.gschema.xml:355
 msgid "Default list of columns visible in the list view"
 msgstr "Типовий перелік стовпчиків, видимий у графічному елементі переліку"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:351
+#: libbaul-private/org.cafe.baul.gschema.xml:356
 msgid "Default list of columns visible in the list view."
 msgstr "Типовий перелік стовпчиків, видимий у графічному елементі переліку."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:355
+#: libbaul-private/org.cafe.baul.gschema.xml:360
 msgid "Default column order in the list view"
 msgstr "Типовий порядок стовпчиків у графічному елементі переліку"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:356
+#: libbaul-private/org.cafe.baul.gschema.xml:361
 msgid "Default column order in the list view."
 msgstr "Типовий порядок стовпчиків у графічному елементі переліку."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:367
+#: libbaul-private/org.cafe.baul.gschema.xml:372
 msgid "Only show folders in the tree side pane"
 msgstr "У бічній панелі \"Дерево\" показуються лише каталоги"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:368
+#: libbaul-private/org.cafe.baul.gschema.xml:373
 msgid ""
 "If set to true, Baul will only show folders in the tree side pane. Otherwise "
 "it will show both folders and files."
@@ -3647,19 +3640,19 @@ msgstr ""
 "показуватися лише каталоги.  У иншому випадку, показуватимуться як файли, "
 "так і каталоги."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:375
+#: libbaul-private/org.cafe.baul.gschema.xml:380
 msgid "Desktop font"
 msgstr "Шрифт стільниці"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:376
+#: libbaul-private/org.cafe.baul.gschema.xml:381
 msgid "The font description used for the icons on the desktop."
 msgstr "Шрифт опису, що використовується для піктограм на стільниці."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:380
+#: libbaul-private/org.cafe.baul.gschema.xml:385
 msgid "Home icon visible on desktop"
 msgstr "Піктограма домівки присутня на стільниці"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:381
+#: libbaul-private/org.cafe.baul.gschema.xml:386
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
@@ -3667,21 +3660,21 @@ msgstr ""
 "Якщо встановлено, на стільниці буде показано піктограму, що посилається на "
 "домашню теку."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:385
+#: libbaul-private/org.cafe.baul.gschema.xml:390
 msgid "Computer icon visible on desktop"
 msgstr "Піктограма комп'ютера на стільниці"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:386
+#: libbaul-private/org.cafe.baul.gschema.xml:391
 msgid ""
 "If this is set to true, an icon linking to the computer location will be put "
 "on the desktop."
 msgstr "Якщо встановлено, на стільниці буде показано піктограму комп'ютера."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:390
+#: libbaul-private/org.cafe.baul.gschema.xml:395
 msgid "Trash icon visible on desktop"
 msgstr "Піктограма смітника показується на стільниці"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:391
+#: libbaul-private/org.cafe.baul.gschema.xml:396
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
@@ -3689,11 +3682,11 @@ msgstr ""
 "Якщо встановлено, на стільниці буде показано піктограму, що посилається на "
 "смітник."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:395
+#: libbaul-private/org.cafe.baul.gschema.xml:400
 msgid "Show mounted volumes on the desktop"
 msgstr "Показувати змонтовані томи на стільниці"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:396
+#: libbaul-private/org.cafe.baul.gschema.xml:401
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
@@ -3701,11 +3694,11 @@ msgstr ""
 "Якщо встановлено, на стільниці буде показано піктограми, що посилаються на "
 "змонтовані томи."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:400
+#: libbaul-private/org.cafe.baul.gschema.xml:405
 msgid "Network Servers icon visible on the desktop"
 msgstr "Піктограма мережевих серверів присутня на стільниці"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:401
+#: libbaul-private/org.cafe.baul.gschema.xml:406
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
@@ -3713,11 +3706,11 @@ msgstr ""
 "Якщо встановлено, на стільниці буде показано піктограму, що посилається на "
 "\"Мережеві сервери\"."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:405
+#: libbaul-private/org.cafe.baul.gschema.xml:410
 msgid "Desktop computer icon name"
 msgstr "Підпис до піктограми \"Комп'ютер\" на стільниці"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:406
+#: libbaul-private/org.cafe.baul.gschema.xml:411
 msgid ""
 "This name can be set if you want a custom name for the computer icon on the "
 "desktop."
@@ -3725,32 +3718,32 @@ msgstr ""
 "Якщо Ви бажаєте мати власну назву піктограми комп'ютера на стільниці, "
 "уведіть її тут."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:410
+#: libbaul-private/org.cafe.baul.gschema.xml:415
 msgid "Desktop home icon name"
 msgstr "Підпис до піктограми \"Домівка\" на стільниці"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:411
+#: libbaul-private/org.cafe.baul.gschema.xml:416
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
 msgstr ""
 "Якщо Ви бажаєте мати власну назву піктограми домашньої теки, уведіть її тут."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:415
+#: libbaul-private/org.cafe.baul.gschema.xml:420
 msgid "Desktop trash icon name"
 msgstr "Підпис до піктограми \"Смітник\" на стільниці"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:416
+#: libbaul-private/org.cafe.baul.gschema.xml:421
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
 msgstr "Якщо Ви бажаєте мати власну назву піктограми смітника, уведіть її тут."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:420
+#: libbaul-private/org.cafe.baul.gschema.xml:425
 msgid "Network servers icon name"
 msgstr "Назва піктограми мережевих серверів"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:421
+#: libbaul-private/org.cafe.baul.gschema.xml:426
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -3758,7 +3751,7 @@ msgstr ""
 "Якщо Ви бажаєте мати власну назву піктограми мережевих серверів, уведіть її "
 "тут."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:426
+#: libbaul-private/org.cafe.baul.gschema.xml:431
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -3770,83 +3763,83 @@ msgstr ""
 "вказану кількість рядків. Якщо число дорівнює 0 або менше, кількість рядків "
 "не обмежується."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:433
+#: libbaul-private/org.cafe.baul.gschema.xml:438
 msgid "The geometry string for a navigation window."
 msgstr "Рядок з розмірами вікна переглядача."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:434
+#: libbaul-private/org.cafe.baul.gschema.xml:439
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
 msgstr "Рядок зі збереженими розмірами та розташуванням вікон переглядача."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:438
+#: libbaul-private/org.cafe.baul.gschema.xml:443
 msgid "Whether the navigation window should be maximized."
 msgstr "Чи повинне вікно переглядача бути розгорнуте на увесь екран."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:439
+#: libbaul-private/org.cafe.baul.gschema.xml:444
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Чи повинне вікно переглядача бути типово розгорнуте на увесь екран."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:443
+#: libbaul-private/org.cafe.baul.gschema.xml:448
 msgid "Width of the side pane"
 msgstr "Ширина бічної панелі"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:444
+#: libbaul-private/org.cafe.baul.gschema.xml:449
 msgid "The default width of the side pane in new windows."
 msgstr "Типова ширина бічної панелі у нових вікнах."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:448
+#: libbaul-private/org.cafe.baul.gschema.xml:453
 msgid "Show toolbar in new windows"
 msgstr "Показувати панель знарядь у нових вікнах"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:449
+#: libbaul-private/org.cafe.baul.gschema.xml:454
 msgid "If set to true, newly opened windows will have toolbars visible."
 msgstr ""
 "Якщо встановлено, нові створювані вікна матимуть видиму панель знарядь."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:453
+#: libbaul-private/org.cafe.baul.gschema.xml:458
 msgid "Show location bar in new windows"
 msgstr "Показувати поле вводу адреси у нових вікнах"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:454
+#: libbaul-private/org.cafe.baul.gschema.xml:459
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""
 "Якщо ключ встановлено, нові створювані вікна матимуть видиме поле вводу "
 "адреси."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:458
+#: libbaul-private/org.cafe.baul.gschema.xml:463
 msgid "Show status bar in new windows"
 msgstr "Показувати панель стану у нових вікнах"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:459
+#: libbaul-private/org.cafe.baul.gschema.xml:464
 msgid "If set to true, newly opened windows will have the status bar visible."
 msgstr "Якщо встановлено, нові створювані вікна матимуть видиму панель стану."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:463
+#: libbaul-private/org.cafe.baul.gschema.xml:468
 msgid "Show side pane in new windows"
 msgstr "Показувати бічну панель у нових вікнах"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:464
+#: libbaul-private/org.cafe.baul.gschema.xml:469
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr "Якщо встановлено, нові створювані вікна матимуть видиму бічну панель."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:484
+#: libbaul-private/org.cafe.baul.gschema.xml:489
 msgid "Side pane view"
 msgstr "Режим бічної панелі"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:485
+#: libbaul-private/org.cafe.baul.gschema.xml:490
 msgid "The side pane view to show in newly opened windows."
 msgstr ""
 "Який режим (компоненту перегляду) використовувати для бічної панелі для "
 "нових вікон."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:492
+#: libbaul-private/org.cafe.baul.gschema.xml:497
 msgid "List of extensions in disabled state."
 msgstr "Перелік додатків у вимкненому стані."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:493
+#: libbaul-private/org.cafe.baul.gschema.xml:498
 msgid "This list contains the extensions that are currently de-activated."
 msgstr "Цей перелік містить усі додатки які наразі деактивовані."
 
@@ -4155,7 +4148,7 @@ msgstr "Редагування закладок"
 #: src/baul-emblem-sidebar.c:305 src/baul-emblem-sidebar.c:560
 #: src/baul-file-management-properties.ui:305 src/baul-location-dialog.c:194
 #: src/baul-property-browser.c:389 src/baul-window-menus.c:839
-#: src/file-manager/fm-directory-view.c:1210
+#: src/file-manager/fm-directory-view.c:1211
 #: src/file-manager/fm-properties-window.c:5233
 msgid "_Help"
 msgstr "_Допомога"
@@ -4166,7 +4159,7 @@ msgstr "_Перехід до"
 
 #: src/baul-bookmarks-window.ui:93 src/baul-file-management-properties.ui:321
 #: src/baul-property-browser.c:397 src/baul-window-menus.c:841
-#: src/file-manager/fm-list-view.c:2608
+#: src/file-manager/fm-list-view.c:2742
 #: src/file-manager/fm-properties-window.c:5238
 msgid "_Close"
 msgstr "_Закрити"
@@ -4246,7 +4239,7 @@ msgid "Continue"
 msgstr "Продовжити"
 
 #: src/baul-connect-server-dialog.c:717 src/baul-location-dialog.c:105
-#: src/file-manager/fm-directory-view.c:1184
+#: src/file-manager/fm-directory-view.c:1185
 #: src/file-manager/fm-properties-window.c:5475
 msgid "There was an error displaying help."
 msgstr "Помилка показу довідки."
@@ -4423,21 +4416,21 @@ msgstr "Про розширення"
 #. * of navigation windows and in the preferences dialog
 #: src/baul-file-management-properties.ui:44
 #: src/file-manager/fm-icon-container.c:623
-#: src/file-manager/fm-icon-view.c:3443
+#: src/file-manager/fm-icon-view.c:3538
 msgid "Icon View"
 msgstr "Піктограми"
 
 #. Translators: this is used in the view selection dropdown
 #. * of navigation windows and in the preferences dialog
 #: src/baul-file-management-properties.ui:47
-#: src/file-manager/fm-list-view.c:1896 src/file-manager/fm-list-view.c:3537
+#: src/file-manager/fm-list-view.c:2030 src/file-manager/fm-list-view.c:3671
 msgid "List View"
 msgstr "Перегляд переліку"
 
 #. Translators: this is used in the view selection dropdown
 #. * of navigation windows and in the preferences dialog
 #: src/baul-file-management-properties.ui:50
-#: src/file-manager/fm-icon-view.c:3458
+#: src/file-manager/fm-icon-view.c:3553
 msgid "Compact View"
 msgstr "Компактний"
 
@@ -5028,7 +5021,7 @@ msgstr "Вказаний файл не є зображенням."
 msgid "You can only use images as custom icons."
 msgstr "Можна використовувати лише зображення у якості нетипових піктограм."
 
-#: src/baul-information-panel.c:754 src/file-manager/fm-directory-view.c:4512
+#: src/baul-information-panel.c:754 src/file-manager/fm-directory-view.c:4607
 #, c-format
 msgid "Open With %s"
 msgstr "Відкрити у програмі %s"
@@ -5057,10 +5050,6 @@ msgstr "Відкрити адресу"
 #: src/baul-location-dialog.c:172
 msgid "_Location:"
 msgstr "_Місцерозташування:"
-
-#: src/baul-navigation-action.c:145
-msgid "folder removed"
-msgstr "теку вилучено"
 
 #: src/baul-navigation-window.c:794
 #, c-format
@@ -5188,7 +5177,7 @@ msgstr "_Наступна вкладка"
 msgid "Activate next tab"
 msgstr "Активувати наступну вкладку"
 
-#: src/baul-navigation-window-menus.c:861 src/baul-navigation-window-pane.c:391
+#: src/baul-navigation-window-menus.c:861 src/baul-navigation-window-pane.c:355
 msgid "Move Tab _Left"
 msgstr "Перемістити вкладку _ліворуч"
 
@@ -5196,7 +5185,7 @@ msgstr "Перемістити вкладку _ліворуч"
 msgid "Move current tab to left"
 msgstr "Перемістити поточну вкладку ліворуч"
 
-#: src/baul-navigation-window-menus.c:866 src/baul-navigation-window-pane.c:399
+#: src/baul-navigation-window-menus.c:866 src/baul-navigation-window-pane.c:363
 msgid "Move Tab _Right"
 msgstr "Перемістити вкладку _праворуч"
 
@@ -5296,15 +5285,15 @@ msgstr "_Переглянути як"
 msgid "_Search"
 msgstr "_Шукати"
 
-#: src/baul-navigation-window-pane.c:260
+#: src/baul-navigation-window-pane.c:224
 msgid "Toggle between button and text-based location bar"
 msgstr "Перемикання між кнопкою й текстовим рядком адреси"
 
-#: src/baul-navigation-window-pane.c:381
+#: src/baul-navigation-window-pane.c:345
 msgid "_New Tab"
 msgstr "_Нова вкладка"
 
-#: src/baul-navigation-window-pane.c:410
+#: src/baul-navigation-window-pane.c:374
 msgid "_Close Tab"
 msgstr "_Закрити вкладку"
 
@@ -5358,25 +5347,25 @@ msgid "Browse the contents of the network"
 msgstr "Переглянути вміст мережі"
 
 #: src/baul-places-sidebar.c:1813 src/baul-places-sidebar.c:2775
-#: src/file-manager/fm-directory-view.c:7521
-#: src/file-manager/fm-directory-view.c:7549
-#: src/file-manager/fm-directory-view.c:7630
-#: src/file-manager/fm-directory-view.c:8316
-#: src/file-manager/fm-directory-view.c:8320
-#: src/file-manager/fm-directory-view.c:8408
-#: src/file-manager/fm-directory-view.c:8412
-#: src/file-manager/fm-directory-view.c:8518
-#: src/file-manager/fm-directory-view.c:8522
+#: src/file-manager/fm-directory-view.c:7636
+#: src/file-manager/fm-directory-view.c:7664
+#: src/file-manager/fm-directory-view.c:7745
+#: src/file-manager/fm-directory-view.c:8431
+#: src/file-manager/fm-directory-view.c:8435
+#: src/file-manager/fm-directory-view.c:8523
+#: src/file-manager/fm-directory-view.c:8527
+#: src/file-manager/fm-directory-view.c:8633
+#: src/file-manager/fm-directory-view.c:8637
 msgid "_Start"
 msgstr "З_апустити"
 
 #: src/baul-places-sidebar.c:1814 src/baul-places-sidebar.c:2782
-#: src/baul-window-menus.c:866 src/file-manager/fm-directory-view.c:7525
-#: src/file-manager/fm-directory-view.c:7553
-#: src/file-manager/fm-directory-view.c:7634
-#: src/file-manager/fm-directory-view.c:8345
-#: src/file-manager/fm-directory-view.c:8437
-#: src/file-manager/fm-directory-view.c:8547
+#: src/baul-window-menus.c:866 src/file-manager/fm-directory-view.c:7640
+#: src/file-manager/fm-directory-view.c:7668
+#: src/file-manager/fm-directory-view.c:7749
+#: src/file-manager/fm-directory-view.c:8460
+#: src/file-manager/fm-directory-view.c:8552
+#: src/file-manager/fm-directory-view.c:8662
 msgid "_Stop"
 msgstr "З_упинити"
 
@@ -5384,9 +5373,9 @@ msgstr "З_упинити"
 msgid "_Power On"
 msgstr "_Увімкнути"
 
-#: src/baul-places-sidebar.c:1822 src/file-manager/fm-directory-view.c:8349
-#: src/file-manager/fm-directory-view.c:8441
-#: src/file-manager/fm-directory-view.c:8551
+#: src/baul-places-sidebar.c:1822 src/file-manager/fm-directory-view.c:8464
+#: src/file-manager/fm-directory-view.c:8556
+#: src/file-manager/fm-directory-view.c:8666
 msgid "_Safely Remove Drive"
 msgstr "_Безпечний демонтаж пристрою"
 
@@ -5406,14 +5395,14 @@ msgstr "З_апустити багатодисковий пристрій"
 msgid "_Stop Multi-disk Device"
 msgstr "З_упинити багатодисковий пристрій"
 
-#: src/baul-places-sidebar.c:1834 src/file-manager/fm-directory-view.c:8424
-#: src/file-manager/fm-directory-view.c:8534
+#: src/baul-places-sidebar.c:1834 src/file-manager/fm-directory-view.c:8539
+#: src/file-manager/fm-directory-view.c:8649
 msgid "_Unlock Drive"
 msgstr "_Розблокувати пристрій"
 
-#: src/baul-places-sidebar.c:1835 src/file-manager/fm-directory-view.c:8361
-#: src/file-manager/fm-directory-view.c:8453
-#: src/file-manager/fm-directory-view.c:8563
+#: src/baul-places-sidebar.c:1835 src/file-manager/fm-directory-view.c:8476
+#: src/file-manager/fm-directory-view.c:8568
+#: src/file-manager/fm-directory-view.c:8678
 msgid "_Lock Drive"
 msgstr "За_блокувати пристрій"
 
@@ -5432,16 +5421,16 @@ msgstr "Не вдається опитати %s щодо змін носія"
 msgid "Unable to stop %s"
 msgstr "Не вдається зупинити %s"
 
-#: src/baul-places-sidebar.c:2704 src/file-manager/fm-directory-view.c:7398
-#: src/file-manager/fm-directory-view.c:7579
-#: src/file-manager/fm-directory-view.c:8656
-#: src/file-manager/fm-directory-view.c:8990
+#: src/baul-places-sidebar.c:2704 src/file-manager/fm-directory-view.c:7513
+#: src/file-manager/fm-directory-view.c:7694
+#: src/file-manager/fm-directory-view.c:8771
+#: src/file-manager/fm-directory-view.c:9105
 #: src/file-manager/fm-tree-view.c:1286
 msgid "Open in New _Tab"
 msgstr "Відкрити у новій в_кладці"
 
-#: src/baul-places-sidebar.c:2711 src/file-manager/fm-directory-view.c:8633
-#: src/file-manager/fm-directory-view.c:8951
+#: src/baul-places-sidebar.c:2711 src/file-manager/fm-directory-view.c:8748
+#: src/file-manager/fm-directory-view.c:9066
 #: src/file-manager/fm-tree-view.c:1295
 msgid "Open in New _Window"
 msgstr "Відкрити у новому _вікні"
@@ -5454,21 +5443,21 @@ msgstr "Вилучити"
 msgid "Rename..."
 msgstr "Перейменувати..."
 
-#: src/baul-places-sidebar.c:2740 src/file-manager/fm-directory-view.c:7505
-#: src/file-manager/fm-directory-view.c:7533
-#: src/file-manager/fm-directory-view.c:7614
+#: src/baul-places-sidebar.c:2740 src/file-manager/fm-directory-view.c:7620
+#: src/file-manager/fm-directory-view.c:7648
+#: src/file-manager/fm-directory-view.c:7729
 msgid "_Mount"
 msgstr "_Змонтувати"
 
-#: src/baul-places-sidebar.c:2761 src/file-manager/fm-directory-view.c:7529
-#: src/file-manager/fm-directory-view.c:7557
-#: src/file-manager/fm-directory-view.c:7638
+#: src/baul-places-sidebar.c:2761 src/file-manager/fm-directory-view.c:7644
+#: src/file-manager/fm-directory-view.c:7672
+#: src/file-manager/fm-directory-view.c:7753
 msgid "_Detect Media"
 msgstr "Ви_явити носій"
 
-#: src/baul-places-sidebar.c:2768 src/file-manager/fm-directory-view.c:7517
-#: src/file-manager/fm-directory-view.c:7545
-#: src/file-manager/fm-directory-view.c:7626
+#: src/baul-places-sidebar.c:2768 src/file-manager/fm-directory-view.c:7632
+#: src/file-manager/fm-directory-view.c:7660
+#: src/file-manager/fm-directory-view.c:7741
 msgid "_Format"
 msgstr "_Форматувати"
 
@@ -5875,7 +5864,7 @@ msgid "Locate documents and folders on this computer by name or content"
 msgstr "Шукати документи та теки на цьому комп'ютері за назвою чи вмістом"
 
 #: src/baul-trash-bar.c:203 src/file-manager/fm-desktop-icon-view.c:781
-#: src/file-manager/fm-directory-view.c:7419
+#: src/file-manager/fm-directory-view.c:7534
 msgid "Delete all items in the Trash"
 msgstr "Вилучити усі елементи зі смітника"
 
@@ -5897,69 +5886,69 @@ msgstr "Бажаєте вилучити усі закладки на не ная
 msgid "Bookmark for Nonexistent Location"
 msgstr "Закладка на адресу якої не існує"
 
-#: src/baul-window-manage-views.c:812
+#: src/baul-window-manage-views.c:886
 msgid "You can choose another view or go to a different location."
 msgstr "Ви можете вибрати инший режим перегляду чи перейти до иншого місця."
 
-#: src/baul-window-manage-views.c:831
+#: src/baul-window-manage-views.c:905
 msgid "The location cannot be displayed with this viewer."
 msgstr "Місце не може бути показане цим засобом перегляду."
 
-#: src/baul-window-manage-views.c:1442
+#: src/baul-window-manage-views.c:1664
 msgid "Content View"
 msgstr "Показ вмісту"
 
-#: src/baul-window-manage-views.c:1443
+#: src/baul-window-manage-views.c:1665
 msgid "View of the current folder"
 msgstr "Перегляд поточної теки"
 
-#: src/baul-window-manage-views.c:2137
+#: src/baul-window-manage-views.c:2359
 msgid "Baul has no installed viewer capable of displaying the folder."
 msgstr "Немає програми для перегляду цієї теки."
 
-#: src/baul-window-manage-views.c:2145
+#: src/baul-window-manage-views.c:2367
 msgid "The location is not a folder."
 msgstr "Адреса не є текою."
 
-#: src/baul-window-manage-views.c:2154
+#: src/baul-window-manage-views.c:2376
 #, c-format
 msgid "Could not find \"%s\"."
 msgstr "Не вдається знайти \"%s\"."
 
-#: src/baul-window-manage-views.c:2157
+#: src/baul-window-manage-views.c:2379
 msgid "Please check the spelling and try again."
 msgstr "Перевірте написання, та спробуйте знову."
 
-#: src/baul-window-manage-views.c:2166
+#: src/baul-window-manage-views.c:2388
 #, c-format
 msgid "Baul cannot handle \"%s\" locations."
 msgstr "Baul не може опрацьовувати \"%s\"-адреси."
 
-#: src/baul-window-manage-views.c:2171
+#: src/baul-window-manage-views.c:2393
 msgid "Baul cannot handle this kind of location."
 msgstr "Baul не може опрацьовувати адреси такого типу."
 
-#: src/baul-window-manage-views.c:2178
+#: src/baul-window-manage-views.c:2400
 msgid "Unable to mount the location."
 msgstr "Не вдається змонтувати місцерозташування."
 
-#: src/baul-window-manage-views.c:2184
+#: src/baul-window-manage-views.c:2406
 msgid "Access was denied."
 msgstr "Доступ заборонено."
 
-#: src/baul-window-manage-views.c:2193
+#: src/baul-window-manage-views.c:2415
 #, c-format
 msgid "Could not display \"%s\", because the host could not be found."
 msgstr "Не вдається показати «%s», оскільки не знайдено вузол."
 
-#: src/baul-window-manage-views.c:2195
+#: src/baul-window-manage-views.c:2417
 msgid ""
 "Check that the spelling is correct and that your proxy settings are correct."
 msgstr ""
 "Переконайтеся, що Ви не помилилися при написанні та в Вас правильно "
 "налаштовано проксі."
 
-#: src/baul-window-manage-views.c:2211
+#: src/baul-window-manage-views.c:2433
 #, c-format
 msgid ""
 "Error: %s\n"
@@ -6143,8 +6132,8 @@ msgstr "З'єднатися з _сервером..."
 msgid "Connect to a remote computer or shared disk"
 msgstr "З'єднатися з віддаленим сервером або спільним сховищем"
 
-#: src/baul-window-menus.c:921 src/file-manager/fm-directory-view.c:7654
-#: src/file-manager/fm-directory-view.c:7658
+#: src/baul-window-menus.c:921 src/file-manager/fm-directory-view.c:7769
+#: src/file-manager/fm-directory-view.c:7773
 msgid "_Home Folder"
 msgstr "_Домашня тека"
 
@@ -6271,18 +6260,18 @@ msgid "Background"
 msgstr "Тло"
 
 #: src/file-manager/fm-desktop-icon-view.c:747
-#: src/file-manager/fm-directory-view.c:7418
-#: src/file-manager/fm-directory-view.c:9113
+#: src/file-manager/fm-directory-view.c:7533
+#: src/file-manager/fm-directory-view.c:9228
 msgid "E_mpty Trash"
 msgstr "Спо_рожнити смітник"
 
 #: src/file-manager/fm-desktop-icon-view.c:761
-#: src/file-manager/fm-directory-view.c:7382
+#: src/file-manager/fm-directory-view.c:7497
 msgid "Create L_auncher..."
 msgstr "Створити пу_скача"
 
 #: src/file-manager/fm-desktop-icon-view.c:763
-#: src/file-manager/fm-directory-view.c:7383
+#: src/file-manager/fm-directory-view.c:7498
 msgid "Create a new launcher"
 msgstr "Створити нового пускача"
 
@@ -6306,8 +6295,8 @@ msgid "Desktop View"
 msgstr "Показати стільницю"
 
 #: src/file-manager/fm-desktop-icon-view.c:881
-#: src/file-manager/fm-directory-view.c:7662
-#: src/file-manager/fm-directory-view.c:7666
+#: src/file-manager/fm-directory-view.c:7777
+#: src/file-manager/fm-directory-view.c:7781
 msgid "_Desktop"
 msgstr "_Стільниця"
 
@@ -6324,7 +6313,7 @@ msgstr ""
 msgid "Display this location with the desktop view."
 msgstr ""
 
-#: src/file-manager/fm-directory-view.c:660
+#: src/file-manager/fm-directory-view.c:661
 #, c-format
 msgid "This will open %'d separate tab."
 msgid_plural "This will open %'d separate tabs."
@@ -6333,7 +6322,7 @@ msgstr[1] "Буде відкрито %'d окремі вкладки."
 msgstr[2] "Буде відкрито %'d окремих вкладок."
 msgstr[3] "Буде відкрито %'d окремих вкладок."
 
-#: src/file-manager/fm-directory-view.c:663
+#: src/file-manager/fm-directory-view.c:664
 #, c-format
 msgid "This will open %'d separate window."
 msgid_plural "This will open %'d separate windows."
@@ -6342,45 +6331,45 @@ msgstr[1] "Буде відкрито %'d окремих вікна."
 msgstr[2] "Буде відкрито %'d окремих вікон."
 msgstr[3] "Буде відкрито %'d окремих вікон."
 
-#: src/file-manager/fm-directory-view.c:1205
+#: src/file-manager/fm-directory-view.c:1206
 msgid "Select Items Matching"
 msgstr "Виберіть відповідні елементи"
 
-#: src/file-manager/fm-directory-view.c:1229
+#: src/file-manager/fm-directory-view.c:1230
 msgid "_Pattern:"
 msgstr "_Шаблон:"
 
-#: src/file-manager/fm-directory-view.c:1236
+#: src/file-manager/fm-directory-view.c:1237
 msgid "Examples: "
 msgstr "Приклади: "
 
-#: src/file-manager/fm-directory-view.c:1362
+#: src/file-manager/fm-directory-view.c:1363
 msgid "Save Search as"
 msgstr "Зберегти пошук як"
 
-#: src/file-manager/fm-directory-view.c:1370
+#: src/file-manager/fm-directory-view.c:1371
 msgid "_Save"
 msgstr "З_берегти"
 
-#: src/file-manager/fm-directory-view.c:1389
+#: src/file-manager/fm-directory-view.c:1390
 msgid "Search _name:"
 msgstr "_Назва пошуку:"
 
-#: src/file-manager/fm-directory-view.c:1405
+#: src/file-manager/fm-directory-view.c:1406
 msgid "_Folder:"
 msgstr "_Тека:"
 
-#: src/file-manager/fm-directory-view.c:1410
+#: src/file-manager/fm-directory-view.c:1411
 msgid "Select Folder to Save Search In"
 msgstr "Вибрати каталог для збереження пошуку"
 
-#: src/file-manager/fm-directory-view.c:2306
-#: src/file-manager/fm-directory-view.c:2343
+#: src/file-manager/fm-directory-view.c:2307
+#: src/file-manager/fm-directory-view.c:2344
 #, c-format
 msgid "\"%s\" selected"
 msgstr "Виділено \"%s\""
 
-#: src/file-manager/fm-directory-view.c:2308
+#: src/file-manager/fm-directory-view.c:2309
 #, c-format
 msgid "%'d folder selected"
 msgid_plural "%'d folders selected"
@@ -6389,7 +6378,7 @@ msgstr[1] "Виділено %'d теки"
 msgstr[2] "Виділено %'d тек"
 msgstr[3] "Виділено %'d тек"
 
-#: src/file-manager/fm-directory-view.c:2318
+#: src/file-manager/fm-directory-view.c:2319
 #, c-format
 msgid " (containing %'d item)"
 msgid_plural " (containing %'d items)"
@@ -6399,7 +6388,7 @@ msgstr[2] "(всередині %'d об'єктів)"
 msgstr[3] " (всередині %'d об'єктів)"
 
 #. Translators: this is preceded with a string of form 'N folders' (N more than 1)
-#: src/file-manager/fm-directory-view.c:2329
+#: src/file-manager/fm-directory-view.c:2330
 #, c-format
 msgid " (containing a total of %'d item)"
 msgid_plural " (containing a total of %'d items)"
@@ -6408,7 +6397,7 @@ msgstr[1] "(всередині всього %'d об'єкти)"
 msgstr[2] "(всередині всього %'d об'єктів)"
 msgstr[3] " (всередині всього %'d об'єктів)"
 
-#: src/file-manager/fm-directory-view.c:2346
+#: src/file-manager/fm-directory-view.c:2347
 #, c-format
 msgid "%'d item selected"
 msgid_plural "%'d items selected"
@@ -6417,7 +6406,7 @@ msgstr[1] "Виділено %'d об'єкти"
 msgstr[2] "Виділено %'d об'єктів"
 msgstr[3] "Виділено %'d об'єктів"
 
-#: src/file-manager/fm-directory-view.c:2353
+#: src/file-manager/fm-directory-view.c:2354
 #, c-format
 msgid "%'d other item selected"
 msgid_plural "%'d other items selected"
@@ -6431,38 +6420,38 @@ msgstr[3] "виділено %'d инших об'єктів"
 #. * first message gives the number of items selected;
 #. * the message in parentheses the size of those items.
 #.
-#: src/file-manager/fm-directory-view.c:2372
+#: src/file-manager/fm-directory-view.c:2373
 #, c-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
-#: src/file-manager/fm-directory-view.c:2385
+#: src/file-manager/fm-directory-view.c:2386
 #, c-format
 msgid "Free space: %s"
 msgstr "Вільний простір: %s"
 
-#: src/file-manager/fm-directory-view.c:2396
+#: src/file-manager/fm-directory-view.c:2397
 #, c-format
 msgid "%s, Free space: %s"
 msgstr "%s, Вільний простір: %s"
 
-#: src/file-manager/fm-directory-view.c:2411
+#: src/file-manager/fm-directory-view.c:2412
 #, c-format
 msgid "%s, %s"
 msgstr "%s, %s"
 
-#: src/file-manager/fm-directory-view.c:2430
-#: src/file-manager/fm-directory-view.c:2444
+#: src/file-manager/fm-directory-view.c:2431
+#: src/file-manager/fm-directory-view.c:2445
 #, c-format
 msgid "%s%s, %s"
 msgstr "%s%s, %s"
 
-#: src/file-manager/fm-directory-view.c:2457
+#: src/file-manager/fm-directory-view.c:2458
 #, c-format
 msgid "%s%s, %s, %s"
 msgstr "%s%s, %s, %s"
 
-#: src/file-manager/fm-directory-view.c:4514
+#: src/file-manager/fm-directory-view.c:4609
 #, c-format
 msgid "Use \"%s\" to open the selected item"
 msgid_plural "Use \"%s\" to open the selected items"
@@ -6471,29 +6460,29 @@ msgstr[1] "Використовувати додаток «%s» для відк�
 msgstr[2] "Використовувати додаток «%s» для відкриття виділених об'єктів"
 msgstr[3] "Використовувати додаток «%s» для відкриття виділених об'єктів"
 
-#: src/file-manager/fm-directory-view.c:4603
+#: src/file-manager/fm-directory-view.c:4698
 msgid "Open parent location"
 msgstr "Відкрити батьківську теку"
 
-#: src/file-manager/fm-directory-view.c:4604
+#: src/file-manager/fm-directory-view.c:4699
 msgid "Open parent location for the selected item"
 msgstr "Відкрити батьківську теку для обраних елементів"
 
-#: src/file-manager/fm-directory-view.c:5466
+#: src/file-manager/fm-directory-view.c:5561
 #, c-format
 msgid "Run \"%s\" on any selected items"
 msgstr "Запускати \"%s\" на будь-яких вибраних елементах"
 
-#: src/file-manager/fm-directory-view.c:5719
+#: src/file-manager/fm-directory-view.c:5814
 #, c-format
 msgid "Create Document from template \"%s\""
 msgstr "Створити документ з шаблону \"%s\""
 
-#: src/file-manager/fm-directory-view.c:5971
+#: src/file-manager/fm-directory-view.c:6066
 msgid "All executable files in this folder will appear in the Scripts menu."
 msgstr "Усі виконувані файли у цій теці з'являтимуться у меню сценаріїв."
 
-#: src/file-manager/fm-directory-view.c:5973
+#: src/file-manager/fm-directory-view.c:6068
 msgid ""
 "Choosing a script from the menu will run that script with any selected items "
 "as input."
@@ -6501,7 +6490,7 @@ msgstr ""
 "Вибір сценарію з меню запустить його з будь-яким вибраним елементом у якості "
 "вводу."
 
-#: src/file-manager/fm-directory-view.c:5975
+#: src/file-manager/fm-directory-view.c:6070
 msgid ""
 "All executable files in this folder will appear in the Scripts menu. "
 "Choosing a script from the menu will run that script.\n"
@@ -6560,19 +6549,19 @@ msgstr ""
 "BAUL_SCRIPT_NEXT_PANE_CURRENT_URI: URI для поточної адреси у неактивній "
 "панелі розділеного вікна"
 
-#: src/file-manager/fm-directory-view.c:6045
+#: src/file-manager/fm-directory-view.c:6140
 #: src/file-manager/fm-tree-view.c:1019
 #, c-format
 msgid "\"%s\" will be moved if you select the Paste command"
 msgstr "\"%s\" буде переміщено, якщо Ви оберете команду \"Вставити\""
 
-#: src/file-manager/fm-directory-view.c:6049
+#: src/file-manager/fm-directory-view.c:6144
 #: src/file-manager/fm-tree-view.c:1025
 #, c-format
 msgid "\"%s\" will be copied if you select the Paste command"
 msgstr "\"%s\" буде скопійовано, якщо Ви оберете команду \"Вставити\""
 
-#: src/file-manager/fm-directory-view.c:6056
+#: src/file-manager/fm-directory-view.c:6151
 #, c-format
 msgid "The %'d selected item will be moved if you select the Paste command"
 msgid_plural ""
@@ -6586,7 +6575,7 @@ msgstr[2] ""
 msgstr[3] ""
 "%'d вибраних елементів буде переміщено, якщо Ви оберете команду \"Вставити\""
 
-#: src/file-manager/fm-directory-view.c:6063
+#: src/file-manager/fm-directory-view.c:6158
 #, c-format
 msgid "The %'d selected item will be copied if you select the Paste command"
 msgid_plural ""
@@ -6600,155 +6589,155 @@ msgstr[2] ""
 msgstr[3] ""
 "%'d вибраних елементів буде скопійовано, якщо Ви оберете команду \"Вставити\""
 
-#: src/file-manager/fm-directory-view.c:6249
+#: src/file-manager/fm-directory-view.c:6344
 #: src/file-manager/fm-tree-view.c:1065
 msgid "There is nothing on the clipboard to paste."
 msgstr "У буфері обміну немає нічого для вставляння."
 
-#: src/file-manager/fm-directory-view.c:6467
+#: src/file-manager/fm-directory-view.c:6582
 msgid "Unable to unmount location"
 msgstr "Не вдається демонтувати місцерозташування"
 
-#: src/file-manager/fm-directory-view.c:6488
+#: src/file-manager/fm-directory-view.c:6603
 msgid "Unable to eject location"
 msgstr "Не вдається витягнути місцерозташування"
 
-#: src/file-manager/fm-directory-view.c:6503
+#: src/file-manager/fm-directory-view.c:6618
 msgid "Unable to stop drive"
 msgstr "Не вдається зупинити пристрій"
 
-#: src/file-manager/fm-directory-view.c:7063
+#: src/file-manager/fm-directory-view.c:7178
 #, c-format
 msgid "Connect to Server %s"
 msgstr "З'єднання з сервером \"%s\""
 
-#: src/file-manager/fm-directory-view.c:7075
-#: src/file-manager/fm-directory-view.c:8324
-#: src/file-manager/fm-directory-view.c:8416
-#: src/file-manager/fm-directory-view.c:8526
+#: src/file-manager/fm-directory-view.c:7190
+#: src/file-manager/fm-directory-view.c:8439
+#: src/file-manager/fm-directory-view.c:8531
+#: src/file-manager/fm-directory-view.c:8641
 msgid "_Connect"
 msgstr "_З'єднання"
 
-#: src/file-manager/fm-directory-view.c:7089
+#: src/file-manager/fm-directory-view.c:7204
 msgid "Link _name:"
 msgstr "_Назва посилання:"
 
-#: src/file-manager/fm-directory-view.c:7360
+#: src/file-manager/fm-directory-view.c:7475
 msgid "Create _Document"
 msgstr "Створити _документ"
 
-#: src/file-manager/fm-directory-view.c:7361
+#: src/file-manager/fm-directory-view.c:7476
 msgid "Open Wit_h"
 msgstr "Відкрити у п_рограмі"
 
-#: src/file-manager/fm-directory-view.c:7362
+#: src/file-manager/fm-directory-view.c:7477
 msgid "Choose a program with which to open the selected item"
 msgstr "Виберіть програму для відкривання вибраного елементу"
 
-#: src/file-manager/fm-directory-view.c:7364
-#: src/file-manager/fm-directory-view.c:7643
+#: src/file-manager/fm-directory-view.c:7479
+#: src/file-manager/fm-directory-view.c:7758
 #: src/file-manager/fm-tree-view.c:1388
 msgid "_Properties"
 msgstr "В_ластивості"
 
-#: src/file-manager/fm-directory-view.c:7365
-#: src/file-manager/fm-directory-view.c:9100
+#: src/file-manager/fm-directory-view.c:7480
+#: src/file-manager/fm-directory-view.c:9215
 msgid "View or modify the properties of each selected item"
 msgstr "Показати чи змінити властивості кожного вибраного елементу"
 
-#: src/file-manager/fm-directory-view.c:7372
+#: src/file-manager/fm-directory-view.c:7487
 #: src/file-manager/fm-tree-view.c:1306
 msgid "Create _Folder"
 msgstr "Створити _теку"
 
-#: src/file-manager/fm-directory-view.c:7373
+#: src/file-manager/fm-directory-view.c:7488
 msgid "Create a new empty folder inside this folder"
 msgstr "Створити нову порожню теку у цій"
 
-#: src/file-manager/fm-directory-view.c:7375
+#: src/file-manager/fm-directory-view.c:7490
 msgid "No templates installed"
 msgstr "Шаблони не встановлено"
 
 #. Translators: this is used to indicate that a file doesn't contain anything
 #. label, accelerator
-#: src/file-manager/fm-directory-view.c:7378
+#: src/file-manager/fm-directory-view.c:7493
 msgid "_Empty File"
 msgstr "_Порожній файл"
 
-#: src/file-manager/fm-directory-view.c:7379
+#: src/file-manager/fm-directory-view.c:7494
 msgid "Create a new empty file inside this folder"
 msgstr "Створити новий порожній файл у цій теці"
 
-#: src/file-manager/fm-directory-view.c:7387
+#: src/file-manager/fm-directory-view.c:7502
 msgid "Open the selected item in this window"
 msgstr "Відкрити вибраний елемент у цьому вікні"
 
-#: src/file-manager/fm-directory-view.c:7394
-#: src/file-manager/fm-directory-view.c:7575
+#: src/file-manager/fm-directory-view.c:7509
+#: src/file-manager/fm-directory-view.c:7690
 msgid "Open in Navigation Window"
 msgstr "Відкрити у новому вікні"
 
-#: src/file-manager/fm-directory-view.c:7395
+#: src/file-manager/fm-directory-view.c:7510
 msgid "Open each selected item in a navigation window"
 msgstr "Відкрити кожен виділений елемент у новому вікні"
 
-#: src/file-manager/fm-directory-view.c:7399
+#: src/file-manager/fm-directory-view.c:7514
 msgid "Open each selected item in a new tab"
 msgstr "Відкрити кожен виділений елемент у новій вкладці"
 
-#: src/file-manager/fm-directory-view.c:7402
-#: src/file-manager/fm-directory-view.c:7584
+#: src/file-manager/fm-directory-view.c:7517
+#: src/file-manager/fm-directory-view.c:7699
 msgid "Open in _Folder Window"
 msgstr "Відкрити у вікні _теки"
 
-#: src/file-manager/fm-directory-view.c:7403
+#: src/file-manager/fm-directory-view.c:7518
 msgid "Open each selected item in a folder window"
 msgstr "Відкрити кожен виділений елемент у вікні теки"
 
-#: src/file-manager/fm-directory-view.c:7406
+#: src/file-manager/fm-directory-view.c:7521
 msgid "Other _Application..."
 msgstr "Відкрити у иншій п_рограмі..."
 
-#: src/file-manager/fm-directory-view.c:7407
-#: src/file-manager/fm-directory-view.c:7411
+#: src/file-manager/fm-directory-view.c:7522
+#: src/file-manager/fm-directory-view.c:7526
 msgid "Choose another application with which to open the selected item"
 msgstr "Виберіть иншу програму для відкривання вибраного елементу"
 
-#: src/file-manager/fm-directory-view.c:7410
+#: src/file-manager/fm-directory-view.c:7525
 msgid "Open With Other _Application..."
 msgstr "Відкрити у иншій _програмі..."
 
-#: src/file-manager/fm-directory-view.c:7414
+#: src/file-manager/fm-directory-view.c:7529
 msgid "_Open Scripts Folder"
 msgstr "_Відкрити теку сценаріїв"
 
-#: src/file-manager/fm-directory-view.c:7415
+#: src/file-manager/fm-directory-view.c:7530
 msgid "Show the folder containing the scripts that appear in this menu"
 msgstr "Показати теку, яка містить сценарії, що з'являються у цьому меню"
 
-#: src/file-manager/fm-directory-view.c:7423
+#: src/file-manager/fm-directory-view.c:7538
 msgid "Prepare the selected files to be moved with a Paste command"
 msgstr ""
 "Підготувати виділені файли до перенесення за допомогою команди \"Вставити\""
 
-#: src/file-manager/fm-directory-view.c:7427
+#: src/file-manager/fm-directory-view.c:7542
 msgid "Prepare the selected files to be copied with a Paste command"
 msgstr ""
 "Підготувати виділені файли до копіювання за допомогою команди \"Вставити\""
 
-#: src/file-manager/fm-directory-view.c:7431
+#: src/file-manager/fm-directory-view.c:7546
 msgid "Move or copy files previously selected by a Cut or Copy command"
 msgstr ""
 "Перемістити чи скопіювати файли попередньо виділені командою \"Вирізати\" чи "
 "\"Копіювати\""
 
-#: src/file-manager/fm-directory-view.c:7436
-#: src/file-manager/fm-directory-view.c:7597
+#: src/file-manager/fm-directory-view.c:7551
+#: src/file-manager/fm-directory-view.c:7712
 #: src/file-manager/fm-tree-view.c:1335
 msgid "_Paste Into Folder"
 msgstr "Вст_авити у теку"
 
-#: src/file-manager/fm-directory-view.c:7437
+#: src/file-manager/fm-directory-view.c:7552
 msgid ""
 "Move or copy files previously selected by a Cut or Copy command into the "
 "selected folder"
@@ -6756,44 +6745,44 @@ msgstr ""
 "Перемістити чи скопіювати у вибрану теку попередньо виділені файли командою "
 "\"Вирізати\" чи \"Копіювати\""
 
-#: src/file-manager/fm-directory-view.c:7439
+#: src/file-manager/fm-directory-view.c:7554
 msgid "Cop_y to"
 msgstr "_Копіювати у"
 
-#: src/file-manager/fm-directory-view.c:7440
+#: src/file-manager/fm-directory-view.c:7555
 msgid "M_ove to"
 msgstr "_Перемістити у"
 
-#: src/file-manager/fm-directory-view.c:7443
+#: src/file-manager/fm-directory-view.c:7558
 msgid "Select all items in this window"
 msgstr "Виділити усі елементи у цьому вікні"
 
-#: src/file-manager/fm-directory-view.c:7446
+#: src/file-manager/fm-directory-view.c:7561
 msgid "Select I_tems Matching..."
 msgstr "Виберіть відповідні _елементи..."
 
-#: src/file-manager/fm-directory-view.c:7447
+#: src/file-manager/fm-directory-view.c:7562
 msgid "Select items in this window matching a given pattern"
 msgstr "Показати у цьому вікні елементи, що відповідають шаблону"
 
-#: src/file-manager/fm-directory-view.c:7450
+#: src/file-manager/fm-directory-view.c:7565
 msgid "_Invert Selection"
 msgstr "_Спротилежнити виділення"
 
-#: src/file-manager/fm-directory-view.c:7451
+#: src/file-manager/fm-directory-view.c:7566
 msgid "Select all and only the items that are not currently selected"
 msgstr "Виділити лише елементи, які наразі не є виділеними"
 
-#: src/file-manager/fm-directory-view.c:7454
+#: src/file-manager/fm-directory-view.c:7569
 msgid "D_uplicate"
 msgstr "Д_ублювати"
 
-#: src/file-manager/fm-directory-view.c:7455
+#: src/file-manager/fm-directory-view.c:7570
 msgid "Duplicate each selected item"
 msgstr "Дублювати кожен вибраний елемент"
 
-#: src/file-manager/fm-directory-view.c:7458
-#: src/file-manager/fm-directory-view.c:9084
+#: src/file-manager/fm-directory-view.c:7573
+#: src/file-manager/fm-directory-view.c:9199
 msgid "Ma_ke Link"
 msgid_plural "Ma_ke Links"
 msgstr[0] "Створити по_силання"
@@ -6801,163 +6790,163 @@ msgstr[1] "Створити по_силання"
 msgstr[2] "Створити по_силань"
 msgstr[3] "Створити по_силань"
 
-#: src/file-manager/fm-directory-view.c:7459
+#: src/file-manager/fm-directory-view.c:7574
 msgid "Create a symbolic link for each selected item"
 msgstr "Створити символьне посилання для кожного вибраного елементу"
 
-#: src/file-manager/fm-directory-view.c:7462
+#: src/file-manager/fm-directory-view.c:7577
 msgid "_Rename..."
 msgstr "Зміни_ти назву"
 
-#: src/file-manager/fm-directory-view.c:7463
+#: src/file-manager/fm-directory-view.c:7578
 msgid "Rename selected item"
 msgstr "Змінити назву вибраного елементу"
 
-#: src/file-manager/fm-directory-view.c:7471
-#: src/file-manager/fm-directory-view.c:9045
+#: src/file-manager/fm-directory-view.c:7586
+#: src/file-manager/fm-directory-view.c:9160
 msgid "Move each selected item to the Trash"
 msgstr "Перемістити усі вибрані елементи у смітник"
 
-#: src/file-manager/fm-directory-view.c:7475
+#: src/file-manager/fm-directory-view.c:7590
 msgid "Delete each selected item, without moving to the Trash"
 msgstr "Вилучити усі вибрані елементи без перенесення у смітник"
 
-#: src/file-manager/fm-directory-view.c:7478
-#: src/file-manager/fm-directory-view.c:7610
+#: src/file-manager/fm-directory-view.c:7593
+#: src/file-manager/fm-directory-view.c:7725
 msgid "_Restore"
 msgstr "_Відновити"
 
-#: src/file-manager/fm-directory-view.c:7482
+#: src/file-manager/fm-directory-view.c:7597
 msgid "_Undo"
 msgstr "Пов_ернути"
 
-#: src/file-manager/fm-directory-view.c:7483
-#: src/file-manager/fm-directory-view.c:11264
+#: src/file-manager/fm-directory-view.c:7598
+#: src/file-manager/fm-directory-view.c:11379
 msgid "Undo the last action"
 msgstr "Повернути останню операцію"
 
-#: src/file-manager/fm-directory-view.c:7486
+#: src/file-manager/fm-directory-view.c:7601
 msgid "_Redo"
 msgstr "Повт_орити"
 
-#: src/file-manager/fm-directory-view.c:7487
-#: src/file-manager/fm-directory-view.c:11282
+#: src/file-manager/fm-directory-view.c:7602
+#: src/file-manager/fm-directory-view.c:11397
 msgid "Redo the last undone action"
 msgstr "Повторити скасовану дію"
 
-#: src/file-manager/fm-directory-view.c:7497
+#: src/file-manager/fm-directory-view.c:7612
 msgid "Reset View to _Defaults"
 msgstr "Скинути показ на _типовий"
 
-#: src/file-manager/fm-directory-view.c:7498
+#: src/file-manager/fm-directory-view.c:7613
 msgid "Reset sorting order and zoom level to match preferences for this view"
 msgstr ""
 "Скидає порядок ґатункування та мірило на типові значення для цього показу"
 
-#: src/file-manager/fm-directory-view.c:7501
+#: src/file-manager/fm-directory-view.c:7616
 msgid "Connect To This Server"
 msgstr "З'єднатися з сервером"
 
-#: src/file-manager/fm-directory-view.c:7502
+#: src/file-manager/fm-directory-view.c:7617
 msgid "Make a permanent connection to this server"
 msgstr "Зробити постійне з'єднання з цим сервером"
 
-#: src/file-manager/fm-directory-view.c:7506
+#: src/file-manager/fm-directory-view.c:7621
 msgid "Mount the selected volume"
 msgstr "Змонтувати вибраний том"
 
-#: src/file-manager/fm-directory-view.c:7510
+#: src/file-manager/fm-directory-view.c:7625
 msgid "Unmount the selected volume"
 msgstr "Демонтувати вибраний том"
 
-#: src/file-manager/fm-directory-view.c:7514
+#: src/file-manager/fm-directory-view.c:7629
 msgid "Eject the selected volume"
 msgstr "Витягнути виділений том"
 
-#: src/file-manager/fm-directory-view.c:7518
+#: src/file-manager/fm-directory-view.c:7633
 msgid "Format the selected volume"
 msgstr "Форматувати вибраний том"
 
-#: src/file-manager/fm-directory-view.c:7522
+#: src/file-manager/fm-directory-view.c:7637
 msgid "Start the selected volume"
 msgstr "Запустити обраний том"
 
-#: src/file-manager/fm-directory-view.c:7526
-#: src/file-manager/fm-directory-view.c:8548
+#: src/file-manager/fm-directory-view.c:7641
+#: src/file-manager/fm-directory-view.c:8663
 msgid "Stop the selected volume"
 msgstr "Зупинити обраний том"
 
-#: src/file-manager/fm-directory-view.c:7530
-#: src/file-manager/fm-directory-view.c:7558
-#: src/file-manager/fm-directory-view.c:7639
+#: src/file-manager/fm-directory-view.c:7645
+#: src/file-manager/fm-directory-view.c:7673
+#: src/file-manager/fm-directory-view.c:7754
 msgid "Detect media in the selected drive"
 msgstr "Визначити наявність носія у обраному пристрої."
 
-#: src/file-manager/fm-directory-view.c:7534
+#: src/file-manager/fm-directory-view.c:7649
 msgid "Mount the volume associated with the open folder"
 msgstr "Змонтувати том, що пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:7538
+#: src/file-manager/fm-directory-view.c:7653
 msgid "Unmount the volume associated with the open folder"
 msgstr "Демонтувати том, що пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:7542
+#: src/file-manager/fm-directory-view.c:7657
 msgid "Eject the volume associated with the open folder"
 msgstr "Витягнути том, що пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:7546
+#: src/file-manager/fm-directory-view.c:7661
 msgid "Format the volume associated with the open folder"
 msgstr "Форматувати том, що пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:7550
+#: src/file-manager/fm-directory-view.c:7665
 msgid "Start the volume associated with the open folder"
 msgstr "Запустити том, що пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:7554
+#: src/file-manager/fm-directory-view.c:7669
 msgid "Stop the volume associated with the open folder"
 msgstr "Зупинити том, що пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:7561
+#: src/file-manager/fm-directory-view.c:7676
 msgid "Open File and Close window"
 msgstr "Відкрити файл та закрити вікно"
 
-#: src/file-manager/fm-directory-view.c:7565
+#: src/file-manager/fm-directory-view.c:7680
 msgid "Sa_ve Search"
 msgstr "З_берегти пошук"
 
-#: src/file-manager/fm-directory-view.c:7566
+#: src/file-manager/fm-directory-view.c:7681
 msgid "Save the edited search"
 msgstr "Зберегти змінений пошук"
 
-#: src/file-manager/fm-directory-view.c:7569
+#: src/file-manager/fm-directory-view.c:7684
 msgid "Sa_ve Search As..."
 msgstr "Зберегти пошук _як..."
 
-#: src/file-manager/fm-directory-view.c:7570
+#: src/file-manager/fm-directory-view.c:7685
 msgid "Save the current search as a file"
 msgstr "Зберегти поточний пошук як файл"
 
-#: src/file-manager/fm-directory-view.c:7576
+#: src/file-manager/fm-directory-view.c:7691
 msgid "Open this folder in a navigation window"
 msgstr "Відкрити цю теку у новому вікні"
 
-#: src/file-manager/fm-directory-view.c:7580
+#: src/file-manager/fm-directory-view.c:7695
 msgid "Open this folder in a new tab"
 msgstr "Відкрити цю теку у новій вкладці"
 
-#: src/file-manager/fm-directory-view.c:7585
+#: src/file-manager/fm-directory-view.c:7700
 msgid "Open this folder in a folder window"
 msgstr "Відкрити цю теку у вікні теки"
 
-#: src/file-manager/fm-directory-view.c:7590
+#: src/file-manager/fm-directory-view.c:7705
 msgid "Prepare this folder to be moved with a Paste command"
 msgstr "Підготувати цю теку для переміщення командою \"Вставити\""
 
-#: src/file-manager/fm-directory-view.c:7594
+#: src/file-manager/fm-directory-view.c:7709
 msgid "Prepare this folder to be copied with a Paste command"
 msgstr "Підготувати цю теку для копіювання командою \"Вставити\""
 
-#: src/file-manager/fm-directory-view.c:7598
+#: src/file-manager/fm-directory-view.c:7713
 msgid ""
 "Move or copy files previously selected by a Cut or Copy command into this "
 "folder"
@@ -6965,87 +6954,87 @@ msgstr ""
 "Перемістити чи скопіювати у вибрану теку попередньо виділені файли командою "
 "\"Вирізати\" чи \"Копіювати\""
 
-#: src/file-manager/fm-directory-view.c:7603
+#: src/file-manager/fm-directory-view.c:7718
 msgid "Move this folder to the Trash"
 msgstr "Перемістити цю теку у смітник"
 
-#: src/file-manager/fm-directory-view.c:7607
+#: src/file-manager/fm-directory-view.c:7722
 msgid "Delete this folder, without moving to the Trash"
 msgstr "Вилучити цю теку без переміщення у смітник"
 
-#: src/file-manager/fm-directory-view.c:7615
+#: src/file-manager/fm-directory-view.c:7730
 msgid "Mount the volume associated with this folder"
 msgstr "Змонтувати том, пов'язаний з цією текою"
 
-#: src/file-manager/fm-directory-view.c:7619
+#: src/file-manager/fm-directory-view.c:7734
 msgid "Unmount the volume associated with this folder"
 msgstr "Демонтувати том, пов'язаний з цією текою"
 
-#: src/file-manager/fm-directory-view.c:7623
+#: src/file-manager/fm-directory-view.c:7738
 msgid "Eject the volume associated with this folder"
 msgstr "Витягнути том, пов'язаний з цією текою"
 
-#: src/file-manager/fm-directory-view.c:7627
+#: src/file-manager/fm-directory-view.c:7742
 msgid "Format the volume associated with this folder"
 msgstr "Форматувати том, пов'язаний з цією текою"
 
-#: src/file-manager/fm-directory-view.c:7631
+#: src/file-manager/fm-directory-view.c:7746
 msgid "Start the volume associated with this folder"
 msgstr "Запустити том, пов'язаний з цією текою"
 
-#: src/file-manager/fm-directory-view.c:7635
+#: src/file-manager/fm-directory-view.c:7750
 msgid "Stop the volume associated with this folder"
 msgstr "Зупинити том, пов'язаний з цією текою"
 
-#: src/file-manager/fm-directory-view.c:7644
+#: src/file-manager/fm-directory-view.c:7759
 msgid "View or modify the properties of this folder"
 msgstr "Показати чи змінити властивості цієї теки"
 
-#: src/file-manager/fm-directory-view.c:7647
-#: src/file-manager/fm-directory-view.c:7650
+#: src/file-manager/fm-directory-view.c:7762
+#: src/file-manager/fm-directory-view.c:7765
 msgid "_Other pane"
 msgstr "_Инша панель"
 
-#: src/file-manager/fm-directory-view.c:7648
+#: src/file-manager/fm-directory-view.c:7763
 msgid "Copy the current selection to the other pane in the window"
 msgstr "Копіювати вибраний елемент у иншу панель вікна"
 
-#: src/file-manager/fm-directory-view.c:7651
+#: src/file-manager/fm-directory-view.c:7766
 msgid "Move the current selection to the other pane in the window"
 msgstr "Перемістити вибраний елемент у иншу панель вікна"
 
-#: src/file-manager/fm-directory-view.c:7655
+#: src/file-manager/fm-directory-view.c:7770
 msgid "Copy the current selection to the home folder"
 msgstr "Копіювати виділений елемент у домашню теку"
 
-#: src/file-manager/fm-directory-view.c:7659
+#: src/file-manager/fm-directory-view.c:7774
 msgid "Move the current selection to the home folder"
 msgstr "Перемістити виділений елемент у домашню теку"
 
-#: src/file-manager/fm-directory-view.c:7663
+#: src/file-manager/fm-directory-view.c:7778
 msgid "Copy the current selection to the desktop"
 msgstr "Копіювати виділений елемент на стільницю"
 
-#: src/file-manager/fm-directory-view.c:7667
+#: src/file-manager/fm-directory-view.c:7782
 msgid "Move the current selection to the desktop"
 msgstr "Перемістити виділений елемент на стільницю"
 
 #. Translators: %s is a directory
-#: src/file-manager/fm-directory-view.c:7753
+#: src/file-manager/fm-directory-view.c:7868
 #, c-format
 msgid "Run or manage scripts from %s"
 msgstr "Виконати або керувати сценаріями у %s"
 
-#: src/file-manager/fm-directory-view.c:7755
+#: src/file-manager/fm-directory-view.c:7870
 msgid "_Scripts"
 msgstr "С_ценарії"
 
-#: src/file-manager/fm-directory-view.c:8164
+#: src/file-manager/fm-directory-view.c:8279
 #, c-format
 msgid "Move the open folder out of the trash to \"%s\""
 msgstr "Перемістити відкриту теку зі смітника до \"%s\""
 
-#: src/file-manager/fm-directory-view.c:8167
+#: src/file-manager/fm-directory-view.c:8282
 #, c-format
 msgid "Move the selected folder out of the trash to \"%s\""
 msgid_plural "Move the selected folders out of the trash to \"%s\""
@@ -7054,7 +7043,7 @@ msgstr[1] "Перемістити виділені теки зі смітник�
 msgstr[2] "Перемістити виділені теки зі смітника до \"%s\""
 msgstr[3] "Перемістити виділені теки зі смітника до \"%s\""
 
-#: src/file-manager/fm-directory-view.c:8171
+#: src/file-manager/fm-directory-view.c:8286
 msgid "Move the selected folder out of the trash"
 msgid_plural "Move the selected folders out of the trash"
 msgstr[0] "Перенести виділену теку зі смітника"
@@ -7062,7 +7051,7 @@ msgstr[1] "Перенести виділені теки зі смітника"
 msgstr[2] "Перенести виділені теки зі смітника"
 msgstr[3] "Перенести виділені теки зі смітника"
 
-#: src/file-manager/fm-directory-view.c:8177
+#: src/file-manager/fm-directory-view.c:8292
 #, c-format
 msgid "Move the selected file out of the trash to \"%s\""
 msgid_plural "Move the selected files out of the trash to \"%s\""
@@ -7071,7 +7060,7 @@ msgstr[1] "Перемістити усі вибрані елементи зі с
 msgstr[2] "Перемістити усі вибрані елементи зі смітника до \"%s\""
 msgstr[3] "Перемістити усі вибрані елементи зі смітника до \"%s\""
 
-#: src/file-manager/fm-directory-view.c:8181
+#: src/file-manager/fm-directory-view.c:8296
 msgid "Move the selected file out of the trash"
 msgid_plural "Move the selected files out of the trash"
 msgstr[0] "Перенести виділений файл із смітника"
@@ -7079,7 +7068,7 @@ msgstr[1] "Перенести виділені файли із смітника"
 msgstr[2] "Перенести виділені файли із смітника"
 msgstr[3] "Перенести виділені файли із смітника"
 
-#: src/file-manager/fm-directory-view.c:8187
+#: src/file-manager/fm-directory-view.c:8302
 #, c-format
 msgid "Move the selected item out of the trash to \"%s\""
 msgid_plural "Move the selected items out of the trash to \"%s\""
@@ -7088,7 +7077,7 @@ msgstr[1] "Перенести виділені файли із смітника 
 msgstr[2] "Перенести виділені файли із смітника в \"%s\""
 msgstr[3] "Перенести виділені файли із смітника в \"%s\""
 
-#: src/file-manager/fm-directory-view.c:8191
+#: src/file-manager/fm-directory-view.c:8306
 msgid "Move the selected item out of the trash"
 msgid_plural "Move the selected items out of the trash"
 msgstr[0] "Перенести виділений об'єкт із смітника"
@@ -7096,118 +7085,118 @@ msgstr[1] "Перенести виділені об'єкти із смітник
 msgstr[2] "Перенести виділені об'єкти із смітника"
 msgstr[3] "Перенести виділені об'єкти із смітника"
 
-#: src/file-manager/fm-directory-view.c:8317
-#: src/file-manager/fm-directory-view.c:8321
-#: src/file-manager/fm-directory-view.c:8519
-#: src/file-manager/fm-directory-view.c:8523
+#: src/file-manager/fm-directory-view.c:8432
+#: src/file-manager/fm-directory-view.c:8436
+#: src/file-manager/fm-directory-view.c:8634
+#: src/file-manager/fm-directory-view.c:8638
 msgid "Start the selected drive"
 msgstr "Запустити вибраний пристрій"
 
-#: src/file-manager/fm-directory-view.c:8325
-#: src/file-manager/fm-directory-view.c:8527
+#: src/file-manager/fm-directory-view.c:8440
+#: src/file-manager/fm-directory-view.c:8642
 msgid "Connect to the selected drive"
 msgstr "Під’єднатися до вибраного пристрою"
 
-#: src/file-manager/fm-directory-view.c:8328
-#: src/file-manager/fm-directory-view.c:8420
-#: src/file-manager/fm-directory-view.c:8530
+#: src/file-manager/fm-directory-view.c:8443
+#: src/file-manager/fm-directory-view.c:8535
+#: src/file-manager/fm-directory-view.c:8645
 msgid "_Start Multi-disk Drive"
 msgstr "З_апустити багатодисковий пристрій"
 
-#: src/file-manager/fm-directory-view.c:8329
-#: src/file-manager/fm-directory-view.c:8531
+#: src/file-manager/fm-directory-view.c:8444
+#: src/file-manager/fm-directory-view.c:8646
 msgid "Start the selected multi-disk drive"
 msgstr "Запустити обраний багатодисковий пристрій"
 
-#: src/file-manager/fm-directory-view.c:8332
+#: src/file-manager/fm-directory-view.c:8447
 msgid "U_nlock Drive"
 msgstr "_Розблокувати пристрій"
 
-#: src/file-manager/fm-directory-view.c:8333
-#: src/file-manager/fm-directory-view.c:8535
+#: src/file-manager/fm-directory-view.c:8448
+#: src/file-manager/fm-directory-view.c:8650
 msgid "Unlock the selected drive"
 msgstr "Розблокувати вибраний пристрій"
 
-#: src/file-manager/fm-directory-view.c:8346
+#: src/file-manager/fm-directory-view.c:8461
 msgid "Stop the selected drive"
 msgstr "Зупинити вибраний пристрій"
 
-#: src/file-manager/fm-directory-view.c:8350
-#: src/file-manager/fm-directory-view.c:8552
+#: src/file-manager/fm-directory-view.c:8465
+#: src/file-manager/fm-directory-view.c:8667
 msgid "Safely remove the selected drive"
 msgstr "Безпечний демонтаж вибраного пристрою"
 
-#: src/file-manager/fm-directory-view.c:8353
-#: src/file-manager/fm-directory-view.c:8445
-#: src/file-manager/fm-directory-view.c:8555
+#: src/file-manager/fm-directory-view.c:8468
+#: src/file-manager/fm-directory-view.c:8560
+#: src/file-manager/fm-directory-view.c:8670
 msgid "_Disconnect"
 msgstr "_Від'єднатися"
 
-#: src/file-manager/fm-directory-view.c:8354
-#: src/file-manager/fm-directory-view.c:8556
+#: src/file-manager/fm-directory-view.c:8469
+#: src/file-manager/fm-directory-view.c:8671
 msgid "Disconnect the selected drive"
 msgstr "Від'єднатися від вибраного пристрою"
 
-#: src/file-manager/fm-directory-view.c:8357
-#: src/file-manager/fm-directory-view.c:8449
-#: src/file-manager/fm-directory-view.c:8559
+#: src/file-manager/fm-directory-view.c:8472
+#: src/file-manager/fm-directory-view.c:8564
+#: src/file-manager/fm-directory-view.c:8674
 msgid "_Stop Multi-disk Drive"
 msgstr "З_упинити багатодисковий пристрій"
 
-#: src/file-manager/fm-directory-view.c:8358
-#: src/file-manager/fm-directory-view.c:8560
+#: src/file-manager/fm-directory-view.c:8473
+#: src/file-manager/fm-directory-view.c:8675
 msgid "Stop the selected multi-disk drive"
 msgstr "Зупинити вибраний багатодисковий пристрій"
 
-#: src/file-manager/fm-directory-view.c:8362
-#: src/file-manager/fm-directory-view.c:8564
+#: src/file-manager/fm-directory-view.c:8477
+#: src/file-manager/fm-directory-view.c:8679
 msgid "Lock the selected drive"
 msgstr "Заблокувати вибраний пристрій"
 
-#: src/file-manager/fm-directory-view.c:8409
-#: src/file-manager/fm-directory-view.c:8413
+#: src/file-manager/fm-directory-view.c:8524
+#: src/file-manager/fm-directory-view.c:8528
 msgid "Start the drive associated with the open folder"
 msgstr "Запустити пристрій, пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:8417
+#: src/file-manager/fm-directory-view.c:8532
 msgid "Connect to the drive associated with the open folder"
 msgstr "Приєднатися до пристрою, пов'язаного з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:8421
+#: src/file-manager/fm-directory-view.c:8536
 msgid "Start the multi-disk drive associated with the open folder"
 msgstr "Запустити багатодисковий пристрій, пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:8425
+#: src/file-manager/fm-directory-view.c:8540
 msgid "Unlock the drive associated with the open folder"
 msgstr "Розблокувати пристрій, пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:8438
+#: src/file-manager/fm-directory-view.c:8553
 msgid "_Stop the drive associated with the open folder"
 msgstr "З_упинити пристрій, пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:8442
+#: src/file-manager/fm-directory-view.c:8557
 msgid "Safely remove the drive associated with the open folder"
 msgstr "Безпечно демонтувати пристрій, пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:8446
+#: src/file-manager/fm-directory-view.c:8561
 msgid "Disconnect the drive associated with the open folder"
 msgstr "Від'єднатися від пристрою, пов'язаного з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:8450
+#: src/file-manager/fm-directory-view.c:8565
 msgid "Stop the multi-disk drive associated with the open folder"
 msgstr "Зупинити багатодисковий пристрій, пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:8454
+#: src/file-manager/fm-directory-view.c:8569
 msgid "Lock the drive associated with the open folder"
 msgstr "Заблокувати пристрій, пов'язаний з відкритою текою"
 
-#: src/file-manager/fm-directory-view.c:8635
-#: src/file-manager/fm-directory-view.c:8960
+#: src/file-manager/fm-directory-view.c:8750
+#: src/file-manager/fm-directory-view.c:9075
 msgid "Browse in New _Window"
 msgstr "Переглянути у новому _вікні"
 
-#: src/file-manager/fm-directory-view.c:8641
-#: src/file-manager/fm-directory-view.c:8970
+#: src/file-manager/fm-directory-view.c:8756
+#: src/file-manager/fm-directory-view.c:9085
 msgid "_Browse Folder"
 msgid_plural "_Browse Folders"
 msgstr[0] "_Переглянути теки"
@@ -7215,30 +7204,30 @@ msgstr[1] "_Переглянути теки"
 msgstr[2] "_Переглянути теки"
 msgstr[3] "_Переглянути теки"
 
-#: src/file-manager/fm-directory-view.c:8658
-#: src/file-manager/fm-directory-view.c:8999
+#: src/file-manager/fm-directory-view.c:8773
+#: src/file-manager/fm-directory-view.c:9114
 msgid "Browse in New _Tab"
 msgstr "Переглянути у новій в_кладці"
 
-#: src/file-manager/fm-directory-view.c:8707
-#: src/file-manager/fm-directory-view.c:9040
+#: src/file-manager/fm-directory-view.c:8822
+#: src/file-manager/fm-directory-view.c:9155
 msgid "_Delete Permanently"
 msgstr "В_илучити остаточно"
 
-#: src/file-manager/fm-directory-view.c:8708
+#: src/file-manager/fm-directory-view.c:8823
 msgid "Delete the open folder permanently"
 msgstr "Вилучити відкриту теку остаточно"
 
-#: src/file-manager/fm-directory-view.c:8712
+#: src/file-manager/fm-directory-view.c:8827
 msgid "Move the open folder to the Trash"
 msgstr "Перемістити відкриту теку у смітник"
 
-#: src/file-manager/fm-directory-view.c:8900
+#: src/file-manager/fm-directory-view.c:9015
 #, c-format
 msgid "_Open With %s"
 msgstr "_Відкрити у %s"
 
-#: src/file-manager/fm-directory-view.c:8953
+#: src/file-manager/fm-directory-view.c:9068
 #, c-format
 msgid "Open in %'d New _Window"
 msgid_plural "Open in %'d New _Windows"
@@ -7247,7 +7236,7 @@ msgstr[1] "Відкрити у %'d нових _вікнах"
 msgstr[2] "Відкрити у %'d нових _вікнах"
 msgstr[3] "Відкрити у %'d нових _вікнах"
 
-#: src/file-manager/fm-directory-view.c:8962
+#: src/file-manager/fm-directory-view.c:9077
 #, c-format
 msgid "Browse in %'d New _Window"
 msgid_plural "Browse in %'d New _Windows"
@@ -7256,7 +7245,7 @@ msgstr[1] "Відкрити у %'d нових _вікнах переглядач
 msgstr[2] "Відкрити у %'d нових _вікнах переглядача"
 msgstr[3] "Відкрити у %'d нових _вікнах переглядача"
 
-#: src/file-manager/fm-directory-view.c:8992
+#: src/file-manager/fm-directory-view.c:9107
 #, c-format
 msgid "Open in %'d New _Tab"
 msgid_plural "Open in %'d New _Tabs"
@@ -7265,7 +7254,7 @@ msgstr[1] "Відкрити у %'d нових в_кладках"
 msgstr[2] "Відкрити у %'d нових в_кладках"
 msgstr[3] "Відкрити у %'d нових в_кладках"
 
-#: src/file-manager/fm-directory-view.c:9001
+#: src/file-manager/fm-directory-view.c:9116
 #, c-format
 msgid "Browse in %'d New _Tab"
 msgid_plural "Browse in %'d New _Tabs"
@@ -7274,63 +7263,63 @@ msgstr[1] "Переглянути у %'d нових в_кладках"
 msgstr[2] "Переглянути у %'d нових в_кладках"
 msgstr[3] "Переглянути у %'d нових в_кладках"
 
-#: src/file-manager/fm-directory-view.c:9041
+#: src/file-manager/fm-directory-view.c:9156
 msgid "Delete all selected items permanently"
 msgstr "Вилучити усі виділені елементи остаточно"
 
-#: src/file-manager/fm-directory-view.c:9098
+#: src/file-manager/fm-directory-view.c:9213
 msgid "View or modify the properties of the open folder"
 msgstr "Показати чи змінити властивості кожної відкритої теки"
 
-#: src/file-manager/fm-directory-view.c:10400
+#: src/file-manager/fm-directory-view.c:10515
 msgid "Download location?"
 msgstr "Завантажити цю адресу?"
 
-#: src/file-manager/fm-directory-view.c:10403
+#: src/file-manager/fm-directory-view.c:10518
 msgid "You can download it or make a link to it."
 msgstr "Ви можете завантажити її або створити на неї посилання."
 
-#: src/file-manager/fm-directory-view.c:10406
+#: src/file-manager/fm-directory-view.c:10521
 msgid "Make a _Link"
 msgstr "Створити _посилання"
 
-#: src/file-manager/fm-directory-view.c:10413
+#: src/file-manager/fm-directory-view.c:10528
 msgid "_Download"
 msgstr "_Завантажити"
 
-#: src/file-manager/fm-directory-view.c:10570
-#: src/file-manager/fm-directory-view.c:10629
-#: src/file-manager/fm-directory-view.c:10742
+#: src/file-manager/fm-directory-view.c:10685
+#: src/file-manager/fm-directory-view.c:10744
+#: src/file-manager/fm-directory-view.c:10857
 msgid "Drag and drop is not supported."
 msgstr "Перетягування не підтримується."
 
-#: src/file-manager/fm-directory-view.c:10571
+#: src/file-manager/fm-directory-view.c:10686
 msgid "Drag and drop is only supported on local file systems."
 msgstr ""
 "Перетягування та вставка підтримується лише на локальних файлових системах."
 
-#: src/file-manager/fm-directory-view.c:10630
-#: src/file-manager/fm-directory-view.c:10743
+#: src/file-manager/fm-directory-view.c:10745
+#: src/file-manager/fm-directory-view.c:10858
 msgid "An invalid drag type was used."
 msgstr "Було використано неправильний тип перетягування."
 
 #. Translators: This is the filename used for when you dnd text to a directory
-#: src/file-manager/fm-directory-view.c:10820
+#: src/file-manager/fm-directory-view.c:10935
 msgid "dropped text.txt"
 msgstr "перетягнутий текст.txt"
 
 #. Translators: This is the filename used for when you dnd raw
 #. * data to a directory, if the source didn't supply a name.
 #.
-#: src/file-manager/fm-directory-view.c:10866
+#: src/file-manager/fm-directory-view.c:10981
 msgid "dropped data"
 msgstr "відкинуті дані"
 
-#: src/file-manager/fm-directory-view.c:11263
+#: src/file-manager/fm-directory-view.c:11378
 msgid "Undo"
 msgstr "Скасувати"
 
-#: src/file-manager/fm-directory-view.c:11281
+#: src/file-manager/fm-directory-view.c:11396
 msgid "Redo"
 msgstr "Повернути"
 
@@ -7461,217 +7450,217 @@ msgstr "Не вдається змінити права доступу."
 msgid "Renaming \"%s\" to \"%s\"."
 msgstr "Перейменування \"%s\" на \"%s\"."
 
-#: src/file-manager/fm-icon-view.c:130
+#: src/file-manager/fm-icon-view.c:133
 msgid "by _Name"
 msgstr "за _назвою"
 
-#: src/file-manager/fm-icon-view.c:131 src/file-manager/fm-icon-view.c:1752
+#: src/file-manager/fm-icon-view.c:134 src/file-manager/fm-icon-view.c:1755
 msgid "Keep icons sorted by name in rows"
 msgstr "Лишити піктограми ґатункованими за назвою у рядках"
 
-#: src/file-manager/fm-icon-view.c:137
+#: src/file-manager/fm-icon-view.c:140
 msgid "by _Size"
 msgstr "за _розміром"
 
-#: src/file-manager/fm-icon-view.c:138 src/file-manager/fm-icon-view.c:1758
+#: src/file-manager/fm-icon-view.c:141 src/file-manager/fm-icon-view.c:1761
 msgid "Keep icons sorted by size in rows"
 msgstr "Лишити піктограми ґатункованими за розміром у рядках"
 
-#: src/file-manager/fm-icon-view.c:144
+#: src/file-manager/fm-icon-view.c:147
 msgid "by S_ize on Disk"
 msgstr "За розміром на диску"
 
-#: src/file-manager/fm-icon-view.c:145 src/file-manager/fm-icon-view.c:1764
+#: src/file-manager/fm-icon-view.c:148 src/file-manager/fm-icon-view.c:1767
 msgid "Keep icons sorted by disk usage in rows"
 msgstr "Ґатункувати піктограми в ряд за використанням диску"
 
-#: src/file-manager/fm-icon-view.c:151
+#: src/file-manager/fm-icon-view.c:154
 msgid "by _Type"
 msgstr "за _типом"
 
-#: src/file-manager/fm-icon-view.c:152 src/file-manager/fm-icon-view.c:1770
+#: src/file-manager/fm-icon-view.c:155 src/file-manager/fm-icon-view.c:1773
 msgid "Keep icons sorted by type in rows"
 msgstr "Лишити піктограми ґатункованими за типом у рядках"
 
-#: src/file-manager/fm-icon-view.c:158
+#: src/file-manager/fm-icon-view.c:161
 msgid "by Modification _Date"
 msgstr "за _датою зміни"
 
-#: src/file-manager/fm-icon-view.c:159 src/file-manager/fm-icon-view.c:1776
+#: src/file-manager/fm-icon-view.c:162 src/file-manager/fm-icon-view.c:1779
 msgid "Keep icons sorted by modification date in rows"
 msgstr "Лишити піктограми ґатункованими за датою зміни у рядках"
 
-#: src/file-manager/fm-icon-view.c:165
+#: src/file-manager/fm-icon-view.c:168
 msgid "by _Emblems"
 msgstr "за _емблемами"
 
-#: src/file-manager/fm-icon-view.c:166 src/file-manager/fm-icon-view.c:1782
+#: src/file-manager/fm-icon-view.c:169 src/file-manager/fm-icon-view.c:1785
 msgid "Keep icons sorted by emblems in rows"
 msgstr "Лишити піктограми ґатункованими за емблемами у рядках"
 
-#: src/file-manager/fm-icon-view.c:172
+#: src/file-manager/fm-icon-view.c:175
 msgid "by T_rash Time"
 msgstr "за часом вилучення у смітник"
 
-#: src/file-manager/fm-icon-view.c:173 src/file-manager/fm-icon-view.c:1788
+#: src/file-manager/fm-icon-view.c:176 src/file-manager/fm-icon-view.c:1791
 msgid "Keep icons sorted by trash time in rows"
 msgstr ""
 "Впорядковувати піктограми за часом вилучення у смітник, шикуючи їх у ряди"
 
-#: src/file-manager/fm-icon-view.c:179
+#: src/file-manager/fm-icon-view.c:182
 msgid "by E_xtension"
 msgstr "За розширенням"
 
-#: src/file-manager/fm-icon-view.c:180
+#: src/file-manager/fm-icon-view.c:183
 msgid "Keep icons sorted by reversed extension segments in rows"
 msgstr ""
 "Підтримувати ґатункування піктограм у відповідності з розширенням, "
 "вибудовуючи їх в ряди"
 
-#: src/file-manager/fm-icon-view.c:791
+#: src/file-manager/fm-icon-view.c:794
 msgid "_Organize Desktop by Name"
 msgstr "_Вибудувати стільницю за ім’ям"
 
-#: src/file-manager/fm-icon-view.c:1701
+#: src/file-manager/fm-icon-view.c:1704
 msgid "Arran_ge Items"
 msgstr "Впорядкувати _елементи"
 
-#: src/file-manager/fm-icon-view.c:1703
+#: src/file-manager/fm-icon-view.c:1706
 msgid "Resize Icon..."
 msgstr "Змінити розмір піктограми..."
 
-#: src/file-manager/fm-icon-view.c:1704
+#: src/file-manager/fm-icon-view.c:1707
 msgid "Make the selected icon resizable"
 msgstr "Увімкнути зміну розміру для виділеної піктограми"
 
-#: src/file-manager/fm-icon-view.c:1708 src/file-manager/fm-icon-view.c:1922
+#: src/file-manager/fm-icon-view.c:1711 src/file-manager/fm-icon-view.c:1925
 msgid "Restore Icons' Original Si_zes"
 msgstr "Відновити початкові _розміри піктограм"
 
-#: src/file-manager/fm-icon-view.c:1709
+#: src/file-manager/fm-icon-view.c:1712
 msgid "Restore each selected icon to its original size"
 msgstr "Відновити розміри усіх виділених піктограм"
 
-#: src/file-manager/fm-icon-view.c:1713
+#: src/file-manager/fm-icon-view.c:1716
 msgid "_Organize by Name"
 msgstr "Вибудувати за ім’ям"
 
-#: src/file-manager/fm-icon-view.c:1714
+#: src/file-manager/fm-icon-view.c:1717
 msgid "Reposition icons to better fit in the window and avoid overlapping"
 msgstr ""
 "Перегрупувати піктограми для кращого розташування у вікні та уникнення "
 "перекривання"
 
-#: src/file-manager/fm-icon-view.c:1722
+#: src/file-manager/fm-icon-view.c:1725
 msgid "Compact _Layout"
 msgstr "_Стисле розташування"
 
-#: src/file-manager/fm-icon-view.c:1723
+#: src/file-manager/fm-icon-view.c:1726
 msgid "Toggle using a tighter layout scheme"
 msgstr "Перемикнути використання стислої схеми розташування"
 
-#: src/file-manager/fm-icon-view.c:1728
+#: src/file-manager/fm-icon-view.c:1731
 msgid "Re_versed Order"
 msgstr "З_воротній порядок"
 
-#: src/file-manager/fm-icon-view.c:1729
+#: src/file-manager/fm-icon-view.c:1732
 msgid "Display icons in the opposite order"
 msgstr "Показувати піктограми у зворотньому порядку"
 
-#: src/file-manager/fm-icon-view.c:1734
+#: src/file-manager/fm-icon-view.c:1737
 msgid "_Keep Aligned"
 msgstr "З_берігати вирівнювання"
 
-#: src/file-manager/fm-icon-view.c:1735
+#: src/file-manager/fm-icon-view.c:1738
 msgid "Keep icons lined up on a grid"
 msgstr "Лишити піктограми вирівняними за ґраткою"
 
-#: src/file-manager/fm-icon-view.c:1745
+#: src/file-manager/fm-icon-view.c:1748
 msgid "_Manually"
 msgstr "В_ласноруч"
 
-#: src/file-manager/fm-icon-view.c:1746
+#: src/file-manager/fm-icon-view.c:1749
 msgid "Leave icons wherever they are dropped"
 msgstr "Лишати піктограми там, де вони були залишені"
 
-#: src/file-manager/fm-icon-view.c:1751
+#: src/file-manager/fm-icon-view.c:1754
 msgid "By _Name"
 msgstr "за _назвою"
 
-#: src/file-manager/fm-icon-view.c:1757
+#: src/file-manager/fm-icon-view.c:1760
 msgid "By _Size"
 msgstr "за _розміром"
 
-#: src/file-manager/fm-icon-view.c:1763
+#: src/file-manager/fm-icon-view.c:1766
 msgid "By S_ize on Disk"
 msgstr "За розміром на диску"
 
-#: src/file-manager/fm-icon-view.c:1769
+#: src/file-manager/fm-icon-view.c:1772
 msgid "By _Type"
 msgstr "за _типом"
 
-#: src/file-manager/fm-icon-view.c:1775
+#: src/file-manager/fm-icon-view.c:1778
 msgid "By Modification _Date"
 msgstr "за датою _зміни"
 
-#: src/file-manager/fm-icon-view.c:1781
+#: src/file-manager/fm-icon-view.c:1784
 msgid "By _Emblems"
 msgstr "за _емблемами"
 
-#: src/file-manager/fm-icon-view.c:1787
+#: src/file-manager/fm-icon-view.c:1790
 msgid "By T_rash Time"
 msgstr "За часом потрапляння у смітник"
 
-#: src/file-manager/fm-icon-view.c:1793
+#: src/file-manager/fm-icon-view.c:1796
 msgid "By E_xtension"
 msgstr "За розширенням"
 
-#: src/file-manager/fm-icon-view.c:1794
+#: src/file-manager/fm-icon-view.c:1797
 msgid "Keep icons sorted by reverse extension segments in rows"
 msgstr ""
 "Підтримувати ґатункування піктограм у відповідності з розширенням, "
 "вибудовуючи їх в ряди"
 
-#: src/file-manager/fm-icon-view.c:1923
+#: src/file-manager/fm-icon-view.c:1926
 msgid "Restore Icon's Original Si_ze"
 msgstr "Відновити початкові _розміри піктограми"
 
-#: src/file-manager/fm-icon-view.c:2405
+#: src/file-manager/fm-icon-view.c:2408
 #, c-format
 msgid "pointing at \"%s\""
 msgstr "вказування на \"%s\""
 
 #. Translators: this is used in the view menu
-#: src/file-manager/fm-icon-view.c:3445
+#: src/file-manager/fm-icon-view.c:3540
 msgid "_Icons"
 msgstr "Пі_ктограми"
 
-#: src/file-manager/fm-icon-view.c:3446
+#: src/file-manager/fm-icon-view.c:3541
 msgid "The icon view encountered an error."
 msgstr "Помилка перегляду у режимі перегляду піктограм."
 
-#: src/file-manager/fm-icon-view.c:3447
+#: src/file-manager/fm-icon-view.c:3542
 msgid "The icon view encountered an error while starting up."
 msgstr "Помилка перегляду у режимі перегляду піктограм під час запуску."
 
-#: src/file-manager/fm-icon-view.c:3448
+#: src/file-manager/fm-icon-view.c:3543
 msgid "Display this location with the icon view."
 msgstr "Показати цю адресу у режимі перегляду піктограм."
 
 #. Translators: this is used in the view menu
-#: src/file-manager/fm-icon-view.c:3460
+#: src/file-manager/fm-icon-view.c:3555
 msgid "_Compact"
 msgstr "_Компактний"
 
-#: src/file-manager/fm-icon-view.c:3461
+#: src/file-manager/fm-icon-view.c:3556
 msgid "The compact view encountered an error."
 msgstr "Помилка перегляду у компактному режимі перегляду"
 
-#: src/file-manager/fm-icon-view.c:3462
+#: src/file-manager/fm-icon-view.c:3557
 msgid "The compact view encountered an error while starting up."
 msgstr "Помилка перегляду у компактному режимі перегляду під час запуску."
 
-#: src/file-manager/fm-icon-view.c:3463
+#: src/file-manager/fm-icon-view.c:3558
 msgid "Display this location with the compact view."
 msgstr "Показати цю адресу у компактному режимі перегляду."
 
@@ -7679,37 +7668,37 @@ msgstr "Показати цю адресу у компактному режим�
 msgid "(Empty)"
 msgstr "(Немає вмісту)"
 
-#: src/file-manager/fm-list-view.c:2599
+#: src/file-manager/fm-list-view.c:2733
 #, c-format
 msgid "%s Visible Columns"
 msgstr "%s видимих стовпчиків"
 
-#: src/file-manager/fm-list-view.c:2623
+#: src/file-manager/fm-list-view.c:2757
 msgid "Choose the order of information to appear in this folder:"
 msgstr "Виберіть порядок, у якому показуватиметься інформація у цій теці."
 
-#: src/file-manager/fm-list-view.c:2677
+#: src/file-manager/fm-list-view.c:2811
 msgid "Visible _Columns..."
 msgstr "Видимі с_товпчики..."
 
-#: src/file-manager/fm-list-view.c:2678
+#: src/file-manager/fm-list-view.c:2812
 msgid "Select the columns visible in this folder"
 msgstr "Виберіть стовпчики, що показуватимуться у цій теці"
 
 #. Translators: this is used in the view menu
-#: src/file-manager/fm-list-view.c:3539
+#: src/file-manager/fm-list-view.c:3673
 msgid "_List"
 msgstr "_Перелік"
 
-#: src/file-manager/fm-list-view.c:3540
+#: src/file-manager/fm-list-view.c:3674
 msgid "The list view encountered an error."
 msgstr "Помилка при показі у вигляді переліку."
 
-#: src/file-manager/fm-list-view.c:3541
+#: src/file-manager/fm-list-view.c:3675
 msgid "The list view encountered an error while starting up."
 msgstr "Помилка при запуску показу у вигляді переліку."
 
-#: src/file-manager/fm-list-view.c:3542
+#: src/file-manager/fm-list-view.c:3676
 msgid "Display this location with the list view."
 msgstr "Показати цю адресу у вигляді переліку."
 
@@ -8018,21 +8007,3 @@ msgstr ""
 #: src/file-manager/fm-widget-view.c:455
 msgid "Display this location with the widget view."
 msgstr ""
-
-#~ msgid "application-x-executable"
-#~ msgstr "application-x-executable"
-
-#~ msgid "system-file-manager"
-#~ msgstr "system-file-manager"
-
-#~ msgid "computer"
-#~ msgstr "комп'ютер"
-
-#~ msgid "folder-open"
-#~ msgstr "folder-open"
-
-#~ msgid "user-home"
-#~ msgstr "user-home"
-
-#~ msgid "network-workgroup"
-#~ msgstr "network-workgroup"

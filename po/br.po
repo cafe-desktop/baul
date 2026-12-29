@@ -11,9 +11,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: baul 2.2.0\n"
+"Project-Id-Version: baul 2.3.0\n"
 "Report-Msgid-Bugs-To: https://cafe-desktop.org\n"
-"POT-Creation-Date: 2026-07-29 10:42+0200\n"
+"POT-Creation-Date: 2026-12-12 17:46+0100\n"
 "PO-Revision-Date: 2018-03-11 14:48+0000\n"
 "Last-Translator: Stefano Karapetsas <stefano@karapetsas.com>, 2019\n"
 "Language-Team: Breton (https://www.transifex.com/cafe/teams/13566/br/)\n"
@@ -464,21 +464,21 @@ msgid ""
 msgstr "Lec'h penn all an Dibab adalek ar reder el lizherennoù"
 
 #: eel/eel-editable-label.c:3092 libbaul-private/baul-clipboard.c:456
-#: src/file-manager/fm-directory-view.c:7422
-#: src/file-manager/fm-directory-view.c:7589
+#: src/file-manager/fm-directory-view.c:7537
+#: src/file-manager/fm-directory-view.c:7704
 #: src/file-manager/fm-tree-view.c:1317
 msgid "Cu_t"
 msgstr "_Troc'hañ"
 
 #: eel/eel-editable-label.c:3094 libbaul-private/baul-clipboard.c:461
-#: src/file-manager/fm-directory-view.c:7426
-#: src/file-manager/fm-directory-view.c:7593
+#: src/file-manager/fm-directory-view.c:7541
+#: src/file-manager/fm-directory-view.c:7708
 #: src/file-manager/fm-tree-view.c:1326
 msgid "_Copy"
 msgstr "_Eilañ"
 
 #: eel/eel-editable-label.c:3096 libbaul-private/baul-clipboard.c:466
-#: src/file-manager/fm-directory-view.c:7430
+#: src/file-manager/fm-directory-view.c:7545
 msgid "_Paste"
 msgstr "_Pegañ"
 
@@ -501,17 +501,17 @@ msgstr "Diskouez muioc'h a vunu_doù"
 #: src/baul-connect-server-dialog.c:1119 src/baul-emblem-sidebar.c:295
 #: src/baul-emblem-sidebar.c:550 src/baul-location-dialog.c:199
 #: src/baul-property-browser.c:1118 src/baul-property-browser.c:1198
-#: src/file-manager/fm-directory-view.c:1215
-#: src/file-manager/fm-directory-view.c:1366
-#: src/file-manager/fm-directory-view.c:7070
-#: src/file-manager/fm-directory-view.c:10409
+#: src/file-manager/fm-directory-view.c:1216
+#: src/file-manager/fm-directory-view.c:1367
+#: src/file-manager/fm-directory-view.c:7185
+#: src/file-manager/fm-directory-view.c:10524
 msgid "_Cancel"
 msgstr "_Nullañ"
 
 #: eel/eel-stock-dialogs.c:241 libbaul-private/baul-open-with-dialog.c:986
 #: src/baul-location-dialog.c:204 src/baul-places-sidebar.c:2697
-#: src/file-manager/fm-directory-view.c:7386
-#: src/file-manager/fm-directory-view.c:8913
+#: src/file-manager/fm-directory-view.c:7501
+#: src/file-manager/fm-directory-view.c:9028
 #: src/file-manager/fm-tree-view.c:1277
 msgid "_Open"
 msgstr "_Digeriñ"
@@ -529,7 +529,7 @@ msgstr "Tu 'zo da ehanañ ar gwezhiadur en ur glikañ war dilezel."
 #: libbaul-private/baul-mime-actions.c:1386 src/baul-emblem-sidebar.c:300
 #: src/baul-emblem-sidebar.c:555 src/baul-property-browser.c:1123
 #: src/baul-property-browser.c:1203 src/baul-query-editor.c:780
-#: src/file-manager/fm-directory-view.c:1220
+#: src/file-manager/fm-directory-view.c:1221
 msgid "_OK"
 msgstr ""
 
@@ -644,17 +644,17 @@ msgid "_Always perform this action"
 msgstr "_Seveniñ ar gwezhiadur-mañ bewech"
 
 #: libbaul-private/baul-autorun.c:1171 src/baul-places-sidebar.c:2754
-#: src/file-manager/fm-directory-view.c:7513
-#: src/file-manager/fm-directory-view.c:7541
-#: src/file-manager/fm-directory-view.c:7622
+#: src/file-manager/fm-directory-view.c:7628
+#: src/file-manager/fm-directory-view.c:7656
+#: src/file-manager/fm-directory-view.c:7737
 #: src/file-manager/fm-tree-view.c:1375
 msgid "_Eject"
 msgstr "Er_maeziañ"
 
 #: libbaul-private/baul-autorun.c:1186 src/baul-places-sidebar.c:2747
-#: src/file-manager/fm-directory-view.c:7509
-#: src/file-manager/fm-directory-view.c:7537
-#: src/file-manager/fm-directory-view.c:7618
+#: src/file-manager/fm-directory-view.c:7624
+#: src/file-manager/fm-directory-view.c:7652
+#: src/file-manager/fm-directory-view.c:7733
 #: src/file-manager/fm-tree-view.c:1366
 msgid "_Unmount"
 msgstr "_Disevel"
@@ -672,7 +672,7 @@ msgid "Paste the text stored on the clipboard"
 msgstr "Pegañ an destenn enrollet er golver"
 
 #: libbaul-private/baul-clipboard.c:471
-#: src/file-manager/fm-directory-view.c:7442
+#: src/file-manager/fm-directory-view.c:7557
 msgid "Select _All"
 msgstr "Diuzañ pep tr_a"
 
@@ -694,7 +694,7 @@ msgstr "Implijout an hini dre ziouer"
 
 #: libbaul-private/baul-column-utilities.c:46
 #: libbaul-private/baul-mime-application-chooser.c:276
-#: src/file-manager/fm-list-view.c:1837
+#: src/file-manager/fm-list-view.c:1971
 msgid "Name"
 msgstr "Anv"
 
@@ -877,8 +877,8 @@ msgid "Set as _Background"
 msgstr "Lakaat da _zrekleur"
 
 #: libbaul-private/baul-dnd.c:823 libbaul-private/baul-dnd.c:876
-#: libbaul-private/baul-progress-info.c:849
-#: libbaul-private/baul-progress-info.c:850
+#: libbaul-private/baul-progress-info.c:691
+#: libbaul-private/baul-progress-info.c:692
 msgid "Cancel"
 msgstr "Nullañ"
 
@@ -1103,7 +1103,7 @@ msgstr "N'eo ket aotreet da arventennañ ar strollad"
 msgid "Specified group '%s' doesn't exist"
 msgstr "Ar strollad '%s' erspizet n'eus ket anezhañ"
 
-#: libbaul-private/baul-file.c:6207 src/file-manager/fm-directory-view.c:2393
+#: libbaul-private/baul-file.c:6207 src/file-manager/fm-directory-view.c:2394
 #, c-format
 msgid "%'u item"
 msgid_plural "%'u items"
@@ -1172,7 +1172,7 @@ msgid "link"
 msgstr "ere"
 
 #: libbaul-private/baul-file.c:6786 libbaul-private/baul-file-operations.c:406
-#: src/file-manager/fm-directory-view.c:10655
+#: src/file-manager/fm-directory-view.c:10770
 #, c-format
 msgid "Link to %s"
 msgstr "Ere davit %s"
@@ -1338,9 +1338,9 @@ msgid "_Retry"
 msgstr "_Adklask"
 
 #: libbaul-private/baul-file-operations.c:187 src/baul-emblem-sidebar.c:380
-#: src/file-manager/fm-directory-view.c:7474
-#: src/file-manager/fm-directory-view.c:7606
-#: src/file-manager/fm-directory-view.c:9065
+#: src/file-manager/fm-directory-view.c:7589
+#: src/file-manager/fm-directory-view.c:7721
+#: src/file-manager/fm-directory-view.c:9180
 #: src/file-manager/fm-tree-view.c:1355
 msgid "_Delete"
 msgstr "_Dilemel"
@@ -1536,11 +1536,11 @@ msgstr " ("
 msgid " (%'d"
 msgstr " (%'d"
 
-#: libbaul-private/baul-file-operations.c:1375
+#: libbaul-private/baul-file-operations.c:1384
 msgid "Are you sure you want to permanently delete \"%B\" from the trash?"
 msgstr "Ha fellout a ra deoc'h dilemel \"%B\" da viken diouzh al lastez ?"
 
-#: libbaul-private/baul-file-operations.c:1378
+#: libbaul-private/baul-file-operations.c:1387
 #, c-format
 msgid ""
 "Are you sure you want to permanently delete the %'d selected item from the "
@@ -1554,30 +1554,30 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:1388
-#: libbaul-private/baul-file-operations.c:1454
+#: libbaul-private/baul-file-operations.c:1397
+#: libbaul-private/baul-file-operations.c:1463
 msgid "If you delete an item, it will be permanently lost."
 msgstr "Ma tiverkot un elfenn e vo kollet da viken."
 
-#: libbaul-private/baul-file-operations.c:1408
+#: libbaul-private/baul-file-operations.c:1417
 msgid "Empty all items from Trash?"
 msgstr "Goullonderiñ an holl ergorennoù al lastez ?"
 
-#: libbaul-private/baul-file-operations.c:1412
+#: libbaul-private/baul-file-operations.c:1421
 msgid "All items in the Trash will be permanently deleted."
 msgstr "Da vat e vo diverket an elfennoù a zo er pod lastez."
 
-#: libbaul-private/baul-file-operations.c:1415
-#: libbaul-private/baul-file-operations.c:2353 src/baul-places-sidebar.c:2791
+#: libbaul-private/baul-file-operations.c:1424
+#: libbaul-private/baul-file-operations.c:2361 src/baul-places-sidebar.c:2791
 #: src/baul-trash-bar.c:196
 msgid "Empty _Trash"
 msgstr "Goullonderiñ al las_tez"
 
-#: libbaul-private/baul-file-operations.c:1442
+#: libbaul-private/baul-file-operations.c:1451
 msgid "Are you sure you want to permanently delete \"%B\"?"
 msgstr "Ha fellout a ra deoc'h dilemel \"%B\" da viken ?"
 
-#: libbaul-private/baul-file-operations.c:1445
+#: libbaul-private/baul-file-operations.c:1454
 #, c-format
 msgid "Are you sure you want to permanently delete the %'d selected item?"
 msgid_plural ""
@@ -1588,11 +1588,11 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:1484
+#: libbaul-private/baul-file-operations.c:1493
 msgid "Are you sure you want to trash \"%B\"?"
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:1487
+#: libbaul-private/baul-file-operations.c:1496
 #, c-format
 msgid "Are you sure you want to trash the %'d selected item?"
 msgid_plural "Are you sure you want to trash the %'d selected items?"
@@ -1602,15 +1602,15 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:1496
+#: libbaul-private/baul-file-operations.c:1505
 msgid "Items moved to the trash may be recovered until the trash is emptied."
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:1499
+#: libbaul-private/baul-file-operations.c:1508
 msgid "Move to _Trash"
 msgstr "Kas d'al lastez"
 
-#: libbaul-private/baul-file-operations.c:1529
+#: libbaul-private/baul-file-operations.c:1539
 #, c-format
 msgid "%'d file left to delete"
 msgid_plural "%'d files left to delete"
@@ -1620,14 +1620,14 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:1535
+#: libbaul-private/baul-file-operations.c:1545
 msgid "Deleting files"
 msgstr "O tiverkañ restroù"
 
 #. Translators: %T will expand to a time like "2 minutes".
 #. * The singular/plural form will be used depending on the remaining time (i.e. the %T argument).
 #.
-#: libbaul-private/baul-file-operations.c:1552
+#: libbaul-private/baul-file-operations.c:1562
 msgid "%T left"
 msgid_plural "%T left"
 msgstr[0] ""
@@ -1636,15 +1636,15 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:1620
-#: libbaul-private/baul-file-operations.c:1654
-#: libbaul-private/baul-file-operations.c:1693
-#: libbaul-private/baul-file-operations.c:1770
-#: libbaul-private/baul-file-operations.c:2599
+#: libbaul-private/baul-file-operations.c:1630
+#: libbaul-private/baul-file-operations.c:1664
+#: libbaul-private/baul-file-operations.c:1703
+#: libbaul-private/baul-file-operations.c:1780
+#: libbaul-private/baul-file-operations.c:2607
 msgid "Error while deleting."
 msgstr "Fazi en ur ziverkañ."
 
-#: libbaul-private/baul-file-operations.c:1624
+#: libbaul-private/baul-file-operations.c:1634
 msgid ""
 "Files in the folder \"%B\" cannot be deleted because you do not have "
 "permissions to see them."
@@ -1652,19 +1652,19 @@ msgstr ""
 "Ar restroù en teuliad \"%B\" n'hallont ket bezañ dilamet rak n' hoc'h eus "
 "ket an aotreoù evit o gwelout."
 
-#: libbaul-private/baul-file-operations.c:1627
-#: libbaul-private/baul-file-operations.c:2659
-#: libbaul-private/baul-file-operations.c:3654
+#: libbaul-private/baul-file-operations.c:1637
+#: libbaul-private/baul-file-operations.c:2667
+#: libbaul-private/baul-file-operations.c:3877
 msgid ""
 "There was an error getting information about the files in the folder \"%B\"."
 msgstr "%'d restr c'hoazh d'al lastez"
 
-#: libbaul-private/baul-file-operations.c:1636
-#: libbaul-private/baul-file-operations.c:3663
+#: libbaul-private/baul-file-operations.c:1646
+#: libbaul-private/baul-file-operations.c:3886
 msgid "_Skip files"
 msgstr "Mont e-biou d'ar restroù"
 
-#: libbaul-private/baul-file-operations.c:1657
+#: libbaul-private/baul-file-operations.c:1667
 msgid ""
 "The folder \"%B\" cannot be deleted because you do not have permissions to "
 "read it."
@@ -1672,25 +1672,25 @@ msgstr ""
 "An teuliad \"%B\" n'hall ket bezañ dilamet rak n'hoc'h eus ket an aotreoù "
 "evit e lenn."
 
-#: libbaul-private/baul-file-operations.c:1660
-#: libbaul-private/baul-file-operations.c:2698
-#: libbaul-private/baul-file-operations.c:3699
+#: libbaul-private/baul-file-operations.c:1670
+#: libbaul-private/baul-file-operations.c:2706
+#: libbaul-private/baul-file-operations.c:3922
 msgid "There was an error reading the folder \"%B\"."
 msgstr "Degouezhet ez eus bet ur fazi e-pad ma oa o lenn an teuliad \"%B\"."
 
-#: libbaul-private/baul-file-operations.c:1694
+#: libbaul-private/baul-file-operations.c:1704
 msgid "Could not remove the folder %B."
 msgstr "N'hall ket dilemel an teuliad %B."
 
-#: libbaul-private/baul-file-operations.c:1771
+#: libbaul-private/baul-file-operations.c:1781
 msgid "There was an error deleting %B."
 msgstr "Degouezhet ez eus bet ur fazi e-pad ma oa o tilemel %B."
 
-#: libbaul-private/baul-file-operations.c:1851
+#: libbaul-private/baul-file-operations.c:1861
 msgid "Moving files to trash"
 msgstr "O kas ar restroù d'al lastez"
 
-#: libbaul-private/baul-file-operations.c:1853
+#: libbaul-private/baul-file-operations.c:1863
 #, c-format
 msgid "%'d file left to trash"
 msgid_plural "%'d files left to trash"
@@ -1700,46 +1700,46 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:1910
+#: libbaul-private/baul-file-operations.c:1918
 msgid "Cannot move file to trash, do you want to delete immediately?"
 msgstr ""
 "N'hell ket kas ar restr d'al Lastez, ha fellout a ra deoc'h diverkañ anezhi "
 "diouzhtu ?"
 
-#: libbaul-private/baul-file-operations.c:1911
+#: libbaul-private/baul-file-operations.c:1919
 msgid "The file \"%B\" cannot be moved to the trash."
 msgstr "Ar restr \"%B\" n'hall ket bezañ dilec'hiet d' al lastez."
 
-#: libbaul-private/baul-file-operations.c:2096
+#: libbaul-private/baul-file-operations.c:2104
 msgid "Trashing Files"
 msgstr "O kas ar restroù d'al lastez"
 
-#: libbaul-private/baul-file-operations.c:2098
+#: libbaul-private/baul-file-operations.c:2106
 msgid "Deleting Files"
 msgstr "O tilemel ar restroù"
 
-#: libbaul-private/baul-file-operations.c:2163 src/baul-places-sidebar.c:2266
+#: libbaul-private/baul-file-operations.c:2171 src/baul-places-sidebar.c:2266
 #: src/baul-places-sidebar.c:2302
 msgid "It is now safe to remove the drive"
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:2176
+#: libbaul-private/baul-file-operations.c:2184
 msgid "Unable to eject %V"
 msgstr "N'eo ket gouest da ziskas %V"
 
-#: libbaul-private/baul-file-operations.c:2178
+#: libbaul-private/baul-file-operations.c:2186
 msgid "Unable to unmount %V"
 msgstr "N'eo ket gouest da zisevel %V"
 
-#: libbaul-private/baul-file-operations.c:2214 src/baul-places-sidebar.c:2336
+#: libbaul-private/baul-file-operations.c:2222 src/baul-places-sidebar.c:2336
 msgid "Writing data to the drive -- do not unplug"
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:2338
+#: libbaul-private/baul-file-operations.c:2346
 msgid "Do you want to empty the trash before you unmount?"
 msgstr "Ha fellout a ra deoc'h goullonderiñ al lastez kent disevel ?"
 
-#: libbaul-private/baul-file-operations.c:2340
+#: libbaul-private/baul-file-operations.c:2348
 msgid ""
 "In order to regain the free space on this volume the trash must be emptied. "
 "All trashed items on the volume will be permanently lost."
@@ -1748,16 +1748,16 @@ msgstr ""
 "al lastez. Kollet e vo da vat holl elfennoù eus ar bezhienn bet kaset d'al "
 "lastez."
 
-#: libbaul-private/baul-file-operations.c:2347
+#: libbaul-private/baul-file-operations.c:2355
 msgid "Do _not Empty Trash"
 msgstr "_Na goullonderiñ al lastez"
 
-#: libbaul-private/baul-file-operations.c:2468
+#: libbaul-private/baul-file-operations.c:2476
 #, c-format
 msgid "Unable to mount %s"
 msgstr "N'eo ket gouest da sevel %s"
 
-#: libbaul-private/baul-file-operations.c:2546
+#: libbaul-private/baul-file-operations.c:2554
 #, c-format
 msgid "Preparing to copy %'d file (%S)"
 msgid_plural "Preparing to copy %'d files (%S)"
@@ -1767,7 +1767,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:2552
+#: libbaul-private/baul-file-operations.c:2560
 #, c-format
 msgid "Preparing to move %'d file (%S)"
 msgid_plural "Preparing to move %'d files (%S)"
@@ -1777,7 +1777,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:2558
+#: libbaul-private/baul-file-operations.c:2566
 #, c-format
 msgid "Preparing to delete %'d file (%S)"
 msgid_plural "Preparing to delete %'d files (%S)"
@@ -1787,7 +1787,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:2564
+#: libbaul-private/baul-file-operations.c:2572
 #, c-format
 msgid "Preparing to trash %'d file"
 msgid_plural "Preparing to trash %'d files"
@@ -1797,24 +1797,24 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:2595
-#: libbaul-private/baul-file-operations.c:3506
-#: libbaul-private/baul-file-operations.c:3646
-#: libbaul-private/baul-file-operations.c:3691
+#: libbaul-private/baul-file-operations.c:2603
+#: libbaul-private/baul-file-operations.c:3740
+#: libbaul-private/baul-file-operations.c:3869
+#: libbaul-private/baul-file-operations.c:3914
 msgid "Error while copying."
 msgstr "Fazi en ur eilañ."
 
-#: libbaul-private/baul-file-operations.c:2597
-#: libbaul-private/baul-file-operations.c:3644
-#: libbaul-private/baul-file-operations.c:3689
+#: libbaul-private/baul-file-operations.c:2605
+#: libbaul-private/baul-file-operations.c:3867
+#: libbaul-private/baul-file-operations.c:3912
 msgid "Error while moving."
 msgstr "Fazi en ur zilec'hiañ."
 
-#: libbaul-private/baul-file-operations.c:2601
+#: libbaul-private/baul-file-operations.c:2609
 msgid "Error while moving files to trash."
 msgstr "Degouezhet ez eus bet ur fazi e-pad ma oa o kas restroù d'al lastez."
 
-#: libbaul-private/baul-file-operations.c:2656
+#: libbaul-private/baul-file-operations.c:2664
 msgid ""
 "Files in the folder \"%B\" cannot be handled because you do not have "
 "permissions to see them."
@@ -1822,7 +1822,7 @@ msgstr ""
 "Ar restroù en teuliad \"%B\" n'hallont ket bezañ dornataet rak n'hoc'h eus "
 "ket an aotreoù evit o gwelout."
 
-#: libbaul-private/baul-file-operations.c:2695
+#: libbaul-private/baul-file-operations.c:2703
 msgid ""
 "The folder \"%B\" cannot be handled because you do not have permissions to "
 "read it."
@@ -1830,7 +1830,7 @@ msgstr ""
 "Ar teuliad \"%B\" n'hall ket bezañ dornataet rak n'hoc'h eus ket an aotreoù "
 "evit e lenn."
 
-#: libbaul-private/baul-file-operations.c:2773
+#: libbaul-private/baul-file-operations.c:2781
 msgid ""
 "The file \"%B\" cannot be handled because you do not have permissions to "
 "read it."
@@ -1838,32 +1838,32 @@ msgstr ""
 "Ar restr \"%B\" n'hall ket bezañ dornataet rak n'hoc'h eus ket an aotreoù "
 "evit he lenn."
 
-#: libbaul-private/baul-file-operations.c:2776
+#: libbaul-private/baul-file-operations.c:2784
 msgid "There was an error getting information about \"%B\"."
 msgstr ""
 "Degouezhet ez eus bet ur fazi e-pad ma oa o kaout titouroù diwar-benn \"%B\"."
 
-#: libbaul-private/baul-file-operations.c:2876
-#: libbaul-private/baul-file-operations.c:2918
-#: libbaul-private/baul-file-operations.c:2951
-#: libbaul-private/baul-file-operations.c:2981
+#: libbaul-private/baul-file-operations.c:3087
+#: libbaul-private/baul-file-operations.c:3129
+#: libbaul-private/baul-file-operations.c:3177
+#: libbaul-private/baul-file-operations.c:3215
 msgid "Error while copying to \"%B\"."
 msgstr "Degouezhet ez eus bet ur fazi e-pad ma oa oc'h eilañ e \"%B\"."
 
-#: libbaul-private/baul-file-operations.c:2880
+#: libbaul-private/baul-file-operations.c:3091
 msgid "You do not have permissions to access the destination folder."
 msgstr "N' hoc'h eus ket an aotreoù evit haeziñ an teuliad arvoned."
 
-#: libbaul-private/baul-file-operations.c:2882
+#: libbaul-private/baul-file-operations.c:3093
 msgid "There was an error getting information about the destination."
 msgstr ""
 "Degouezhet ez eus bet ur fazi pa oa o klask titouroù diwar-benn an arvoned."
 
-#: libbaul-private/baul-file-operations.c:2919
+#: libbaul-private/baul-file-operations.c:3130
 msgid "The destination is not a folder."
 msgstr "An arvoned n'eo ket un teuliad."
 
-#: libbaul-private/baul-file-operations.c:2952
+#: libbaul-private/baul-file-operations.c:3178
 msgid ""
 "There is not enough space on the destination. Try to remove files to make "
 "space."
@@ -1871,28 +1871,42 @@ msgstr ""
 "N'eus ket plas a-walc'h gant an arvoned. Klaskit dilemel restroù a-benn "
 "kaout muioc'h a blas."
 
-#: libbaul-private/baul-file-operations.c:2954
+#: libbaul-private/baul-file-operations.c:3181
+#, c-format
+msgid ""
+"There is %S available, but %S is required.\n"
+"%S of that is needed by the other operation in progress."
+msgid_plural ""
+"There is %S available, but %S is required.\n"
+"%S of that is needed by the other %'d operations in progress."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+
+#: libbaul-private/baul-file-operations.c:3189
 #, c-format
 msgid "There is %S available, but %S is required."
 msgstr "Hergerz ez eus %S koulskoude ez azgoulenner %S."
 
-#: libbaul-private/baul-file-operations.c:2982
+#: libbaul-private/baul-file-operations.c:3216
 msgid "The destination is read-only."
 msgstr "An arvoned zo dre lenn nemetken"
 
-#: libbaul-private/baul-file-operations.c:3040
+#: libbaul-private/baul-file-operations.c:3274
 msgid "Moving \"%B\" to \"%B\""
 msgstr "Dilec'hiadur \"%B\" betek \"%B\""
 
-#: libbaul-private/baul-file-operations.c:3041
+#: libbaul-private/baul-file-operations.c:3275
 msgid "Copying \"%B\" to \"%B\""
 msgstr "Eiladur \"%B\" e \"%B\""
 
-#: libbaul-private/baul-file-operations.c:3046
+#: libbaul-private/baul-file-operations.c:3280
 msgid "Duplicating \"%B\""
 msgstr "Eiladur \"%B\""
 
-#: libbaul-private/baul-file-operations.c:3054
+#: libbaul-private/baul-file-operations.c:3288
 msgid "Moving %'d file (in \"%B\") to \"%B\""
 msgid_plural "Moving %'d files (in \"%B\") to \"%B\""
 msgstr[0] ""
@@ -1901,7 +1915,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:3058
+#: libbaul-private/baul-file-operations.c:3292
 msgid "Copying %'d file (in \"%B\") to \"%B\""
 msgid_plural "Copying %'d files (in \"%B\") to \"%B\""
 msgstr[0] ""
@@ -1910,7 +1924,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:3066
+#: libbaul-private/baul-file-operations.c:3300
 msgid "Duplicating %'d file (in \"%B\")"
 msgid_plural "Duplicating %'d files (in \"%B\")"
 msgstr[0] ""
@@ -1919,7 +1933,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:3076
+#: libbaul-private/baul-file-operations.c:3310
 msgid "Moving %'d file to \"%B\""
 msgid_plural "Moving %'d files to \"%B\""
 msgstr[0] ""
@@ -1928,7 +1942,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:3080
+#: libbaul-private/baul-file-operations.c:3314
 msgid "Copying %'d file to \"%B\""
 msgid_plural "Copying %'d files to \"%B\""
 msgstr[0] ""
@@ -1937,7 +1951,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:3086
+#: libbaul-private/baul-file-operations.c:3320
 #, c-format
 msgid "Duplicating %'d file"
 msgid_plural "Duplicating %'d files"
@@ -1947,18 +1961,12 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#. Translators: %S will expand to a size like "2 bytes" or "3 MB", so something like "4 kb of 4 MB"
-#: libbaul-private/baul-file-operations.c:3106
-#, c-format
-msgid "%S of %S"
-msgstr "%S eus %S"
-
 #. Translators: %S will expand to a size like "2 bytes" or "3 MB", %T to a time duration like
 #. * "2 minutes". So the whole thing will be something like "2 kb of 4 MB -- 2 hours left (4kb/sec)"
 #. *
 #. * The singular/plural form will be used depending on the remaining time (i.e. the %T argument).
 #.
-#: libbaul-private/baul-file-operations.c:3119
+#: libbaul-private/baul-file-operations.c:3348
 msgid "%S of %S — %T left (%S/sec)"
 msgid_plural "%S of %S — %T left (%S/sec)"
 msgstr[0] ""
@@ -1967,7 +1975,13 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:3510
+#. Translators: %S will expand to a size like "2 bytes" or "3 MB", so something like "4 kb of 4 MB"
+#: libbaul-private/baul-file-operations.c:3359
+#, c-format
+msgid "%S of %S"
+msgstr "%S eus %S"
+
+#: libbaul-private/baul-file-operations.c:3744
 msgid ""
 "The folder \"%B\" cannot be copied because you do not have permissions to "
 "create it in the destination."
@@ -1975,11 +1989,11 @@ msgstr ""
 "An teuliad \"%B\" n'hall ket bezañ eilet rak n'hoc'h eus ket an aotreoù evit "
 "e grouiñ en arvoned."
 
-#: libbaul-private/baul-file-operations.c:3513
+#: libbaul-private/baul-file-operations.c:3747
 msgid "There was an error creating the folder \"%B\"."
 msgstr "Degouezhet ez eus bet ur fazi e-pa ma oa o krouiñ an teuliad \"%B\"."
 
-#: libbaul-private/baul-file-operations.c:3651
+#: libbaul-private/baul-file-operations.c:3874
 msgid ""
 "Files in the folder \"%B\" cannot be copied because you do not have "
 "permissions to see them."
@@ -1987,7 +2001,7 @@ msgstr ""
 "Ar restroù en teuliad \"%B\" n'hallont ket bezañ eilet rak n'hoc'h eus ket "
 "an aotreoù evit gwelout."
 
-#: libbaul-private/baul-file-operations.c:3696
+#: libbaul-private/baul-file-operations.c:3919
 msgid ""
 "The folder \"%B\" cannot be copied because you do not have permissions to "
 "read it."
@@ -1995,80 +2009,80 @@ msgstr ""
 "An teuliad \"%B\" n'hall ket bezañ eilet rak n'hoc'h eus ket an aotreoù evit "
 "e lenn."
 
-#: libbaul-private/baul-file-operations.c:3741
-#: libbaul-private/baul-file-operations.c:4442
-#: libbaul-private/baul-file-operations.c:5037
+#: libbaul-private/baul-file-operations.c:3964
+#: libbaul-private/baul-file-operations.c:4826
+#: libbaul-private/baul-file-operations.c:5399
 msgid "Error while moving \"%B\"."
 msgstr "Fazi e-pad ma oa o tilec'hiañ \"%B\"."
 
-#: libbaul-private/baul-file-operations.c:3742
+#: libbaul-private/baul-file-operations.c:3965
 msgid "Could not remove the source folder."
 msgstr "N'hall ket dilemel an teuliad tarzh."
 
-#: libbaul-private/baul-file-operations.c:3827
-#: libbaul-private/baul-file-operations.c:3868
-#: libbaul-private/baul-file-operations.c:4444
-#: libbaul-private/baul-file-operations.c:4516
+#: libbaul-private/baul-file-operations.c:4050
+#: libbaul-private/baul-file-operations.c:4091
+#: libbaul-private/baul-file-operations.c:4828
+#: libbaul-private/baul-file-operations.c:4899
 msgid "Error while copying \"%B\"."
 msgstr "Fazi e-pad ma oa oc'h eilañ \"%B\"."
 
-#: libbaul-private/baul-file-operations.c:3828
+#: libbaul-private/baul-file-operations.c:4051
 #, c-format
 msgid "Could not remove files from the already existing folder %F."
 msgstr ""
 "N'hall ket dilemel ar restroù diouzh an teuliad %F ez eus anezhañ endeo."
 
-#: libbaul-private/baul-file-operations.c:3869
+#: libbaul-private/baul-file-operations.c:4092
 #, c-format
 msgid "Could not remove the already existing file %F."
 msgstr "N'hall ket dilemel ar restr %F ez eus anezhi endeo."
 
-#: libbaul-private/baul-file-operations.c:4188
-#: libbaul-private/baul-file-operations.c:4883
+#: libbaul-private/baul-file-operations.c:4531
+#: libbaul-private/baul-file-operations.c:5246
 msgid "You cannot move a folder into itself."
 msgstr "N'hallit ket dilec'hiañ un teuliad davetañ e-unan."
 
-#: libbaul-private/baul-file-operations.c:4189
-#: libbaul-private/baul-file-operations.c:4884
+#: libbaul-private/baul-file-operations.c:4532
+#: libbaul-private/baul-file-operations.c:5247
 msgid "You cannot copy a folder into itself."
 msgstr "N'hallit ket eilañ un teuliad davetañ e-unan."
 
-#: libbaul-private/baul-file-operations.c:4190
-#: libbaul-private/baul-file-operations.c:4885
+#: libbaul-private/baul-file-operations.c:4533
+#: libbaul-private/baul-file-operations.c:5248
 msgid "The destination folder is inside the source folder."
 msgstr "An teuliad pal a zo e-barzh an teuliad orin."
 
-#: libbaul-private/baul-file-operations.c:4221
+#: libbaul-private/baul-file-operations.c:4564
 msgid "You cannot move a file over itself."
 msgstr "N'hallit ket dilec'hiañ ur restr warni hec'h unan."
 
-#: libbaul-private/baul-file-operations.c:4222
+#: libbaul-private/baul-file-operations.c:4565
 msgid "You cannot copy a file over itself."
 msgstr "N'hallit ket eilañ ur restr warni hec'h-unan."
 
-#: libbaul-private/baul-file-operations.c:4223
+#: libbaul-private/baul-file-operations.c:4566
 msgid "The source file would be overwritten by the destination."
 msgstr "Ar restr tarzh a vefe flastret gant ar restr arvoned."
 
-#: libbaul-private/baul-file-operations.c:4446
+#: libbaul-private/baul-file-operations.c:4830
 #, c-format
 msgid "Could not remove the already existing file with the same name in %F."
 msgstr "N'hall ket dilemel ur restr ez eus anezhi gant an hevelep anv e %F."
 
-#: libbaul-private/baul-file-operations.c:4517
+#: libbaul-private/baul-file-operations.c:4900
 #, c-format
 msgid "There was an error copying the file into %F."
 msgstr "Degouezhet ez eus bet ur fazi e-pad ma oa oc'h eilañ ar restr e %F."
 
-#: libbaul-private/baul-file-operations.c:4764
+#: libbaul-private/baul-file-operations.c:5127
 msgid "Copying Files"
 msgstr "Oc'h eilañ restroù"
 
-#: libbaul-private/baul-file-operations.c:4793
+#: libbaul-private/baul-file-operations.c:5156
 msgid "Preparing to Move to \"%B\""
 msgstr "O prientiñ an dilec'hiañ betek \"%B\""
 
-#: libbaul-private/baul-file-operations.c:4797
+#: libbaul-private/baul-file-operations.c:5160
 #, c-format
 msgid "Preparing to move %'d file"
 msgid_plural "Preparing to move %'d files"
@@ -2078,21 +2092,21 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:5038
+#: libbaul-private/baul-file-operations.c:5400
 #, c-format
 msgid "There was an error moving the file into %F."
 msgstr ""
 "Degouezhet ez eus bet ur fazi e-pad ma oa o tilec'hiañ ar restroù betek %F."
 
-#: libbaul-private/baul-file-operations.c:5309
+#: libbaul-private/baul-file-operations.c:5669
 msgid "Moving Files"
 msgstr "O tilec'hiañ ar restroù"
 
-#: libbaul-private/baul-file-operations.c:5340
+#: libbaul-private/baul-file-operations.c:5700
 msgid "Creating links in \"%B\""
 msgstr "O krouiñ an ereoù e \"%B\""
 
-#: libbaul-private/baul-file-operations.c:5344
+#: libbaul-private/baul-file-operations.c:5704
 #, c-format
 msgid "Making link to %'d file"
 msgid_plural "Making links to %'d files"
@@ -2102,59 +2116,59 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-file-operations.c:5476
+#: libbaul-private/baul-file-operations.c:5836
 msgid "Error while creating link to %B."
 msgstr "Fazi e-pad ma oa o krouiñ un ere davit %F."
 
-#: libbaul-private/baul-file-operations.c:5478
+#: libbaul-private/baul-file-operations.c:5838
 msgid "Symbolic links only supported for local files"
 msgstr "Skoret eo an ereoù arouezek evit ar restroù lec'hel hepken"
 
-#: libbaul-private/baul-file-operations.c:5481
+#: libbaul-private/baul-file-operations.c:5841
 msgid "The target doesn't support symbolic links."
 msgstr "An arvonde ne skor ket an ereoù arouezek."
 
-#: libbaul-private/baul-file-operations.c:5484
+#: libbaul-private/baul-file-operations.c:5844
 #, c-format
 msgid "There was an error creating the symlink in %F."
 msgstr ""
 "Degouezhet ez eus bet ur fazi e-pad ma oa o krouiñ an ere arouezek e %F."
 
-#: libbaul-private/baul-file-operations.c:5801
+#: libbaul-private/baul-file-operations.c:6157
 msgid "Setting permissions"
 msgstr "Arventennadur an aotreoù"
 
 #. Translators: the initial name of a new folder
-#: libbaul-private/baul-file-operations.c:6062
+#: libbaul-private/baul-file-operations.c:6418
 msgid "untitled folder"
 msgstr "Teuliad hep titl"
 
 #. Translators: the initial name of a new empty file
-#: libbaul-private/baul-file-operations.c:6070
+#: libbaul-private/baul-file-operations.c:6426
 msgid "new file"
 msgstr "restr nevez"
 
-#: libbaul-private/baul-file-operations.c:6242
+#: libbaul-private/baul-file-operations.c:6597
 msgid "Error while creating directory %B."
 msgstr "Degouezhet ez eus bet ur fazi e-pa ma oa o krouiñ ar c'havlec'hiad %F."
 
-#: libbaul-private/baul-file-operations.c:6244
+#: libbaul-private/baul-file-operations.c:6599
 msgid "Error while creating file %B."
 msgstr "Fazi e-pa ma oa o krouiñ ar restr %B."
 
-#: libbaul-private/baul-file-operations.c:6246
+#: libbaul-private/baul-file-operations.c:6601
 #, c-format
 msgid "There was an error creating the directory in %F."
 msgstr "Fazi e-pa ma oa o krouiñ ar c'havlec'hiad e %F."
 
-#: libbaul-private/baul-file-operations.c:6525
+#: libbaul-private/baul-file-operations.c:6879
 msgid "Emptying Trash"
 msgstr "O c'houllonderiñ al lastez"
 
-#: libbaul-private/baul-file-operations.c:6574
-#: libbaul-private/baul-file-operations.c:6615
-#: libbaul-private/baul-file-operations.c:6650
-#: libbaul-private/baul-file-operations.c:6685
+#: libbaul-private/baul-file-operations.c:6926
+#: libbaul-private/baul-file-operations.c:6967
+#: libbaul-private/baul-file-operations.c:7002
+#: libbaul-private/baul-file-operations.c:7037
 msgid "Unable to mark launcher trusted (executable)"
 msgstr ""
 "N'haller ket merkañ al loc'her-mañ evel unan fiziek (restr erounezadus)"
@@ -2168,7 +2182,7 @@ msgstr "N'hall ket despizañ lec'hiadur a orin eus \"%s\" "
 msgid "The item cannot be restored from trash"
 msgstr "An elfenn n'hall ket bezañ adtapet diouzh al lastez"
 
-#: libbaul-private/baul-icon-container.c:2921
+#: libbaul-private/baul-icon-container.c:2926
 msgid "The selection rectangle"
 msgstr "Ar reizhkorn diuziñ"
 
@@ -2192,10 +2206,10 @@ msgid "This link cannot be used, because its target \"%s\" doesn't exist."
 msgstr "N'haller ket arverañ an ere-mañ rak n'eus ket eus e arvoned \"%s\" ."
 
 #: libbaul-private/baul-mime-actions.c:751
-#: src/file-manager/fm-directory-view.c:7470
-#: src/file-manager/fm-directory-view.c:7602
-#: src/file-manager/fm-directory-view.c:8711
-#: src/file-manager/fm-directory-view.c:9044
+#: src/file-manager/fm-directory-view.c:7585
+#: src/file-manager/fm-directory-view.c:7717
+#: src/file-manager/fm-directory-view.c:8826
+#: src/file-manager/fm-directory-view.c:9159
 #: src/file-manager/fm-tree-view.c:1346
 msgid "Mo_ve to Trash"
 msgstr "Ka_s d'al Lastez"
@@ -2223,7 +2237,7 @@ msgid "_Run"
 msgstr "_Seveniñ"
 
 #: libbaul-private/baul-mime-actions.c:1190
-#: src/file-manager/fm-directory-view.c:658
+#: src/file-manager/fm-directory-view.c:659
 msgid "Are you sure you want to open all files?"
 msgstr "Ha sur oc'h e fell deoc'h digeriñ an holl restroù ?"
 
@@ -2247,10 +2261,10 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-mime-actions.c:1277 src/baul-window-manage-views.c:2134
-#: src/baul-window-manage-views.c:2142 src/baul-window-manage-views.c:2162
-#: src/baul-window-manage-views.c:2176 src/baul-window-manage-views.c:2182
-#: src/baul-window-manage-views.c:2209
+#: libbaul-private/baul-mime-actions.c:1277 src/baul-window-manage-views.c:2356
+#: src/baul-window-manage-views.c:2364 src/baul-window-manage-views.c:2384
+#: src/baul-window-manage-views.c:2398 src/baul-window-manage-views.c:2404
+#: src/baul-window-manage-views.c:2431
 #, c-format
 msgid "Could not display \"%s\"."
 msgstr "N'haller ket skrammañ \"%s\"."
@@ -2308,12 +2322,12 @@ msgstr "Merkañ hoc'h eus fiziañs enni"
 
 #: libbaul-private/baul-mime-actions.c:2038
 #: libbaul-private/baul-mime-actions.c:2349
-#: src/file-manager/fm-directory-view.c:6446
+#: src/file-manager/fm-directory-view.c:6561
 msgid "Unable to mount location"
 msgstr "N'eo ket gouest da sevel al lec'hiadur"
 
 #: libbaul-private/baul-mime-actions.c:2437
-#: src/file-manager/fm-directory-view.c:6620
+#: src/file-manager/fm-directory-view.c:6735
 msgid "Unable to start location"
 msgstr "N'eo ket gouest da loc'hañ al lec'hiadur"
 
@@ -2564,37 +2578,11 @@ msgstr ""
 msgid "Details: "
 msgstr "Mundudoù : "
 
-#: libbaul-private/baul-progress-info.c:246
+#: libbaul-private/baul-progress-info.c:329
 msgid "File Operations"
 msgstr "Gwezhadurioù restr"
 
-#: libbaul-private/baul-progress-info.c:318
-msgid "paused"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:321
-msgid "pausing"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:324
-msgid "queued"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:327
-msgid "queuing"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:415
-#: libbaul-private/baul-progress-info.c:416
-msgid "Pause"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:421
-#: libbaul-private/baul-progress-info.c:422
-msgid "Resume"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:609
+#: libbaul-private/baul-progress-info.c:522
 #, c-format
 msgid "%'d file operation active"
 msgid_plural "%'d file operations active"
@@ -2604,17 +2592,12 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-progress-info.c:631
+#: libbaul-private/baul-progress-info.c:544
 msgid "Process completed"
 msgstr ""
 
-#: libbaul-private/baul-progress-info.c:806
-#: libbaul-private/baul-progress-info.c:807
-msgid "Queue"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:1007
-#: libbaul-private/baul-progress-info.c:1028
+#: libbaul-private/baul-progress-info.c:837
+#: libbaul-private/baul-progress-info.c:858
 msgid "Preparing"
 msgstr "O prientiñ"
 
@@ -2630,181 +2613,181 @@ msgstr "Klask"
 msgid "Search for \"%s\""
 msgstr "Klask \"%s\""
 
-#: libbaul-private/baul-undostack-manager.c:1239
+#: libbaul-private/baul-undostack-manager.c:1256
 #, c-format
 msgid "Delete %d copied items"
 msgstr "Dilemel %d ergorenn eilet"
 
-#: libbaul-private/baul-undostack-manager.c:1242
-#: libbaul-private/baul-undostack-manager.c:1252
-#: libbaul-private/baul-undostack-manager.c:1283
+#: libbaul-private/baul-undostack-manager.c:1259
+#: libbaul-private/baul-undostack-manager.c:1269
+#: libbaul-private/baul-undostack-manager.c:1300
 #, c-format
 msgid "Delete '%s'"
 msgstr "Dilemel '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1249
+#: libbaul-private/baul-undostack-manager.c:1266
 #, c-format
 msgid "Delete %d duplicated items"
 msgstr "Dilemel %d ergorenn eilet"
 
-#: libbaul-private/baul-undostack-manager.c:1260
+#: libbaul-private/baul-undostack-manager.c:1277
 #, c-format
 msgid "Move %d items back to '%s'"
 msgstr "Kas %d ergorenn da '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1264
+#: libbaul-private/baul-undostack-manager.c:1281
 #, c-format
 msgid "Move '%s' back to '%s'"
 msgstr "Kas '%s' da '%s' en-dro"
 
-#: libbaul-private/baul-undostack-manager.c:1273
-#: libbaul-private/baul-undostack-manager.c:1440
+#: libbaul-private/baul-undostack-manager.c:1290
+#: libbaul-private/baul-undostack-manager.c:1457
 #, c-format
 msgid "Rename '%s' as '%s'"
 msgstr "Adenvel  '%s' evel '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1292
-#: libbaul-private/baul-undostack-manager.c:1487
+#: libbaul-private/baul-undostack-manager.c:1309
+#: libbaul-private/baul-undostack-manager.c:1504
 #, c-format
 msgid "Restore %d items from trash"
 msgstr "Assav %d elfenn diouzh al lastez"
 
-#: libbaul-private/baul-undostack-manager.c:1300
+#: libbaul-private/baul-undostack-manager.c:1317
 #, c-format
 msgid "Restore '%s' to '%s'"
 msgstr "Assav '%s' da '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1311
+#: libbaul-private/baul-undostack-manager.c:1328
 #, c-format
 msgid "Move %d items back to trash"
 msgstr "Kas %d ergorenn d'al lastez c'hoazh"
 
-#: libbaul-private/baul-undostack-manager.c:1314
+#: libbaul-private/baul-undostack-manager.c:1331
 #, c-format
 msgid "Move '%s' back to trash"
 msgstr "Kas '%s' d'al lastez en-dro"
 
-#: libbaul-private/baul-undostack-manager.c:1323
+#: libbaul-private/baul-undostack-manager.c:1340
 #, c-format
 msgid "Delete links to %d items"
 msgstr "Dilemel ereoù da %d ergorenn "
 
-#: libbaul-private/baul-undostack-manager.c:1326
+#: libbaul-private/baul-undostack-manager.c:1343
 #, c-format
 msgid "Delete link to '%s'"
 msgstr "Dilemel ere da '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1336
+#: libbaul-private/baul-undostack-manager.c:1353
 #, c-format
 msgid "Restore original permissions of items enclosed in '%s'"
 msgstr "Assav an aotreoù orin eus an ergorennoù enframmet e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1344
+#: libbaul-private/baul-undostack-manager.c:1361
 #, c-format
 msgid "Restore original permissions of '%s'"
 msgstr "Assav an aotreoù orin eus '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1353
+#: libbaul-private/baul-undostack-manager.c:1370
 #, c-format
 msgid "Restore group of '%s' to '%s'"
 msgstr "Assav ar strollad eus '%s' e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1363
+#: libbaul-private/baul-undostack-manager.c:1380
 #, c-format
 msgid "Restore owner of '%s' to '%s'"
 msgstr "Assav ar perc'henner eus '%s' e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1402
+#: libbaul-private/baul-undostack-manager.c:1419
 #, c-format
 msgid "Copy %d items to '%s'"
 msgstr "Eilañ %d elfenn e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1406
+#: libbaul-private/baul-undostack-manager.c:1423
 #, c-format
 msgid "Copy '%s' to '%s'"
 msgstr "Eilañ '%s' e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1414
+#: libbaul-private/baul-undostack-manager.c:1431
 #, c-format
 msgid "Duplicate of %d items in '%s'"
 msgstr "Eilañ %d elfenn e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1419
+#: libbaul-private/baul-undostack-manager.c:1436
 #, c-format
 msgid "Duplicate '%s' in '%s'"
 msgstr "Eilañ '%s' e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1427
+#: libbaul-private/baul-undostack-manager.c:1444
 #, c-format
 msgid "Move %d items to '%s'"
 msgstr "Kas %d ergorenn betek '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1431
+#: libbaul-private/baul-undostack-manager.c:1448
 #, c-format
 msgid "Move '%s' to '%s'"
 msgstr "Kas '%s' betek '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1449
+#: libbaul-private/baul-undostack-manager.c:1466
 #, c-format
 msgid "Create new file '%s' from template "
 msgstr "Krouiñ ur restr nevez '%s' diouzh ur patrom"
 
-#: libbaul-private/baul-undostack-manager.c:1456
+#: libbaul-private/baul-undostack-manager.c:1473
 #, c-format
 msgid "Create an empty file '%s'"
 msgstr "Krouiñ ur restr c'houllo '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1463
+#: libbaul-private/baul-undostack-manager.c:1480
 #, c-format
 msgid "Create a new folder '%s'"
 msgstr "Krouiñ un teuliad nevez '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1471
+#: libbaul-private/baul-undostack-manager.c:1488
 #, c-format
 msgid "Move %d items to trash"
 msgstr "Kas %d ergorenn d'al lastez"
 
-#: libbaul-private/baul-undostack-manager.c:1477
+#: libbaul-private/baul-undostack-manager.c:1494
 #, c-format
 msgid "Move '%s' to trash"
 msgstr "Kas '%s' d'al lastez"
 
-#: libbaul-private/baul-undostack-manager.c:1490
+#: libbaul-private/baul-undostack-manager.c:1507
 #, c-format
 msgid "Restore '%s' from trash"
 msgstr "Assav '%s' diouzh al lastez"
 
-#: libbaul-private/baul-undostack-manager.c:1499
+#: libbaul-private/baul-undostack-manager.c:1516
 #, c-format
 msgid "Create links to %d items"
 msgstr "Krouiñ ereoù davit %d elfenn"
 
-#: libbaul-private/baul-undostack-manager.c:1502
+#: libbaul-private/baul-undostack-manager.c:1519
 #, c-format
 msgid "Create link to '%s'"
 msgstr "Krouiñ un ere davit '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1511
+#: libbaul-private/baul-undostack-manager.c:1528
 #, c-format
 msgid "Set permissions of items enclosed in '%s'"
 msgstr "Despizañ aotreoù evit an elfennoù enframmet e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1519
+#: libbaul-private/baul-undostack-manager.c:1536
 #, c-format
 msgid "Set permissions of '%s'"
 msgstr "Despizañ aotreoù eus '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1528
+#: libbaul-private/baul-undostack-manager.c:1545
 #, c-format
 msgid "Set group of '%s' to '%s'"
 msgstr "Despizañ ar strollad eus '%s' e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1538
+#: libbaul-private/baul-undostack-manager.c:1555
 #, c-format
 msgid "Set owner of '%s' to '%s'"
 msgstr "Despizañ ar perc'henner eus '%s' e '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1570
+#: libbaul-private/baul-undostack-manager.c:1587
 #, c-format
 msgid "_Undo copy of %d item"
 msgid_plural "_Undo copy of %d items"
@@ -2814,7 +2797,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1575
+#: libbaul-private/baul-undostack-manager.c:1592
 #, c-format
 msgid "_Undo duplicate of %d item"
 msgid_plural "_Undo duplicate of %d items"
@@ -2824,7 +2807,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1580
+#: libbaul-private/baul-undostack-manager.c:1597
 #, c-format
 msgid "_Undo move of %d item"
 msgid_plural "_Undo move of %d items"
@@ -2834,7 +2817,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1585
+#: libbaul-private/baul-undostack-manager.c:1602
 #, c-format
 msgid "_Undo rename of %d item"
 msgid_plural "_Undo rename of %d items"
@@ -2844,15 +2827,15 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1589
+#: libbaul-private/baul-undostack-manager.c:1606
 msgid "_Undo creation of an empty file"
 msgstr "_Dizober krouidigezh ur restr c'houllo"
 
-#: libbaul-private/baul-undostack-manager.c:1592
+#: libbaul-private/baul-undostack-manager.c:1609
 msgid "_Undo creation of a file from template"
 msgstr "_Dizober krouidigezh eus ur restr diouzh ur patrom"
 
-#: libbaul-private/baul-undostack-manager.c:1596
+#: libbaul-private/baul-undostack-manager.c:1613
 #, c-format
 msgid "_Undo creation of %d folder"
 msgid_plural "_Undo creation of %d folders"
@@ -2862,7 +2845,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1601
+#: libbaul-private/baul-undostack-manager.c:1618
 #, c-format
 msgid "_Undo move to trash of %d item"
 msgid_plural "_Undo move to trash of %d items"
@@ -2872,7 +2855,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1606
+#: libbaul-private/baul-undostack-manager.c:1623
 #, c-format
 msgid "_Undo restore from trash of %d item"
 msgid_plural "_Undo restore from trash of %d items"
@@ -2882,7 +2865,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1611
+#: libbaul-private/baul-undostack-manager.c:1628
 #, c-format
 msgid "_Undo create link to %d item"
 msgid_plural "_Undo create link to %d items"
@@ -2892,7 +2875,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1616
+#: libbaul-private/baul-undostack-manager.c:1633
 #, c-format
 msgid "_Undo delete of %d item"
 msgid_plural "_Undo delete of %d items"
@@ -2902,7 +2885,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1621
+#: libbaul-private/baul-undostack-manager.c:1638
 #, c-format
 msgid "Undo recursive change permissions of %d item"
 msgid_plural "Undo recursive change permissions of %d items"
@@ -2912,7 +2895,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1627
+#: libbaul-private/baul-undostack-manager.c:1644
 #, c-format
 msgid "Undo change permissions of %d item"
 msgid_plural "Undo change permissions of %d items"
@@ -2922,7 +2905,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1632
+#: libbaul-private/baul-undostack-manager.c:1649
 #, c-format
 msgid "Undo change group of %d item"
 msgid_plural "Undo change group of %d items"
@@ -2932,7 +2915,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1637
+#: libbaul-private/baul-undostack-manager.c:1654
 #, c-format
 msgid "Undo change owner of %d item"
 msgid_plural "Undo change owner of %d items"
@@ -2942,7 +2925,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1665
+#: libbaul-private/baul-undostack-manager.c:1682
 #, c-format
 msgid "_Redo copy of %d item"
 msgid_plural "_Redo copy of %d items"
@@ -2952,7 +2935,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1670
+#: libbaul-private/baul-undostack-manager.c:1687
 #, c-format
 msgid "_Redo duplicate of %d item"
 msgid_plural "_Redo duplicate of %d items"
@@ -2962,7 +2945,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1675
+#: libbaul-private/baul-undostack-manager.c:1692
 #, c-format
 msgid "_Redo move of %d item"
 msgid_plural "_Redo move of %d items"
@@ -2972,7 +2955,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1680
+#: libbaul-private/baul-undostack-manager.c:1697
 #, c-format
 msgid "_Redo rename of %d item"
 msgid_plural "_Redo rename of %d items"
@@ -2982,15 +2965,15 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1684
+#: libbaul-private/baul-undostack-manager.c:1701
 msgid "_Redo creation of an empty file"
 msgstr "_Adober krouidigezh eus ur restr c'houllo"
 
-#: libbaul-private/baul-undostack-manager.c:1687
+#: libbaul-private/baul-undostack-manager.c:1704
 msgid "_Redo creation of a file from template"
 msgstr "_Adober krouidigezh eus ur restr diouzh ur patrom"
 
-#: libbaul-private/baul-undostack-manager.c:1691
+#: libbaul-private/baul-undostack-manager.c:1708
 #, c-format
 msgid "_Redo creation of %d folder"
 msgid_plural "_Redo creation of %d folders"
@@ -3000,7 +2983,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1696
+#: libbaul-private/baul-undostack-manager.c:1713
 #, c-format
 msgid "_Redo move to trash of %d item"
 msgid_plural "_Redo move to trash of %d items"
@@ -3010,7 +2993,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1701
+#: libbaul-private/baul-undostack-manager.c:1718
 #, c-format
 msgid "_Redo restore from trash of %d item"
 msgid_plural "_Redo restore from trash of %d items"
@@ -3020,7 +3003,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1706
+#: libbaul-private/baul-undostack-manager.c:1723
 #, c-format
 msgid "_Redo create link to %d item"
 msgid_plural "_Redo create link to %d items"
@@ -3030,7 +3013,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1711
+#: libbaul-private/baul-undostack-manager.c:1728
 #, c-format
 msgid "_Redo delete of %d item"
 msgid_plural "_Redo delete of %d items"
@@ -3040,7 +3023,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1716
+#: libbaul-private/baul-undostack-manager.c:1733
 #, c-format
 msgid "Redo recursive change permissions of %d item"
 msgid_plural "Redo recursive change permissions of %d items"
@@ -3050,7 +3033,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1722
+#: libbaul-private/baul-undostack-manager.c:1739
 #, c-format
 msgid "Redo change permissions of %d item"
 msgid_plural "Redo change permissions of %d items"
@@ -3060,7 +3043,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1727
+#: libbaul-private/baul-undostack-manager.c:1744
 #, c-format
 msgid "Redo change group of %d item"
 msgid_plural "Redo change group of %d items"
@@ -3070,7 +3053,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: libbaul-private/baul-undostack-manager.c:1732
+#: libbaul-private/baul-undostack-manager.c:1749
 #, c-format
 msgid "Redo change owner of %d item"
 msgid_plural "Redo change owner of %d items"
@@ -3563,11 +3546,22 @@ msgstr ""
 msgid "If set to true, Baul will show desktop notifications."
 msgstr ""
 
-#: libbaul-private/org.cafe.baul.gschema.xml:277
+#: libbaul-private/org.cafe.baul.gschema.xml:274
+msgid "Keep the progress window centered"
+msgstr ""
+
+#: libbaul-private/org.cafe.baul.gschema.xml:275
+msgid ""
+"If set to true, Baul keeps the file operations progress window centered on "
+"every size change. If set to false, the window is only centered when it is "
+"shown for the first time."
+msgstr ""
+
+#: libbaul-private/org.cafe.baul.gschema.xml:282
 msgid "List of possible captions on icons"
 msgstr "Roll al leadelloù a c'hall bezañ gant an arlunioù"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:278
+#: libbaul-private/org.cafe.baul.gschema.xml:283
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -3583,49 +3577,49 @@ msgstr ""
 "(aotreoù), \"octal_permissions\" (aotreoù eizhredel) and \"mime_type\" (rizh "
 "mime)."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:286
+#: libbaul-private/org.cafe.baul.gschema.xml:291
 msgid "Use tighter layout in new windows"
 msgstr "Arverañ ur c'henaozadur tostoc'h er prenestroù nevez"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:287
+#: libbaul-private/org.cafe.baul.gschema.xml:292
 msgid "If true, icons will be laid out tighter by default in new windows."
 msgstr ""
 "Mar gwir e vo lakaet an arlunioù tostoc'h an eil ouzh eben dre ziouer er "
 "prenestroù nevez."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:291
+#: libbaul-private/org.cafe.baul.gschema.xml:296
 msgid "Put labels beside icons"
 msgstr "Diskouez skritelloù e-kichen an arlunioù"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:292
+#: libbaul-private/org.cafe.baul.gschema.xml:297
 msgid ""
 "If true, labels will be placed beside icons rather than underneath them."
 msgstr ""
 "Mar gwir e vo lakaet ar skritelloù e-kichen an arlunioù kentoc'h eget "
 "dindano."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:296
+#: libbaul-private/org.cafe.baul.gschema.xml:301
 msgid "Default icon zoom level"
 msgstr "Live zoum dre ziouer an arlun"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:297
+#: libbaul-private/org.cafe.baul.gschema.xml:302
 msgid "Default zoom level used by the icon view."
 msgstr "Live zoom dre ziouer implijet gant ar gwel dre arlunioù."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:301
+#: libbaul-private/org.cafe.baul.gschema.xml:306
 msgid "Default Thumbnail Icon Size"
 msgstr "Ment arlun ar velvenn dre ziouer"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:302
+#: libbaul-private/org.cafe.baul.gschema.xml:307
 msgid "The default size of an icon for a thumbnail in the icon view."
 msgstr "Ment dre ziouer un arlun evit ur velvenn er gwel dre arlunioù."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:306
-#: libbaul-private/org.cafe.baul.gschema.xml:425
+#: libbaul-private/org.cafe.baul.gschema.xml:311
+#: libbaul-private/org.cafe.baul.gschema.xml:430
 msgid "Text Ellipsis Limit"
 msgstr "Bevenn berradurioù an destenn"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:307
+#: libbaul-private/org.cafe.baul.gschema.xml:312
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
 "ellipses, depending on the zoom level. Each of the list entries is of the "
@@ -3658,19 +3652,19 @@ msgstr ""
 "liveoù zoumañ all. Liveoù zoumañ hegerz : smallest (33%), smaller (50%), "
 "small (66%), standard (100%), large (150%), larger (200%), largest (400%)"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:332
+#: libbaul-private/org.cafe.baul.gschema.xml:337
 msgid "Default compact view zoom level"
 msgstr "Live zoum ar gwel fetis dre ziouer"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:333
+#: libbaul-private/org.cafe.baul.gschema.xml:338
 msgid "Default zoom level used by the compact view."
 msgstr "Live zoum dre ziouer arveret gant ar gwel fetis."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:337
+#: libbaul-private/org.cafe.baul.gschema.xml:342
 msgid "All columns have same width"
 msgstr "An holl vannoù gant an hevelep led"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:338
+#: libbaul-private/org.cafe.baul.gschema.xml:343
 msgid ""
 "If this preference is set, all columns in the compact view have the same "
 "width. Otherwise, the width of each column is determined seperately."
@@ -3678,35 +3672,35 @@ msgstr ""
 "Mar bez arventennet an dibarzh-mañ e vo an holl vannoù heñvel o led gant ar "
 "gwel fetis. A-hend-all e vo spisaet led pep bann diouzh e dro."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:345
+#: libbaul-private/org.cafe.baul.gschema.xml:350
 msgid "Default list zoom level"
 msgstr "Live zoum dre ziouer ar roll"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:346
+#: libbaul-private/org.cafe.baul.gschema.xml:351
 msgid "Default zoom level used by the list view."
 msgstr "Live zoum dre ziouer implijet gant ar gwel dre arlunioù."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:350
+#: libbaul-private/org.cafe.baul.gschema.xml:355
 msgid "Default list of columns visible in the list view"
 msgstr "Roll dre ziouer ar bannoù hewel war ar gwel dre roll"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:351
+#: libbaul-private/org.cafe.baul.gschema.xml:356
 msgid "Default list of columns visible in the list view."
 msgstr "Roll dre ziouer ar bannoù hewel war ar gwel dre roll"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:355
+#: libbaul-private/org.cafe.baul.gschema.xml:360
 msgid "Default column order in the list view"
 msgstr "Urzh ar bannoù dre ziouer war ar gwel dre roll"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:356
+#: libbaul-private/org.cafe.baul.gschema.xml:361
 msgid "Default column order in the list view."
 msgstr "Urzh ar bannoù dre ziouer war ar gwel dre roll."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:367
+#: libbaul-private/org.cafe.baul.gschema.xml:372
 msgid "Only show folders in the tree side pane"
 msgstr "Diskouez an teuliadoù e gwezennad ar banell gostez nemetken"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:368
+#: libbaul-private/org.cafe.baul.gschema.xml:373
 msgid ""
 "If set to true, Baul will only show folders in the tree side pane. Otherwise "
 "it will show both folders and files."
@@ -3714,19 +3708,19 @@ msgstr ""
 "Mar lakaet da wir e tiskouezo Baul an teuliadoù hepken war banell gostez ar "
 "gwezennad. A-henn-all e tiskouezo an teuliadoù hag ar restroù war un dro."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:375
+#: libbaul-private/org.cafe.baul.gschema.xml:380
 msgid "Desktop font"
 msgstr "Nodrezh ar burev"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:376
+#: libbaul-private/org.cafe.baul.gschema.xml:381
 msgid "The font description used for the icons on the desktop."
 msgstr "Deskrivadur an nodrezh arveret evit an arlunioù war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:380
+#: libbaul-private/org.cafe.baul.gschema.xml:385
 msgid "Home icon visible on desktop"
 msgstr "Hewel eo arlun ma zeuliad din war ar burev"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:381
+#: libbaul-private/org.cafe.baul.gschema.xml:386
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
@@ -3734,11 +3728,11 @@ msgstr ""
 "Mar arventennet da wir e vo lakaet an arlunioù, oc'h eren davit ma zeuliad "
 "din, war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:385
+#: libbaul-private/org.cafe.baul.gschema.xml:390
 msgid "Computer icon visible on desktop"
 msgstr "Arlun an urzhiataer hewel war ar burev"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:386
+#: libbaul-private/org.cafe.baul.gschema.xml:391
 msgid ""
 "If this is set to true, an icon linking to the computer location will be put "
 "on the desktop."
@@ -3746,11 +3740,11 @@ msgstr ""
 "Mar arventennet da wir e vo lakaet an arlunioù, oc'h eren davit lec'hiadur "
 "an urzhiataer, war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:390
+#: libbaul-private/org.cafe.baul.gschema.xml:395
 msgid "Trash icon visible on desktop"
 msgstr "Arlun al lastez hewel war ar burev"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:391
+#: libbaul-private/org.cafe.baul.gschema.xml:396
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
@@ -3758,11 +3752,11 @@ msgstr ""
 "Mar arventennet da wir e vo lakaet an arlunioù, oc'h eren davit al lastez, "
 "war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:395
+#: libbaul-private/org.cafe.baul.gschema.xml:400
 msgid "Show mounted volumes on the desktop"
 msgstr "Diskouez ar bezhiennoù savet war ar burev"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:396
+#: libbaul-private/org.cafe.baul.gschema.xml:401
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
@@ -3770,11 +3764,11 @@ msgstr ""
 "Mar arventennet da wir e vo lakaet an arlunioù, oc'h eren davit pezhiennoù "
 "savet, war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:400
+#: libbaul-private/org.cafe.baul.gschema.xml:405
 msgid "Network Servers icon visible on the desktop"
 msgstr "Arlunioù dafariad ar rouedad hewel war ar burev"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:401
+#: libbaul-private/org.cafe.baul.gschema.xml:406
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
@@ -3782,11 +3776,11 @@ msgstr ""
 "Mar arventennet da wir e vo lakaet an arlunioù, oc'h eren davit dafariadoù "
 "ar rouedad, war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:405
+#: libbaul-private/org.cafe.baul.gschema.xml:410
 msgid "Desktop computer icon name"
 msgstr "Anv arlun urzhiataer ar burev"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:406
+#: libbaul-private/org.cafe.baul.gschema.xml:411
 msgid ""
 "This name can be set if you want a custom name for the computer icon on the "
 "desktop."
@@ -3794,11 +3788,11 @@ msgstr ""
 "Arventennet e vez an anv-mañ mar fell deoc'h un anv personelaet evit arlun "
 "an urzhiataer war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:410
+#: libbaul-private/org.cafe.baul.gschema.xml:415
 msgid "Desktop home icon name"
 msgstr "Anv arlun ma zeuliad war ar burev"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:411
+#: libbaul-private/org.cafe.baul.gschema.xml:416
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
@@ -3806,11 +3800,11 @@ msgstr ""
 "Arventennet e vez an anv-mañ mar fell deoc'h un anv personelaet evit arlun "
 "ma zeuliad war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:415
+#: libbaul-private/org.cafe.baul.gschema.xml:420
 msgid "Desktop trash icon name"
 msgstr "Anv arlun lastez ar burev"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:416
+#: libbaul-private/org.cafe.baul.gschema.xml:421
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
@@ -3818,11 +3812,11 @@ msgstr ""
 "Arventennet e vez an anv-mañ mar fell deoc'h un anv personelaet evit arlun "
 "al lastez war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:420
+#: libbaul-private/org.cafe.baul.gschema.xml:425
 msgid "Network servers icon name"
 msgstr "Anv arlun dafariaded ar rouedad"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:421
+#: libbaul-private/org.cafe.baul.gschema.xml:426
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -3830,7 +3824,7 @@ msgstr ""
 "Arventennet e vez an anv-mañ mar fell deoc'h un anv personelaet evit arlun "
 "dafariaded ar rouedad war ar burev."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:426
+#: libbaul-private/org.cafe.baul.gschema.xml:431
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -3843,11 +3837,11 @@ msgstr ""
 "an niver da 0 pe vihanoc'h ne vo bevenn ebet gant an niver a arroudennoù "
 "skrammet."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:433
+#: libbaul-private/org.cafe.baul.gschema.xml:438
 msgid "The geometry string for a navigation window."
 msgstr "An hedad dre ventoniezh evit ur prenestr merdeiñ."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:434
+#: libbaul-private/org.cafe.baul.gschema.xml:439
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
@@ -3855,78 +3849,78 @@ msgstr ""
 "Un hedad oc'h endalc'had an hedad dre ventoniezh ha daveennoù evit "
 "prenestroù merdeiñ."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:438
+#: libbaul-private/org.cafe.baul.gschema.xml:443
 msgid "Whether the navigation window should be maximized."
 msgstr ""
 "Menegiñ a ra hag-eñ e ranko prenestr merdeiñ  an arload bezañ uc'hekaet."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:439
+#: libbaul-private/org.cafe.baul.gschema.xml:444
 msgid "Whether the navigation window should be maximized by default."
 msgstr ""
 "Menegiñ a ra hag-eñ e ranko ar prenestr merdeiñ bezañ uc'hekaet dre ziouer."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:443
+#: libbaul-private/org.cafe.baul.gschema.xml:448
 msgid "Width of the side pane"
 msgstr "Ledander ar banell gostez"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:444
+#: libbaul-private/org.cafe.baul.gschema.xml:449
 msgid "The default width of the side pane in new windows."
 msgstr "Al led dre ziouer eus ar banell gostez en ur prenestr nevez digoret."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:448
+#: libbaul-private/org.cafe.baul.gschema.xml:453
 msgid "Show toolbar in new windows"
 msgstr "Diskouez ar varrenn-ostilhoù er prenistri nevez"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:449
+#: libbaul-private/org.cafe.baul.gschema.xml:454
 msgid "If set to true, newly opened windows will have toolbars visible."
 msgstr ""
 "Mar lakaet da wir e vo hewel barrenn an ostilhoù gant ar prenestroù nevez "
 "digoret."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:453
+#: libbaul-private/org.cafe.baul.gschema.xml:458
 msgid "Show location bar in new windows"
 msgstr "Diskouez ar varrenn lec'hiadur er prenistri nevez"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:454
+#: libbaul-private/org.cafe.baul.gschema.xml:459
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""
 "Mar lakaet da wir e vo hewel barrenn al lec'hiañ gant ar prenestroù nevez "
 "digoret."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:458
+#: libbaul-private/org.cafe.baul.gschema.xml:463
 msgid "Show status bar in new windows"
 msgstr "Diskouez ar varrenn stad er prenistri nevez"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:459
+#: libbaul-private/org.cafe.baul.gschema.xml:464
 msgid "If set to true, newly opened windows will have the status bar visible."
 msgstr ""
 "Mar lakaet da wir e vo hewel barrenn ar stad gant ar prenestroù nevez "
 "digoret."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:463
+#: libbaul-private/org.cafe.baul.gschema.xml:468
 msgid "Show side pane in new windows"
 msgstr "Diskouez ar banell-gostez er prenistri nevez"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:464
+#: libbaul-private/org.cafe.baul.gschema.xml:469
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr ""
 "Mar lakaet da wir e vo hewel ar banell gostez gant ar prenestroù nevez "
 "digoret."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:484
+#: libbaul-private/org.cafe.baul.gschema.xml:489
 msgid "Side pane view"
 msgstr "Gwelout ar banell gostez"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:485
+#: libbaul-private/org.cafe.baul.gschema.xml:490
 msgid "The side pane view to show in newly opened windows."
 msgstr "Urgwel dre ar banell gostez da ziskouez en ur prenestr nevez digoret."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:492
+#: libbaul-private/org.cafe.baul.gschema.xml:497
 msgid "List of extensions in disabled state."
 msgstr "Roll an askouezhioù en ur stad diweredekaet."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:493
+#: libbaul-private/org.cafe.baul.gschema.xml:498
 msgid "This list contains the extensions that are currently de-activated."
 msgstr "War ar roll-mañ emañ an askouezhioù a zo diweredekaet bremañ."
 
@@ -4241,7 +4235,7 @@ msgstr "Kemmañ ar sinedoù"
 #: src/baul-emblem-sidebar.c:305 src/baul-emblem-sidebar.c:560
 #: src/baul-file-management-properties.ui:305 src/baul-location-dialog.c:194
 #: src/baul-property-browser.c:389 src/baul-window-menus.c:839
-#: src/file-manager/fm-directory-view.c:1210
+#: src/file-manager/fm-directory-view.c:1211
 #: src/file-manager/fm-properties-window.c:5233
 msgid "_Help"
 msgstr "_Skoazell"
@@ -4252,7 +4246,7 @@ msgstr ""
 
 #: src/baul-bookmarks-window.ui:93 src/baul-file-management-properties.ui:321
 #: src/baul-property-browser.c:397 src/baul-window-menus.c:841
-#: src/file-manager/fm-list-view.c:2608
+#: src/file-manager/fm-list-view.c:2742
 #: src/file-manager/fm-properties-window.c:5238
 msgid "_Close"
 msgstr "_Serriñ"
@@ -4332,7 +4326,7 @@ msgid "Continue"
 msgstr "Kenderc'hel"
 
 #: src/baul-connect-server-dialog.c:717 src/baul-location-dialog.c:105
-#: src/file-manager/fm-directory-view.c:1184
+#: src/file-manager/fm-directory-view.c:1185
 #: src/file-manager/fm-properties-window.c:5475
 msgid "There was an error displaying help."
 msgstr "Bez e oa ur fazi en ur ziskouez ar skoazell."
@@ -4511,21 +4505,21 @@ msgstr "A-zivout an askouezh"
 #. * of navigation windows and in the preferences dialog
 #: src/baul-file-management-properties.ui:44
 #: src/file-manager/fm-icon-container.c:623
-#: src/file-manager/fm-icon-view.c:3443
+#: src/file-manager/fm-icon-view.c:3538
 msgid "Icon View"
 msgstr "Gwel dre arlunioù"
 
 #. Translators: this is used in the view selection dropdown
 #. * of navigation windows and in the preferences dialog
 #: src/baul-file-management-properties.ui:47
-#: src/file-manager/fm-list-view.c:1896 src/file-manager/fm-list-view.c:3537
+#: src/file-manager/fm-list-view.c:2030 src/file-manager/fm-list-view.c:3671
 msgid "List View"
 msgstr "Gwelout dre roll"
 
 #. Translators: this is used in the view selection dropdown
 #. * of navigation windows and in the preferences dialog
 #: src/baul-file-management-properties.ui:50
-#: src/file-manager/fm-icon-view.c:3458
+#: src/file-manager/fm-icon-view.c:3553
 msgid "Compact View"
 msgstr "Gwel strizh"
 
@@ -5120,7 +5114,7 @@ msgid "You can only use images as custom icons."
 msgstr ""
 "Gellout a rit implijout ar skeudennoù evel arlunioù personelaet hepken."
 
-#: src/baul-information-panel.c:754 src/file-manager/fm-directory-view.c:4512
+#: src/baul-information-panel.c:754 src/file-manager/fm-directory-view.c:4607
 #, c-format
 msgid "Open With %s"
 msgstr "Digeriñ gant %s"
@@ -5150,10 +5144,6 @@ msgstr "Digeriñ al lec'hiadur"
 #: src/baul-location-dialog.c:172
 msgid "_Location:"
 msgstr "_Lec'hiadur :"
-
-#: src/baul-navigation-action.c:145
-msgid "folder removed"
-msgstr ""
 
 #: src/baul-navigation-window.c:794
 #, c-format
@@ -5284,7 +5274,7 @@ msgstr "Ivinell _war lerc'h"
 msgid "Activate next tab"
 msgstr "Gweredekaat an ivinell da heul"
 
-#: src/baul-navigation-window-menus.c:861 src/baul-navigation-window-pane.c:391
+#: src/baul-navigation-window-menus.c:861 src/baul-navigation-window-pane.c:355
 msgid "Move Tab _Left"
 msgstr "Kas a-_gleiz an ivinell"
 
@@ -5292,7 +5282,7 @@ msgstr "Kas a-_gleiz an ivinell"
 msgid "Move current tab to left"
 msgstr "Kas a-gleiz an ivinell war arver"
 
-#: src/baul-navigation-window-menus.c:866 src/baul-navigation-window-pane.c:399
+#: src/baul-navigation-window-menus.c:866 src/baul-navigation-window-pane.c:363
 msgid "Move Tab _Right"
 msgstr "Kas a-_zehou an ivinell"
 
@@ -5392,16 +5382,16 @@ msgstr "_Gwelout evel"
 msgid "_Search"
 msgstr "_Klask"
 
-#: src/baul-navigation-window-pane.c:260
+#: src/baul-navigation-window-pane.c:224
 msgid "Toggle between button and text-based location bar"
 msgstr ""
 "Trec'haoliñ etre an afell hag ar varrenn lec'hiañ diazezet war un destenn"
 
-#: src/baul-navigation-window-pane.c:381
+#: src/baul-navigation-window-pane.c:345
 msgid "_New Tab"
 msgstr "Ivinell _nevez"
 
-#: src/baul-navigation-window-pane.c:410
+#: src/baul-navigation-window-pane.c:374
 msgid "_Close Tab"
 msgstr "_Serriñ an ivinell"
 
@@ -5455,25 +5445,25 @@ msgid "Browse the contents of the network"
 msgstr "Furchal e-touez endalc'hadoù ar rouedad"
 
 #: src/baul-places-sidebar.c:1813 src/baul-places-sidebar.c:2775
-#: src/file-manager/fm-directory-view.c:7521
-#: src/file-manager/fm-directory-view.c:7549
-#: src/file-manager/fm-directory-view.c:7630
-#: src/file-manager/fm-directory-view.c:8316
-#: src/file-manager/fm-directory-view.c:8320
-#: src/file-manager/fm-directory-view.c:8408
-#: src/file-manager/fm-directory-view.c:8412
-#: src/file-manager/fm-directory-view.c:8518
-#: src/file-manager/fm-directory-view.c:8522
+#: src/file-manager/fm-directory-view.c:7636
+#: src/file-manager/fm-directory-view.c:7664
+#: src/file-manager/fm-directory-view.c:7745
+#: src/file-manager/fm-directory-view.c:8431
+#: src/file-manager/fm-directory-view.c:8435
+#: src/file-manager/fm-directory-view.c:8523
+#: src/file-manager/fm-directory-view.c:8527
+#: src/file-manager/fm-directory-view.c:8633
+#: src/file-manager/fm-directory-view.c:8637
 msgid "_Start"
 msgstr "_Loc'hañ"
 
 #: src/baul-places-sidebar.c:1814 src/baul-places-sidebar.c:2782
-#: src/baul-window-menus.c:866 src/file-manager/fm-directory-view.c:7525
-#: src/file-manager/fm-directory-view.c:7553
-#: src/file-manager/fm-directory-view.c:7634
-#: src/file-manager/fm-directory-view.c:8345
-#: src/file-manager/fm-directory-view.c:8437
-#: src/file-manager/fm-directory-view.c:8547
+#: src/baul-window-menus.c:866 src/file-manager/fm-directory-view.c:7640
+#: src/file-manager/fm-directory-view.c:7668
+#: src/file-manager/fm-directory-view.c:7749
+#: src/file-manager/fm-directory-view.c:8460
+#: src/file-manager/fm-directory-view.c:8552
+#: src/file-manager/fm-directory-view.c:8662
 msgid "_Stop"
 msgstr "_Harz"
 
@@ -5481,9 +5471,9 @@ msgstr "_Harz"
 msgid "_Power On"
 msgstr "_Enaouiñ"
 
-#: src/baul-places-sidebar.c:1822 src/file-manager/fm-directory-view.c:8349
-#: src/file-manager/fm-directory-view.c:8441
-#: src/file-manager/fm-directory-view.c:8551
+#: src/baul-places-sidebar.c:1822 src/file-manager/fm-directory-view.c:8464
+#: src/file-manager/fm-directory-view.c:8556
+#: src/file-manager/fm-directory-view.c:8666
 msgid "_Safely Remove Drive"
 msgstr "_Dilemel al lenner diarvar"
 
@@ -5503,14 +5493,14 @@ msgstr "_Loc'hañ an drobarzhell lieskantennoù"
 msgid "_Stop Multi-disk Device"
 msgstr "_Arsaviñ an drobarzhell lieskantennoù"
 
-#: src/baul-places-sidebar.c:1834 src/file-manager/fm-directory-view.c:8424
-#: src/file-manager/fm-directory-view.c:8534
+#: src/baul-places-sidebar.c:1834 src/file-manager/fm-directory-view.c:8539
+#: src/file-manager/fm-directory-view.c:8649
 msgid "_Unlock Drive"
 msgstr "Dibrennañ al lenner"
 
-#: src/baul-places-sidebar.c:1835 src/file-manager/fm-directory-view.c:8361
-#: src/file-manager/fm-directory-view.c:8453
-#: src/file-manager/fm-directory-view.c:8563
+#: src/baul-places-sidebar.c:1835 src/file-manager/fm-directory-view.c:8476
+#: src/file-manager/fm-directory-view.c:8568
+#: src/file-manager/fm-directory-view.c:8678
 msgid "_Lock Drive"
 msgstr "_Prennañ al lenner"
 
@@ -5529,16 +5519,16 @@ msgstr "N'eo ket gouest da atersiñ %s a-fet kemmoù ar media"
 msgid "Unable to stop %s"
 msgstr "N'eo ket gouest da arsaviñ %s"
 
-#: src/baul-places-sidebar.c:2704 src/file-manager/fm-directory-view.c:7398
-#: src/file-manager/fm-directory-view.c:7579
-#: src/file-manager/fm-directory-view.c:8656
-#: src/file-manager/fm-directory-view.c:8990
+#: src/baul-places-sidebar.c:2704 src/file-manager/fm-directory-view.c:7513
+#: src/file-manager/fm-directory-view.c:7694
+#: src/file-manager/fm-directory-view.c:8771
+#: src/file-manager/fm-directory-view.c:9105
 #: src/file-manager/fm-tree-view.c:1286
 msgid "Open in New _Tab"
 msgstr "Digeriñ e-barzh un _ivinell nevez"
 
-#: src/baul-places-sidebar.c:2711 src/file-manager/fm-directory-view.c:8633
-#: src/file-manager/fm-directory-view.c:8951
+#: src/baul-places-sidebar.c:2711 src/file-manager/fm-directory-view.c:8748
+#: src/file-manager/fm-directory-view.c:9066
 #: src/file-manager/fm-tree-view.c:1295
 msgid "Open in New _Window"
 msgstr "Digeriñ er pr_enestr nevez"
@@ -5551,21 +5541,21 @@ msgstr "Dilemel"
 msgid "Rename..."
 msgstr "Adenvel..."
 
-#: src/baul-places-sidebar.c:2740 src/file-manager/fm-directory-view.c:7505
-#: src/file-manager/fm-directory-view.c:7533
-#: src/file-manager/fm-directory-view.c:7614
+#: src/baul-places-sidebar.c:2740 src/file-manager/fm-directory-view.c:7620
+#: src/file-manager/fm-directory-view.c:7648
+#: src/file-manager/fm-directory-view.c:7729
 msgid "_Mount"
 msgstr "_Sevel"
 
-#: src/baul-places-sidebar.c:2761 src/file-manager/fm-directory-view.c:7529
-#: src/file-manager/fm-directory-view.c:7557
-#: src/file-manager/fm-directory-view.c:7638
+#: src/baul-places-sidebar.c:2761 src/file-manager/fm-directory-view.c:7644
+#: src/file-manager/fm-directory-view.c:7672
+#: src/file-manager/fm-directory-view.c:7753
 msgid "_Detect Media"
 msgstr "_Dinoiñ ar media"
 
-#: src/baul-places-sidebar.c:2768 src/file-manager/fm-directory-view.c:7517
-#: src/file-manager/fm-directory-view.c:7545
-#: src/file-manager/fm-directory-view.c:7626
+#: src/baul-places-sidebar.c:2768 src/file-manager/fm-directory-view.c:7632
+#: src/file-manager/fm-directory-view.c:7660
+#: src/file-manager/fm-directory-view.c:7741
 msgid "_Format"
 msgstr "_Mentrezh"
 
@@ -5975,7 +5965,7 @@ msgstr ""
 "dre endalc'had"
 
 #: src/baul-trash-bar.c:203 src/file-manager/fm-desktop-icon-view.c:781
-#: src/file-manager/fm-directory-view.c:7419
+#: src/file-manager/fm-directory-view.c:7534
 msgid "Delete all items in the Trash"
 msgstr "Diverkañ holl elfennoù al Lastez"
 
@@ -5999,68 +5989,68 @@ msgstr ""
 msgid "Bookmark for Nonexistent Location"
 msgstr "Sined evit ul lec'hiadur n'eus ket anezhañ"
 
-#: src/baul-window-manage-views.c:812
+#: src/baul-window-manage-views.c:886
 msgid "You can choose another view or go to a different location."
 msgstr "Gallout a rit dibab ur gwel all pe mont d'ul lec'hiadur disheñvel."
 
-#: src/baul-window-manage-views.c:831
+#: src/baul-window-manage-views.c:905
 msgid "The location cannot be displayed with this viewer."
 msgstr "Al lec'hiadur n' hall ket bezañ diskouezet gant ar gweler-mañ."
 
-#: src/baul-window-manage-views.c:1442
+#: src/baul-window-manage-views.c:1664
 msgid "Content View"
 msgstr "Gwel an endalc'had"
 
-#: src/baul-window-manage-views.c:1443
+#: src/baul-window-manage-views.c:1665
 msgid "View of the current folder"
 msgstr "Ur gwel eus an teuliad bremanel"
 
-#: src/baul-window-manage-views.c:2137
+#: src/baul-window-manage-views.c:2359
 msgid "Baul has no installed viewer capable of displaying the folder."
 msgstr "Baul n'en deus gweler staliet ebet gouest da skrammañ an teuliad."
 
-#: src/baul-window-manage-views.c:2145
+#: src/baul-window-manage-views.c:2367
 msgid "The location is not a folder."
 msgstr "Al lec'hiadur n'eo ket un teuliad."
 
-#: src/baul-window-manage-views.c:2154
+#: src/baul-window-manage-views.c:2376
 #, c-format
 msgid "Could not find \"%s\"."
 msgstr "N'hall ket kavout \"%s\"."
 
-#: src/baul-window-manage-views.c:2157
+#: src/baul-window-manage-views.c:2379
 msgid "Please check the spelling and try again."
 msgstr "Gwiriit ar reizhkrivañ mar plij, ha klaskit en-dro."
 
-#: src/baul-window-manage-views.c:2166
+#: src/baul-window-manage-views.c:2388
 #, c-format
 msgid "Baul cannot handle \"%s\" locations."
 msgstr "Baul n'hall ket dornata al lec'hiadurioù \"%s\"."
 
-#: src/baul-window-manage-views.c:2171
+#: src/baul-window-manage-views.c:2393
 msgid "Baul cannot handle this kind of location."
 msgstr "Baul n'hall ket dornata al lec'hiadurioù ar seurt-se."
 
-#: src/baul-window-manage-views.c:2178
+#: src/baul-window-manage-views.c:2400
 msgid "Unable to mount the location."
 msgstr "N'eo ket gouest da sevel al lec'hiadur."
 
-#: src/baul-window-manage-views.c:2184
+#: src/baul-window-manage-views.c:2406
 msgid "Access was denied."
 msgstr "Nac'het eo bet an haeziñ."
 
-#: src/baul-window-manage-views.c:2193
+#: src/baul-window-manage-views.c:2415
 #, c-format
 msgid "Could not display \"%s\", because the host could not be found."
 msgstr "N'hall ket skrammañ \"%s\" rak n'eo ket bet kavet an ostiz."
 
-#: src/baul-window-manage-views.c:2195
+#: src/baul-window-manage-views.c:2417
 msgid ""
 "Check that the spelling is correct and that your proxy settings are correct."
 msgstr ""
 "Gwiriañ ez eo dereat an doare skrivañ hag ez eo mat arventennoù ho proksi."
 
-#: src/baul-window-manage-views.c:2211
+#: src/baul-window-manage-views.c:2433
 #, c-format
 msgid ""
 "Error: %s\n"
@@ -6239,8 +6229,8 @@ msgstr "Kennaskañ ouzh un _dafariad..."
 msgid "Connect to a remote computer or shared disk"
 msgstr "Kennaskañ ouzh un urzhiataer a-bell pe ur gantenn rannet"
 
-#: src/baul-window-menus.c:921 src/file-manager/fm-directory-view.c:7654
-#: src/file-manager/fm-directory-view.c:7658
+#: src/baul-window-menus.c:921 src/file-manager/fm-directory-view.c:7769
+#: src/file-manager/fm-directory-view.c:7773
 msgid "_Home Folder"
 msgstr "_Ma zeuliad din"
 
@@ -6368,18 +6358,18 @@ msgid "Background"
 msgstr "Drekleur"
 
 #: src/file-manager/fm-desktop-icon-view.c:747
-#: src/file-manager/fm-directory-view.c:7418
-#: src/file-manager/fm-directory-view.c:9113
+#: src/file-manager/fm-directory-view.c:7533
+#: src/file-manager/fm-directory-view.c:9228
 msgid "E_mpty Trash"
 msgstr "Goullonderiñ al las_tez"
 
 #: src/file-manager/fm-desktop-icon-view.c:761
-#: src/file-manager/fm-directory-view.c:7382
+#: src/file-manager/fm-directory-view.c:7497
 msgid "Create L_auncher..."
 msgstr "Krouiñ ul l_oc'her..."
 
 #: src/file-manager/fm-desktop-icon-view.c:763
-#: src/file-manager/fm-directory-view.c:7383
+#: src/file-manager/fm-directory-view.c:7498
 msgid "Create a new launcher"
 msgstr "Krouiñ ul loc'her nevez"
 
@@ -6403,8 +6393,8 @@ msgid "Desktop View"
 msgstr ""
 
 #: src/file-manager/fm-desktop-icon-view.c:881
-#: src/file-manager/fm-directory-view.c:7662
-#: src/file-manager/fm-directory-view.c:7666
+#: src/file-manager/fm-directory-view.c:7777
+#: src/file-manager/fm-directory-view.c:7781
 msgid "_Desktop"
 msgstr "_Burev"
 
@@ -6421,7 +6411,7 @@ msgstr ""
 msgid "Display this location with the desktop view."
 msgstr ""
 
-#: src/file-manager/fm-directory-view.c:660
+#: src/file-manager/fm-directory-view.c:661
 #, c-format
 msgid "This will open %'d separate tab."
 msgid_plural "This will open %'d separate tabs."
@@ -6431,7 +6421,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:663
+#: src/file-manager/fm-directory-view.c:664
 #, c-format
 msgid "This will open %'d separate window."
 msgid_plural "This will open %'d separate windows."
@@ -6441,45 +6431,45 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:1205
+#: src/file-manager/fm-directory-view.c:1206
 msgid "Select Items Matching"
 msgstr "Diuzañ elfennoù o klotañ ganti"
 
-#: src/file-manager/fm-directory-view.c:1229
+#: src/file-manager/fm-directory-view.c:1230
 msgid "_Pattern:"
 msgstr "_Goustur :"
 
-#: src/file-manager/fm-directory-view.c:1236
+#: src/file-manager/fm-directory-view.c:1237
 msgid "Examples: "
 msgstr "Skouerioù :"
 
-#: src/file-manager/fm-directory-view.c:1362
+#: src/file-manager/fm-directory-view.c:1363
 msgid "Save Search as"
 msgstr "Enrollañ ar c'hlask dindan"
 
-#: src/file-manager/fm-directory-view.c:1370
+#: src/file-manager/fm-directory-view.c:1371
 msgid "_Save"
 msgstr "_Enrollañ"
 
-#: src/file-manager/fm-directory-view.c:1389
+#: src/file-manager/fm-directory-view.c:1390
 msgid "Search _name:"
 msgstr "Klask un anv :"
 
-#: src/file-manager/fm-directory-view.c:1405
+#: src/file-manager/fm-directory-view.c:1406
 msgid "_Folder:"
 msgstr "_Teuliad :"
 
-#: src/file-manager/fm-directory-view.c:1410
+#: src/file-manager/fm-directory-view.c:1411
 msgid "Select Folder to Save Search In"
 msgstr "Dibab un teuliad a-benn enrollañ ar c'hlask ennañ"
 
-#: src/file-manager/fm-directory-view.c:2306
-#: src/file-manager/fm-directory-view.c:2343
+#: src/file-manager/fm-directory-view.c:2307
+#: src/file-manager/fm-directory-view.c:2344
 #, c-format
 msgid "\"%s\" selected"
 msgstr "\"%s\" diuzet"
 
-#: src/file-manager/fm-directory-view.c:2308
+#: src/file-manager/fm-directory-view.c:2309
 #, c-format
 msgid "%'d folder selected"
 msgid_plural "%'d folders selected"
@@ -6489,7 +6479,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:2318
+#: src/file-manager/fm-directory-view.c:2319
 #, c-format
 msgid " (containing %'d item)"
 msgid_plural " (containing %'d items)"
@@ -6500,7 +6490,7 @@ msgstr[3] ""
 msgstr[4] ""
 
 #. Translators: this is preceded with a string of form 'N folders' (N more than 1)
-#: src/file-manager/fm-directory-view.c:2329
+#: src/file-manager/fm-directory-view.c:2330
 #, c-format
 msgid " (containing a total of %'d item)"
 msgid_plural " (containing a total of %'d items)"
@@ -6510,7 +6500,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:2346
+#: src/file-manager/fm-directory-view.c:2347
 #, c-format
 msgid "%'d item selected"
 msgid_plural "%'d items selected"
@@ -6520,7 +6510,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:2353
+#: src/file-manager/fm-directory-view.c:2354
 #, c-format
 msgid "%'d other item selected"
 msgid_plural "%'d other items selected"
@@ -6535,38 +6525,38 @@ msgstr[4] ""
 #. * first message gives the number of items selected;
 #. * the message in parentheses the size of those items.
 #.
-#: src/file-manager/fm-directory-view.c:2372
+#: src/file-manager/fm-directory-view.c:2373
 #, c-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
-#: src/file-manager/fm-directory-view.c:2385
+#: src/file-manager/fm-directory-view.c:2386
 #, c-format
 msgid "Free space: %s"
 msgstr "Egor diac'hub : %s"
 
-#: src/file-manager/fm-directory-view.c:2396
+#: src/file-manager/fm-directory-view.c:2397
 #, c-format
 msgid "%s, Free space: %s"
 msgstr "%s, egor diac'hub : %s"
 
-#: src/file-manager/fm-directory-view.c:2411
+#: src/file-manager/fm-directory-view.c:2412
 #, c-format
 msgid "%s, %s"
 msgstr "%s, %s"
 
-#: src/file-manager/fm-directory-view.c:2430
-#: src/file-manager/fm-directory-view.c:2444
+#: src/file-manager/fm-directory-view.c:2431
+#: src/file-manager/fm-directory-view.c:2445
 #, c-format
 msgid "%s%s, %s"
 msgstr "%s%s, %s"
 
-#: src/file-manager/fm-directory-view.c:2457
+#: src/file-manager/fm-directory-view.c:2458
 #, c-format
 msgid "%s%s, %s, %s"
 msgstr "%s%s, %s, %s"
 
-#: src/file-manager/fm-directory-view.c:4514
+#: src/file-manager/fm-directory-view.c:4609
 #, c-format
 msgid "Use \"%s\" to open the selected item"
 msgid_plural "Use \"%s\" to open the selected items"
@@ -6576,30 +6566,30 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:4603
+#: src/file-manager/fm-directory-view.c:4698
 msgid "Open parent location"
 msgstr "Digeriñ al lec'hiadur kar"
 
-#: src/file-manager/fm-directory-view.c:4604
+#: src/file-manager/fm-directory-view.c:4699
 msgid "Open parent location for the selected item"
 msgstr "Digeriñ al lec'hiadur kar evit an elfenn diuzet"
 
-#: src/file-manager/fm-directory-view.c:5466
+#: src/file-manager/fm-directory-view.c:5561
 #, c-format
 msgid "Run \"%s\" on any selected items"
 msgstr "Erounit \"%s\" war gement elfenn diuzet"
 
-#: src/file-manager/fm-directory-view.c:5719
+#: src/file-manager/fm-directory-view.c:5814
 #, c-format
 msgid "Create Document from template \"%s\""
 msgstr "Krouiñ un teul adalek ar patrom \"%s\""
 
-#: src/file-manager/fm-directory-view.c:5971
+#: src/file-manager/fm-directory-view.c:6066
 msgid "All executable files in this folder will appear in the Scripts menu."
 msgstr ""
 "An holl restroù erounezadus en teuliad-mañ a vo gwelet war lañser Skriptoù."
 
-#: src/file-manager/fm-directory-view.c:5973
+#: src/file-manager/fm-directory-view.c:6068
 msgid ""
 "Choosing a script from the menu will run that script with any selected items "
 "as input."
@@ -6607,7 +6597,7 @@ msgstr ""
 "Dibab ur skript diwar al lañser a erounezo ar skript-mañ gant pep elfenn "
 "diuzet evel enankad."
 
-#: src/file-manager/fm-directory-view.c:5975
+#: src/file-manager/fm-directory-view.c:6070
 msgid ""
 "All executable files in this folder will appear in the Scripts menu. "
 "Choosing a script from the menu will run that script.\n"
@@ -6666,19 +6656,19 @@ msgstr ""
 "BAUL_SCRIPT_NEXT_PANE_CURRENT_URI: URI evit al lec'hiadur bremanel war ur "
 "banell dizoberiant eus ur prenestr rannet e wel"
 
-#: src/file-manager/fm-directory-view.c:6045
+#: src/file-manager/fm-directory-view.c:6140
 #: src/file-manager/fm-tree-view.c:1019
 #, c-format
 msgid "\"%s\" will be moved if you select the Paste command"
 msgstr "Dilec'hiet e vo \"%s\" ma tibabot an arc'had Pegañ"
 
-#: src/file-manager/fm-directory-view.c:6049
+#: src/file-manager/fm-directory-view.c:6144
 #: src/file-manager/fm-tree-view.c:1025
 #, c-format
 msgid "\"%s\" will be copied if you select the Paste command"
 msgstr "Eilet e vo \"%s\" ma tibabot an arc'had Pegañ"
 
-#: src/file-manager/fm-directory-view.c:6056
+#: src/file-manager/fm-directory-view.c:6151
 #, c-format
 msgid "The %'d selected item will be moved if you select the Paste command"
 msgid_plural ""
@@ -6689,7 +6679,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:6063
+#: src/file-manager/fm-directory-view.c:6158
 #, c-format
 msgid "The %'d selected item will be copied if you select the Paste command"
 msgid_plural ""
@@ -6700,153 +6690,153 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:6249
+#: src/file-manager/fm-directory-view.c:6344
 #: src/file-manager/fm-tree-view.c:1065
 msgid "There is nothing on the clipboard to paste."
 msgstr "N'eus netra er golver da begañ."
 
-#: src/file-manager/fm-directory-view.c:6467
+#: src/file-manager/fm-directory-view.c:6582
 msgid "Unable to unmount location"
 msgstr "N'haller ket disevel al lec'hiadur"
 
-#: src/file-manager/fm-directory-view.c:6488
+#: src/file-manager/fm-directory-view.c:6603
 msgid "Unable to eject location"
 msgstr "N'haller ket kas al lec'hiadur er-maez"
 
-#: src/file-manager/fm-directory-view.c:6503
+#: src/file-manager/fm-directory-view.c:6618
 msgid "Unable to stop drive"
 msgstr "N'eo ket gouest da arsaviñ al lenner"
 
-#: src/file-manager/fm-directory-view.c:7063
+#: src/file-manager/fm-directory-view.c:7178
 #, c-format
 msgid "Connect to Server %s"
 msgstr "Kennaskañ ouzh an dafariad %s"
 
-#: src/file-manager/fm-directory-view.c:7075
-#: src/file-manager/fm-directory-view.c:8324
-#: src/file-manager/fm-directory-view.c:8416
-#: src/file-manager/fm-directory-view.c:8526
+#: src/file-manager/fm-directory-view.c:7190
+#: src/file-manager/fm-directory-view.c:8439
+#: src/file-manager/fm-directory-view.c:8531
+#: src/file-manager/fm-directory-view.c:8641
 msgid "_Connect"
 msgstr "_Kennaskañ"
 
-#: src/file-manager/fm-directory-view.c:7089
+#: src/file-manager/fm-directory-view.c:7204
 msgid "Link _name:"
 msgstr "_Anv an ere :"
 
-#: src/file-manager/fm-directory-view.c:7360
+#: src/file-manager/fm-directory-view.c:7475
 msgid "Create _Document"
 msgstr "Krouiñ un _teul"
 
-#: src/file-manager/fm-directory-view.c:7361
+#: src/file-manager/fm-directory-view.c:7476
 msgid "Open Wit_h"
 msgstr "Digeriñ gan_t"
 
-#: src/file-manager/fm-directory-view.c:7362
+#: src/file-manager/fm-directory-view.c:7477
 msgid "Choose a program with which to open the selected item"
 msgstr "Dibabit ur meziant a vo digoret an elfenn diuzet gantañ"
 
-#: src/file-manager/fm-directory-view.c:7364
-#: src/file-manager/fm-directory-view.c:7643
+#: src/file-manager/fm-directory-view.c:7479
+#: src/file-manager/fm-directory-view.c:7758
 #: src/file-manager/fm-tree-view.c:1388
 msgid "_Properties"
 msgstr "_Perzhioù"
 
-#: src/file-manager/fm-directory-view.c:7365
-#: src/file-manager/fm-directory-view.c:9100
+#: src/file-manager/fm-directory-view.c:7480
+#: src/file-manager/fm-directory-view.c:9215
 msgid "View or modify the properties of each selected item"
 msgstr "Gwelout pe gemmañ perzhioù kement elfenn dizuet"
 
-#: src/file-manager/fm-directory-view.c:7372
+#: src/file-manager/fm-directory-view.c:7487
 #: src/file-manager/fm-tree-view.c:1306
 msgid "Create _Folder"
 msgstr "Krouiñ an _teuliad"
 
-#: src/file-manager/fm-directory-view.c:7373
+#: src/file-manager/fm-directory-view.c:7488
 msgid "Create a new empty folder inside this folder"
 msgstr "Krouiñ un teuliad goullo nevez e-barzh an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7375
+#: src/file-manager/fm-directory-view.c:7490
 msgid "No templates installed"
 msgstr "Patromoù staliet ebet"
 
 #. Translators: this is used to indicate that a file doesn't contain anything
 #. label, accelerator
-#: src/file-manager/fm-directory-view.c:7378
+#: src/file-manager/fm-directory-view.c:7493
 msgid "_Empty File"
 msgstr "Restr _c'houllo"
 
-#: src/file-manager/fm-directory-view.c:7379
+#: src/file-manager/fm-directory-view.c:7494
 msgid "Create a new empty file inside this folder"
 msgstr "Krouiñ ur restr c'houllo nevez e-barzh an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7387
+#: src/file-manager/fm-directory-view.c:7502
 msgid "Open the selected item in this window"
 msgstr "Digeriñ an elfenn diuzet er prenestr-mañ"
 
-#: src/file-manager/fm-directory-view.c:7394
-#: src/file-manager/fm-directory-view.c:7575
+#: src/file-manager/fm-directory-view.c:7509
+#: src/file-manager/fm-directory-view.c:7690
 msgid "Open in Navigation Window"
 msgstr "Digeriñ en ur prenestr furchal"
 
-#: src/file-manager/fm-directory-view.c:7395
+#: src/file-manager/fm-directory-view.c:7510
 msgid "Open each selected item in a navigation window"
 msgstr "Digeriñ kement elfenn diuzet en ur prenestr furchal"
 
-#: src/file-manager/fm-directory-view.c:7399
+#: src/file-manager/fm-directory-view.c:7514
 msgid "Open each selected item in a new tab"
 msgstr "Digeriñ pep elfenn bet diuzet en un ivinell nevez"
 
-#: src/file-manager/fm-directory-view.c:7402
-#: src/file-manager/fm-directory-view.c:7584
+#: src/file-manager/fm-directory-view.c:7517
+#: src/file-manager/fm-directory-view.c:7699
 msgid "Open in _Folder Window"
 msgstr "Digeriñ en ur prenestr eus un teuliad"
 
-#: src/file-manager/fm-directory-view.c:7403
+#: src/file-manager/fm-directory-view.c:7518
 msgid "Open each selected item in a folder window"
 msgstr "Digeriñ pep elfenn diuzet en ur prenestr eus un teuliad"
 
-#: src/file-manager/fm-directory-view.c:7406
+#: src/file-manager/fm-directory-view.c:7521
 msgid "Other _Application..."
 msgstr "Arload _all..."
 
-#: src/file-manager/fm-directory-view.c:7407
-#: src/file-manager/fm-directory-view.c:7411
+#: src/file-manager/fm-directory-view.c:7522
+#: src/file-manager/fm-directory-view.c:7526
 msgid "Choose another application with which to open the selected item"
 msgstr "Dibab ur meziant all evit digeriñ gantañ an elfenn diuzet"
 
-#: src/file-manager/fm-directory-view.c:7410
+#: src/file-manager/fm-directory-view.c:7525
 msgid "Open With Other _Application..."
 msgstr "Digeriñ gant un _arload all..."
 
-#: src/file-manager/fm-directory-view.c:7414
+#: src/file-manager/fm-directory-view.c:7529
 msgid "_Open Scripts Folder"
 msgstr "_Digeriñ teuliad ar skriptoù"
 
-#: src/file-manager/fm-directory-view.c:7415
+#: src/file-manager/fm-directory-view.c:7530
 msgid "Show the folder containing the scripts that appear in this menu"
 msgstr "Diskouez an teuliad ennañ ar skriptoù a zeu war-wel war al lañser-mañ"
 
-#: src/file-manager/fm-directory-view.c:7423
+#: src/file-manager/fm-directory-view.c:7538
 msgid "Prepare the selected files to be moved with a Paste command"
 msgstr "Prientiñ ar restroù diuzet da vezañ dilec'hiet gant un arc'had Pegañ"
 
-#: src/file-manager/fm-directory-view.c:7427
+#: src/file-manager/fm-directory-view.c:7542
 msgid "Prepare the selected files to be copied with a Paste command"
 msgstr "Prientiñ ar restroù diuzet da vezañ eilet gant un arc'had Pegañ"
 
-#: src/file-manager/fm-directory-view.c:7431
+#: src/file-manager/fm-directory-view.c:7546
 msgid "Move or copy files previously selected by a Cut or Copy command"
 msgstr ""
 "Dilec'hiañ pe eilañ ar restroù bet diuzet a-raok gant un arc'had Troc'hañ pe "
 "Eilañ"
 
-#: src/file-manager/fm-directory-view.c:7436
-#: src/file-manager/fm-directory-view.c:7597
+#: src/file-manager/fm-directory-view.c:7551
+#: src/file-manager/fm-directory-view.c:7712
 #: src/file-manager/fm-tree-view.c:1335
 msgid "_Paste Into Folder"
 msgstr "_Pegañ e-barzh an teuliad"
 
-#: src/file-manager/fm-directory-view.c:7437
+#: src/file-manager/fm-directory-view.c:7552
 msgid ""
 "Move or copy files previously selected by a Cut or Copy command into the "
 "selected folder"
@@ -6854,45 +6844,45 @@ msgstr ""
 "Dilec'hiañ pe eilañ ar restroù bet diuzet a-raok gant un arc'had Troc'hañ pe "
 "Eilañ e-barzh an teuliad diuzet"
 
-#: src/file-manager/fm-directory-view.c:7439
+#: src/file-manager/fm-directory-view.c:7554
 msgid "Cop_y to"
 msgstr "E_ilañ da"
 
-#: src/file-manager/fm-directory-view.c:7440
+#: src/file-manager/fm-directory-view.c:7555
 msgid "M_ove to"
 msgstr "Dil_ec'hiañ da "
 
-#: src/file-manager/fm-directory-view.c:7443
+#: src/file-manager/fm-directory-view.c:7558
 msgid "Select all items in this window"
 msgstr "Diuziñ an holl elfennoù er prenestr-mañ"
 
-#: src/file-manager/fm-directory-view.c:7446
+#: src/file-manager/fm-directory-view.c:7561
 msgid "Select I_tems Matching..."
 msgstr "Diuzañ an elfennoù o klotañ ganti..."
 
-#: src/file-manager/fm-directory-view.c:7447
+#: src/file-manager/fm-directory-view.c:7562
 msgid "Select items in this window matching a given pattern"
 msgstr "Diuzañ an elfennoù er prenestr-mañ o klotañ gant ur goustur lavaret"
 
-#: src/file-manager/fm-directory-view.c:7450
+#: src/file-manager/fm-directory-view.c:7565
 msgid "_Invert Selection"
 msgstr "_Tuginañ an diuzad"
 
-#: src/file-manager/fm-directory-view.c:7451
+#: src/file-manager/fm-directory-view.c:7566
 msgid "Select all and only the items that are not currently selected"
 msgstr ""
 "Diuzañ an holl elfennoù (hag ar re-mañ nemetken) nad int ket diuzet bremañ"
 
-#: src/file-manager/fm-directory-view.c:7454
+#: src/file-manager/fm-directory-view.c:7569
 msgid "D_uplicate"
 msgstr "_Eilañ"
 
-#: src/file-manager/fm-directory-view.c:7455
+#: src/file-manager/fm-directory-view.c:7570
 msgid "Duplicate each selected item"
 msgstr "Eilañ pep elfenn diuzet"
 
-#: src/file-manager/fm-directory-view.c:7458
-#: src/file-manager/fm-directory-view.c:9084
+#: src/file-manager/fm-directory-view.c:7573
+#: src/file-manager/fm-directory-view.c:9199
 msgid "Ma_ke Link"
 msgid_plural "Ma_ke Links"
 msgstr[0] ""
@@ -6901,164 +6891,164 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:7459
+#: src/file-manager/fm-directory-view.c:7574
 msgid "Create a symbolic link for each selected item"
 msgstr "Krouiñ un ere arouezek evit pep elfenn diuzet"
 
-#: src/file-manager/fm-directory-view.c:7462
+#: src/file-manager/fm-directory-view.c:7577
 msgid "_Rename..."
 msgstr "_Adenvel..."
 
-#: src/file-manager/fm-directory-view.c:7463
+#: src/file-manager/fm-directory-view.c:7578
 msgid "Rename selected item"
 msgstr "Adenvel an elfenn diuzet"
 
-#: src/file-manager/fm-directory-view.c:7471
-#: src/file-manager/fm-directory-view.c:9045
+#: src/file-manager/fm-directory-view.c:7586
+#: src/file-manager/fm-directory-view.c:9160
 msgid "Move each selected item to the Trash"
 msgstr "Kas d'al Lastez pep elfenn ziuzet"
 
-#: src/file-manager/fm-directory-view.c:7475
+#: src/file-manager/fm-directory-view.c:7590
 msgid "Delete each selected item, without moving to the Trash"
 msgstr "Dilemel pep elfenn diuzet, hep kas d'al Lastez"
 
-#: src/file-manager/fm-directory-view.c:7478
-#: src/file-manager/fm-directory-view.c:7610
+#: src/file-manager/fm-directory-view.c:7593
+#: src/file-manager/fm-directory-view.c:7725
 msgid "_Restore"
 msgstr "_Assav"
 
-#: src/file-manager/fm-directory-view.c:7482
+#: src/file-manager/fm-directory-view.c:7597
 msgid "_Undo"
 msgstr "_Dizober"
 
-#: src/file-manager/fm-directory-view.c:7483
-#: src/file-manager/fm-directory-view.c:11264
+#: src/file-manager/fm-directory-view.c:7598
+#: src/file-manager/fm-directory-view.c:11379
 msgid "Undo the last action"
 msgstr "Dizober ar gwered diwezhañ"
 
-#: src/file-manager/fm-directory-view.c:7486
+#: src/file-manager/fm-directory-view.c:7601
 msgid "_Redo"
 msgstr "_Adober"
 
-#: src/file-manager/fm-directory-view.c:7487
-#: src/file-manager/fm-directory-view.c:11282
+#: src/file-manager/fm-directory-view.c:7602
+#: src/file-manager/fm-directory-view.c:11397
 msgid "Redo the last undone action"
 msgstr "Adober an oberoù disc'hraet diwezhañ"
 
-#: src/file-manager/fm-directory-view.c:7497
+#: src/file-manager/fm-directory-view.c:7612
 msgid "Reset View to _Defaults"
 msgstr "Adlakaat perzhioù _dre ziouer ar gwel"
 
-#: src/file-manager/fm-directory-view.c:7498
+#: src/file-manager/fm-directory-view.c:7613
 msgid "Reset sorting order and zoom level to match preferences for this view"
 msgstr ""
 "Adderaouekaat urzh ar rummañ hag al live zoumañ evit kenglotañ gant ar "
 "gwellvezioù evit ar gwel-mañ"
 
-#: src/file-manager/fm-directory-view.c:7501
+#: src/file-manager/fm-directory-view.c:7616
 msgid "Connect To This Server"
 msgstr "Kennaskañ ouzh an dafariad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7502
+#: src/file-manager/fm-directory-view.c:7617
 msgid "Make a permanent connection to this server"
 msgstr "Krouiñ ur c'hennask padus ouzh an dafariad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7506
+#: src/file-manager/fm-directory-view.c:7621
 msgid "Mount the selected volume"
 msgstr "_Sevel ar bezhienn diuzet"
 
-#: src/file-manager/fm-directory-view.c:7510
+#: src/file-manager/fm-directory-view.c:7625
 msgid "Unmount the selected volume"
 msgstr "_Disevel ar bezhienn diuzet"
 
-#: src/file-manager/fm-directory-view.c:7514
+#: src/file-manager/fm-directory-view.c:7629
 msgid "Eject the selected volume"
 msgstr "Kas ar bezhienn diuzet er-maez"
 
-#: src/file-manager/fm-directory-view.c:7518
+#: src/file-manager/fm-directory-view.c:7633
 msgid "Format the selected volume"
 msgstr "Mentrezhañ ar bezhienn diuzet"
 
-#: src/file-manager/fm-directory-view.c:7522
+#: src/file-manager/fm-directory-view.c:7637
 msgid "Start the selected volume"
 msgstr "Loc'hañ ar bezhienn diuzet"
 
-#: src/file-manager/fm-directory-view.c:7526
-#: src/file-manager/fm-directory-view.c:8548
+#: src/file-manager/fm-directory-view.c:7641
+#: src/file-manager/fm-directory-view.c:8663
 msgid "Stop the selected volume"
 msgstr "Arsaviñ ar bezhienn diuzet"
 
-#: src/file-manager/fm-directory-view.c:7530
-#: src/file-manager/fm-directory-view.c:7558
-#: src/file-manager/fm-directory-view.c:7639
+#: src/file-manager/fm-directory-view.c:7645
+#: src/file-manager/fm-directory-view.c:7673
+#: src/file-manager/fm-directory-view.c:7754
 msgid "Detect media in the selected drive"
 msgstr "Dinoiñ media el lenner diuzet"
 
-#: src/file-manager/fm-directory-view.c:7534
+#: src/file-manager/fm-directory-view.c:7649
 msgid "Mount the volume associated with the open folder"
 msgstr "Sevel ar bezhienn kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:7538
+#: src/file-manager/fm-directory-view.c:7653
 msgid "Unmount the volume associated with the open folder"
 msgstr "Disevel ar bezhienn kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:7542
+#: src/file-manager/fm-directory-view.c:7657
 msgid "Eject the volume associated with the open folder"
 msgstr "Diskas ar bezhienn kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:7546
+#: src/file-manager/fm-directory-view.c:7661
 msgid "Format the volume associated with the open folder"
 msgstr "Mentrezhañ ar bezhienn kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:7550
+#: src/file-manager/fm-directory-view.c:7665
 msgid "Start the volume associated with the open folder"
 msgstr "Loc'hañ ar bezhienn kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:7554
+#: src/file-manager/fm-directory-view.c:7669
 msgid "Stop the volume associated with the open folder"
 msgstr "Arsaviñ ar bezhienn kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:7561
+#: src/file-manager/fm-directory-view.c:7676
 msgid "Open File and Close window"
 msgstr "Digeriñ ur restr ha serriñ ar prenestr"
 
-#: src/file-manager/fm-directory-view.c:7565
+#: src/file-manager/fm-directory-view.c:7680
 msgid "Sa_ve Search"
 msgstr "En_rollañ ar c'hlask"
 
-#: src/file-manager/fm-directory-view.c:7566
+#: src/file-manager/fm-directory-view.c:7681
 msgid "Save the edited search"
 msgstr "Enrollañ ar c'hlask bet kemmet"
 
-#: src/file-manager/fm-directory-view.c:7569
+#: src/file-manager/fm-directory-view.c:7684
 msgid "Sa_ve Search As..."
 msgstr "En_rollañ ar c'hlask dindan..."
 
-#: src/file-manager/fm-directory-view.c:7570
+#: src/file-manager/fm-directory-view.c:7685
 msgid "Save the current search as a file"
 msgstr "Enrollañ ar c'hlask bremanel e stumm ur restr"
 
-#: src/file-manager/fm-directory-view.c:7576
+#: src/file-manager/fm-directory-view.c:7691
 msgid "Open this folder in a navigation window"
 msgstr "Digeriñ an teuliad-mañ en ur prenestr furchal"
 
-#: src/file-manager/fm-directory-view.c:7580
+#: src/file-manager/fm-directory-view.c:7695
 msgid "Open this folder in a new tab"
 msgstr "Digeriñ an teuliad-mañ e-barzh un ivinell nevez"
 
-#: src/file-manager/fm-directory-view.c:7585
+#: src/file-manager/fm-directory-view.c:7700
 msgid "Open this folder in a folder window"
 msgstr "Digeriñ an teuliad-mañ en ur prenestr eus an teuliad"
 
-#: src/file-manager/fm-directory-view.c:7590
+#: src/file-manager/fm-directory-view.c:7705
 msgid "Prepare this folder to be moved with a Paste command"
 msgstr "Prientiñ an teuliad-mañ da vezañ dilec'hiet gant un arc'had Pegañ"
 
-#: src/file-manager/fm-directory-view.c:7594
+#: src/file-manager/fm-directory-view.c:7709
 msgid "Prepare this folder to be copied with a Paste command"
 msgstr "Prientiñ an teuliad-mañ da vezañ eilet gant un arc'had Pegañ"
 
-#: src/file-manager/fm-directory-view.c:7598
+#: src/file-manager/fm-directory-view.c:7713
 msgid ""
 "Move or copy files previously selected by a Cut or Copy command into this "
 "folder"
@@ -7066,87 +7056,87 @@ msgstr ""
 "Dilec'hiañ pe eilañ ar restroù diuzet a-gent gant un arc'had Troc'hañ pe "
 "Eilañ e-barzh an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7603
+#: src/file-manager/fm-directory-view.c:7718
 msgid "Move this folder to the Trash"
 msgstr "Kas an teuliad-mañ d'al Lastez"
 
-#: src/file-manager/fm-directory-view.c:7607
+#: src/file-manager/fm-directory-view.c:7722
 msgid "Delete this folder, without moving to the Trash"
 msgstr "Dilemel an teuliad-mañ hep kas d'al Lastez"
 
-#: src/file-manager/fm-directory-view.c:7615
+#: src/file-manager/fm-directory-view.c:7730
 msgid "Mount the volume associated with this folder"
 msgstr "Sevel ar bezhienn kevreet gant an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7619
+#: src/file-manager/fm-directory-view.c:7734
 msgid "Unmount the volume associated with this folder"
 msgstr "Disevel ar bezhienn kevreet gant an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7623
+#: src/file-manager/fm-directory-view.c:7738
 msgid "Eject the volume associated with this folder"
 msgstr "Diskas ar bezhienn kevreet gant an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7627
+#: src/file-manager/fm-directory-view.c:7742
 msgid "Format the volume associated with this folder"
 msgstr "Mentrezhañ ar bezhienn kevreet gant an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7631
+#: src/file-manager/fm-directory-view.c:7746
 msgid "Start the volume associated with this folder"
 msgstr "Loc'hañ ar bezhienn kevreet gant an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7635
+#: src/file-manager/fm-directory-view.c:7750
 msgid "Stop the volume associated with this folder"
 msgstr "Arsaviñ ar bezhienn kevreet gant an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7644
+#: src/file-manager/fm-directory-view.c:7759
 msgid "View or modify the properties of this folder"
 msgstr "Gwelout pe zaskemmañ perzhioù an teuliad-mañ"
 
-#: src/file-manager/fm-directory-view.c:7647
-#: src/file-manager/fm-directory-view.c:7650
+#: src/file-manager/fm-directory-view.c:7762
+#: src/file-manager/fm-directory-view.c:7765
 msgid "_Other pane"
 msgstr "_Panell all"
 
-#: src/file-manager/fm-directory-view.c:7648
+#: src/file-manager/fm-directory-view.c:7763
 msgid "Copy the current selection to the other pane in the window"
 msgstr "Eilañ an diuzad bremanel e banell all ar prenestr"
 
-#: src/file-manager/fm-directory-view.c:7651
+#: src/file-manager/fm-directory-view.c:7766
 msgid "Move the current selection to the other pane in the window"
 msgstr "Dilec'hiañ an diuzad bremanel e panell all ar prenestr"
 
-#: src/file-manager/fm-directory-view.c:7655
+#: src/file-manager/fm-directory-view.c:7770
 msgid "Copy the current selection to the home folder"
 msgstr "Eilañ an diuzad bremanel em zeuliad din"
 
-#: src/file-manager/fm-directory-view.c:7659
+#: src/file-manager/fm-directory-view.c:7774
 msgid "Move the current selection to the home folder"
 msgstr "Dilec'hiañ an diuzad bremanel betek ma zeuliad din"
 
-#: src/file-manager/fm-directory-view.c:7663
+#: src/file-manager/fm-directory-view.c:7778
 msgid "Copy the current selection to the desktop"
 msgstr "Eilañ an diuzad bremanel war ar burev"
 
-#: src/file-manager/fm-directory-view.c:7667
+#: src/file-manager/fm-directory-view.c:7782
 msgid "Move the current selection to the desktop"
 msgstr "Dilec'hiañ an diuzad bremanel war ar burev"
 
 #. Translators: %s is a directory
-#: src/file-manager/fm-directory-view.c:7753
+#: src/file-manager/fm-directory-view.c:7868
 #, c-format
 msgid "Run or manage scripts from %s"
 msgstr "Loc'hañ pe ardeiñ skriptoù adalek %s"
 
-#: src/file-manager/fm-directory-view.c:7755
+#: src/file-manager/fm-directory-view.c:7870
 msgid "_Scripts"
 msgstr "_Skriptoù"
 
-#: src/file-manager/fm-directory-view.c:8164
+#: src/file-manager/fm-directory-view.c:8279
 #, c-format
 msgid "Move the open folder out of the trash to \"%s\""
 msgstr "Kas an teuliad digor er-maez eus al lastez betek \"%s\""
 
-#: src/file-manager/fm-directory-view.c:8167
+#: src/file-manager/fm-directory-view.c:8282
 #, c-format
 msgid "Move the selected folder out of the trash to \"%s\""
 msgid_plural "Move the selected folders out of the trash to \"%s\""
@@ -7156,7 +7146,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:8171
+#: src/file-manager/fm-directory-view.c:8286
 msgid "Move the selected folder out of the trash"
 msgid_plural "Move the selected folders out of the trash"
 msgstr[0] ""
@@ -7165,7 +7155,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:8177
+#: src/file-manager/fm-directory-view.c:8292
 #, c-format
 msgid "Move the selected file out of the trash to \"%s\""
 msgid_plural "Move the selected files out of the trash to \"%s\""
@@ -7175,7 +7165,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:8181
+#: src/file-manager/fm-directory-view.c:8296
 msgid "Move the selected file out of the trash"
 msgid_plural "Move the selected files out of the trash"
 msgstr[0] ""
@@ -7184,7 +7174,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:8187
+#: src/file-manager/fm-directory-view.c:8302
 #, c-format
 msgid "Move the selected item out of the trash to \"%s\""
 msgid_plural "Move the selected items out of the trash to \"%s\""
@@ -7194,7 +7184,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:8191
+#: src/file-manager/fm-directory-view.c:8306
 msgid "Move the selected item out of the trash"
 msgid_plural "Move the selected items out of the trash"
 msgstr[0] ""
@@ -7203,118 +7193,118 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:8317
-#: src/file-manager/fm-directory-view.c:8321
-#: src/file-manager/fm-directory-view.c:8519
-#: src/file-manager/fm-directory-view.c:8523
+#: src/file-manager/fm-directory-view.c:8432
+#: src/file-manager/fm-directory-view.c:8436
+#: src/file-manager/fm-directory-view.c:8634
+#: src/file-manager/fm-directory-view.c:8638
 msgid "Start the selected drive"
 msgstr "Loc'hañ al lenner diuzet"
 
-#: src/file-manager/fm-directory-view.c:8325
-#: src/file-manager/fm-directory-view.c:8527
+#: src/file-manager/fm-directory-view.c:8440
+#: src/file-manager/fm-directory-view.c:8642
 msgid "Connect to the selected drive"
 msgstr "Kennaskañ ouzh al lenner diuzet"
 
-#: src/file-manager/fm-directory-view.c:8328
-#: src/file-manager/fm-directory-view.c:8420
-#: src/file-manager/fm-directory-view.c:8530
+#: src/file-manager/fm-directory-view.c:8443
+#: src/file-manager/fm-directory-view.c:8535
+#: src/file-manager/fm-directory-view.c:8645
 msgid "_Start Multi-disk Drive"
 msgstr "_Loc'hañ al lenner lieskantennoù"
 
-#: src/file-manager/fm-directory-view.c:8329
-#: src/file-manager/fm-directory-view.c:8531
+#: src/file-manager/fm-directory-view.c:8444
+#: src/file-manager/fm-directory-view.c:8646
 msgid "Start the selected multi-disk drive"
 msgstr "Loc'hañ al lenner lieskantennoù diuzet"
 
-#: src/file-manager/fm-directory-view.c:8332
+#: src/file-manager/fm-directory-view.c:8447
 msgid "U_nlock Drive"
 msgstr "Di_brennañ al lenner"
 
-#: src/file-manager/fm-directory-view.c:8333
-#: src/file-manager/fm-directory-view.c:8535
+#: src/file-manager/fm-directory-view.c:8448
+#: src/file-manager/fm-directory-view.c:8650
 msgid "Unlock the selected drive"
 msgstr "Dibrennañ al lenner diuzet"
 
-#: src/file-manager/fm-directory-view.c:8346
+#: src/file-manager/fm-directory-view.c:8461
 msgid "Stop the selected drive"
 msgstr "Arsaviñ al lenner diuzet"
 
-#: src/file-manager/fm-directory-view.c:8350
-#: src/file-manager/fm-directory-view.c:8552
+#: src/file-manager/fm-directory-view.c:8465
+#: src/file-manager/fm-directory-view.c:8667
 msgid "Safely remove the selected drive"
 msgstr "_Dilemel al lenner diuzet diarvar"
 
-#: src/file-manager/fm-directory-view.c:8353
-#: src/file-manager/fm-directory-view.c:8445
-#: src/file-manager/fm-directory-view.c:8555
+#: src/file-manager/fm-directory-view.c:8468
+#: src/file-manager/fm-directory-view.c:8560
+#: src/file-manager/fm-directory-view.c:8670
 msgid "_Disconnect"
 msgstr "_Digennaskañ"
 
-#: src/file-manager/fm-directory-view.c:8354
-#: src/file-manager/fm-directory-view.c:8556
+#: src/file-manager/fm-directory-view.c:8469
+#: src/file-manager/fm-directory-view.c:8671
 msgid "Disconnect the selected drive"
 msgstr "_Digennaskañ al lenner diuzet"
 
-#: src/file-manager/fm-directory-view.c:8357
-#: src/file-manager/fm-directory-view.c:8449
-#: src/file-manager/fm-directory-view.c:8559
+#: src/file-manager/fm-directory-view.c:8472
+#: src/file-manager/fm-directory-view.c:8564
+#: src/file-manager/fm-directory-view.c:8674
 msgid "_Stop Multi-disk Drive"
 msgstr "_Arsaviñ al lenner lieskantennoù"
 
-#: src/file-manager/fm-directory-view.c:8358
-#: src/file-manager/fm-directory-view.c:8560
+#: src/file-manager/fm-directory-view.c:8473
+#: src/file-manager/fm-directory-view.c:8675
 msgid "Stop the selected multi-disk drive"
 msgstr "Arsaviñ al lenner lieskantennoù diuzet"
 
-#: src/file-manager/fm-directory-view.c:8362
-#: src/file-manager/fm-directory-view.c:8564
+#: src/file-manager/fm-directory-view.c:8477
+#: src/file-manager/fm-directory-view.c:8679
 msgid "Lock the selected drive"
 msgstr "_Prennañ al lenner diuzet"
 
-#: src/file-manager/fm-directory-view.c:8409
-#: src/file-manager/fm-directory-view.c:8413
+#: src/file-manager/fm-directory-view.c:8524
+#: src/file-manager/fm-directory-view.c:8528
 msgid "Start the drive associated with the open folder"
 msgstr "Loc'hañ al lenner kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:8417
+#: src/file-manager/fm-directory-view.c:8532
 msgid "Connect to the drive associated with the open folder"
 msgstr "Kennaskañ ouzh al lenner kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:8421
+#: src/file-manager/fm-directory-view.c:8536
 msgid "Start the multi-disk drive associated with the open folder"
 msgstr "Loc'hañ al lenner lieskantennoù kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:8425
+#: src/file-manager/fm-directory-view.c:8540
 msgid "Unlock the drive associated with the open folder"
 msgstr "Dibrennañ al lenner kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:8438
+#: src/file-manager/fm-directory-view.c:8553
 msgid "_Stop the drive associated with the open folder"
 msgstr "_Arsaviñ al lenner kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:8442
+#: src/file-manager/fm-directory-view.c:8557
 msgid "Safely remove the drive associated with the open folder"
 msgstr "Dilemel al lenner kevreet gant an teuliad digor diarvar"
 
-#: src/file-manager/fm-directory-view.c:8446
+#: src/file-manager/fm-directory-view.c:8561
 msgid "Disconnect the drive associated with the open folder"
 msgstr "Digennaskañ al lenner kevredet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:8450
+#: src/file-manager/fm-directory-view.c:8565
 msgid "Stop the multi-disk drive associated with the open folder"
 msgstr "Arsaviñ al lenner lieskantennoù kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:8454
+#: src/file-manager/fm-directory-view.c:8569
 msgid "Lock the drive associated with the open folder"
 msgstr "Prennañ al lenner kevreet gant an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:8635
-#: src/file-manager/fm-directory-view.c:8960
+#: src/file-manager/fm-directory-view.c:8750
+#: src/file-manager/fm-directory-view.c:9075
 msgid "Browse in New _Window"
 msgstr "Merdeiñ en ur _prenestr nevez"
 
-#: src/file-manager/fm-directory-view.c:8641
-#: src/file-manager/fm-directory-view.c:8970
+#: src/file-manager/fm-directory-view.c:8756
+#: src/file-manager/fm-directory-view.c:9085
 msgid "_Browse Folder"
 msgid_plural "_Browse Folders"
 msgstr[0] ""
@@ -7323,30 +7313,30 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:8658
-#: src/file-manager/fm-directory-view.c:8999
+#: src/file-manager/fm-directory-view.c:8773
+#: src/file-manager/fm-directory-view.c:9114
 msgid "Browse in New _Tab"
 msgstr "Merdeiñ en un i_vinell nevez"
 
-#: src/file-manager/fm-directory-view.c:8707
-#: src/file-manager/fm-directory-view.c:9040
+#: src/file-manager/fm-directory-view.c:8822
+#: src/file-manager/fm-directory-view.c:9155
 msgid "_Delete Permanently"
 msgstr "_Dilemel da viken"
 
-#: src/file-manager/fm-directory-view.c:8708
+#: src/file-manager/fm-directory-view.c:8823
 msgid "Delete the open folder permanently"
 msgstr "Diverkañ an teuliad digor da viken"
 
-#: src/file-manager/fm-directory-view.c:8712
+#: src/file-manager/fm-directory-view.c:8827
 msgid "Move the open folder to the Trash"
 msgstr "Kas an teuliad digor d'al Lastez"
 
-#: src/file-manager/fm-directory-view.c:8900
+#: src/file-manager/fm-directory-view.c:9015
 #, c-format
 msgid "_Open With %s"
 msgstr "_Digeriñ gant %s"
 
-#: src/file-manager/fm-directory-view.c:8953
+#: src/file-manager/fm-directory-view.c:9068
 #, c-format
 msgid "Open in %'d New _Window"
 msgid_plural "Open in %'d New _Windows"
@@ -7356,7 +7346,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:8962
+#: src/file-manager/fm-directory-view.c:9077
 #, c-format
 msgid "Browse in %'d New _Window"
 msgid_plural "Browse in %'d New _Windows"
@@ -7366,7 +7356,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:8992
+#: src/file-manager/fm-directory-view.c:9107
 #, c-format
 msgid "Open in %'d New _Tab"
 msgid_plural "Open in %'d New _Tabs"
@@ -7376,7 +7366,7 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:9001
+#: src/file-manager/fm-directory-view.c:9116
 #, c-format
 msgid "Browse in %'d New _Tab"
 msgid_plural "Browse in %'d New _Tabs"
@@ -7386,62 +7376,62 @@ msgstr[2] ""
 msgstr[3] ""
 msgstr[4] ""
 
-#: src/file-manager/fm-directory-view.c:9041
+#: src/file-manager/fm-directory-view.c:9156
 msgid "Delete all selected items permanently"
 msgstr "Diverkañ da viken an holl elfennoù diuzet"
 
-#: src/file-manager/fm-directory-view.c:9098
+#: src/file-manager/fm-directory-view.c:9213
 msgid "View or modify the properties of the open folder"
 msgstr "Gwelout pe gemmañ perzhioù an teuliad digor"
 
-#: src/file-manager/fm-directory-view.c:10400
+#: src/file-manager/fm-directory-view.c:10515
 msgid "Download location?"
 msgstr "Pellgargañ ar lec'hiadur?"
 
-#: src/file-manager/fm-directory-view.c:10403
+#: src/file-manager/fm-directory-view.c:10518
 msgid "You can download it or make a link to it."
 msgstr "Bez e c'hellit pellgargañ anezhi pe krouiñ un ere daveti."
 
-#: src/file-manager/fm-directory-view.c:10406
+#: src/file-manager/fm-directory-view.c:10521
 msgid "Make a _Link"
 msgstr "Krouiñ un _ere"
 
-#: src/file-manager/fm-directory-view.c:10413
+#: src/file-manager/fm-directory-view.c:10528
 msgid "_Download"
 msgstr "_Pellgargañ"
 
-#: src/file-manager/fm-directory-view.c:10570
-#: src/file-manager/fm-directory-view.c:10629
-#: src/file-manager/fm-directory-view.c:10742
+#: src/file-manager/fm-directory-view.c:10685
+#: src/file-manager/fm-directory-view.c:10744
+#: src/file-manager/fm-directory-view.c:10857
 msgid "Drag and drop is not supported."
 msgstr "Riklañ-leuskel n'eo ket skoret."
 
-#: src/file-manager/fm-directory-view.c:10571
+#: src/file-manager/fm-directory-view.c:10686
 msgid "Drag and drop is only supported on local file systems."
 msgstr "Skoret eo riklañ-leuskel war ar reizhiadoù restr lec'hel hepken."
 
-#: src/file-manager/fm-directory-view.c:10630
-#: src/file-manager/fm-directory-view.c:10743
+#: src/file-manager/fm-directory-view.c:10745
+#: src/file-manager/fm-directory-view.c:10858
 msgid "An invalid drag type was used."
 msgstr "Un rizh riklañ didalvoudek zo bet arveret."
 
 #. Translators: This is the filename used for when you dnd text to a directory
-#: src/file-manager/fm-directory-view.c:10820
+#: src/file-manager/fm-directory-view.c:10935
 msgid "dropped text.txt"
 msgstr "testenn laosket.tx"
 
 #. Translators: This is the filename used for when you dnd raw
 #. * data to a directory, if the source didn't supply a name.
 #.
-#: src/file-manager/fm-directory-view.c:10866
+#: src/file-manager/fm-directory-view.c:10981
 msgid "dropped data"
 msgstr "roadennoù laosket"
 
-#: src/file-manager/fm-directory-view.c:11263
+#: src/file-manager/fm-directory-view.c:11378
 msgid "Undo"
 msgstr "Dizober"
 
-#: src/file-manager/fm-directory-view.c:11281
+#: src/file-manager/fm-directory-view.c:11396
 msgid "Redo"
 msgstr "Adober"
 
@@ -7576,215 +7566,215 @@ msgstr "N'eus ket tu da cheñch an aotreoù."
 msgid "Renaming \"%s\" to \"%s\"."
 msgstr "Adenvel \"%s\" gant \"%s\"."
 
-#: src/file-manager/fm-icon-view.c:130
+#: src/file-manager/fm-icon-view.c:133
 msgid "by _Name"
 msgstr "dre _Anv"
 
-#: src/file-manager/fm-icon-view.c:131 src/file-manager/fm-icon-view.c:1752
+#: src/file-manager/fm-icon-view.c:134 src/file-manager/fm-icon-view.c:1755
 msgid "Keep icons sorted by name in rows"
 msgstr "Mirout an arlunioù rummet dre anv er renkadoù"
 
-#: src/file-manager/fm-icon-view.c:137
+#: src/file-manager/fm-icon-view.c:140
 msgid "by _Size"
 msgstr "dre _vent"
 
-#: src/file-manager/fm-icon-view.c:138 src/file-manager/fm-icon-view.c:1758
+#: src/file-manager/fm-icon-view.c:141 src/file-manager/fm-icon-view.c:1761
 msgid "Keep icons sorted by size in rows"
 msgstr "Mirout an arlunioù rummet dre vent er renkadoù"
 
-#: src/file-manager/fm-icon-view.c:144
+#: src/file-manager/fm-icon-view.c:147
 msgid "by S_ize on Disk"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:145 src/file-manager/fm-icon-view.c:1764
+#: src/file-manager/fm-icon-view.c:148 src/file-manager/fm-icon-view.c:1767
 msgid "Keep icons sorted by disk usage in rows"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:151
+#: src/file-manager/fm-icon-view.c:154
 msgid "by _Type"
 msgstr "dre _rizh"
 
-#: src/file-manager/fm-icon-view.c:152 src/file-manager/fm-icon-view.c:1770
+#: src/file-manager/fm-icon-view.c:155 src/file-manager/fm-icon-view.c:1773
 msgid "Keep icons sorted by type in rows"
 msgstr "Mirout an arlunioù rummet dre rizh er renkadoù"
 
-#: src/file-manager/fm-icon-view.c:158
+#: src/file-manager/fm-icon-view.c:161
 msgid "by Modification _Date"
 msgstr "dre _zeiziad ar c'hemm"
 
-#: src/file-manager/fm-icon-view.c:159 src/file-manager/fm-icon-view.c:1776
+#: src/file-manager/fm-icon-view.c:162 src/file-manager/fm-icon-view.c:1779
 msgid "Keep icons sorted by modification date in rows"
 msgstr "Mirout an arlunioù rummet dre zeiziad ar c'hemm er renkadoù"
 
-#: src/file-manager/fm-icon-view.c:165
+#: src/file-manager/fm-icon-view.c:168
 msgid "by _Emblems"
 msgstr "dre _siell"
 
-#: src/file-manager/fm-icon-view.c:166 src/file-manager/fm-icon-view.c:1782
+#: src/file-manager/fm-icon-view.c:169 src/file-manager/fm-icon-view.c:1785
 msgid "Keep icons sorted by emblems in rows"
 msgstr "Mirout an arlunioù rummet dre ar sielloù er renkadoù"
 
-#: src/file-manager/fm-icon-view.c:172
+#: src/file-manager/fm-icon-view.c:175
 msgid "by T_rash Time"
 msgstr "dre eu_r al lastez"
 
-#: src/file-manager/fm-icon-view.c:173 src/file-manager/fm-icon-view.c:1788
+#: src/file-manager/fm-icon-view.c:176 src/file-manager/fm-icon-view.c:1791
 msgid "Keep icons sorted by trash time in rows"
 msgstr "Mirout an arlunioù rummet dre eur al lastez e renkadoù"
 
-#: src/file-manager/fm-icon-view.c:179
+#: src/file-manager/fm-icon-view.c:182
 msgid "by E_xtension"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:180
+#: src/file-manager/fm-icon-view.c:183
 msgid "Keep icons sorted by reversed extension segments in rows"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:791
+#: src/file-manager/fm-icon-view.c:794
 msgid "_Organize Desktop by Name"
 msgstr "A_ozañ ar burev dre anv"
 
-#: src/file-manager/fm-icon-view.c:1701
+#: src/file-manager/fm-icon-view.c:1704
 msgid "Arran_ge Items"
 msgstr "_Renkañ an elfennoù"
 
-#: src/file-manager/fm-icon-view.c:1703
+#: src/file-manager/fm-icon-view.c:1706
 msgid "Resize Icon..."
 msgstr "Adventañ an arlun..."
 
-#: src/file-manager/fm-icon-view.c:1704
+#: src/file-manager/fm-icon-view.c:1707
 msgid "Make the selected icon resizable"
 msgstr "Lakaat an arlun da vezañ admentus"
 
-#: src/file-manager/fm-icon-view.c:1708 src/file-manager/fm-icon-view.c:1922
+#: src/file-manager/fm-icon-view.c:1711 src/file-manager/fm-icon-view.c:1925
 msgid "Restore Icons' Original Si_zes"
 msgstr "Adreiñ o ment _orin d'an arlunioù"
 
-#: src/file-manager/fm-icon-view.c:1709
+#: src/file-manager/fm-icon-view.c:1712
 msgid "Restore each selected icon to its original size"
 msgstr "Adreiñ e vent orin da bep arlun diuzet"
 
-#: src/file-manager/fm-icon-view.c:1713
+#: src/file-manager/fm-icon-view.c:1716
 msgid "_Organize by Name"
 msgstr "A_ozañ dre anv"
 
-#: src/file-manager/fm-icon-view.c:1714
+#: src/file-manager/fm-icon-view.c:1717
 msgid "Reposition icons to better fit in the window and avoid overlapping"
 msgstr ""
 "Adlec'hiaduriñ an arlunioù a-benn ma vint lakaet gwell er prenestr ha mirout "
 "ouzh an arlunioù da vont unan war egile"
 
-#: src/file-manager/fm-icon-view.c:1722
+#: src/file-manager/fm-icon-view.c:1725
 msgid "Compact _Layout"
 msgstr "Kenaozadur _fetis"
 
-#: src/file-manager/fm-icon-view.c:1723
+#: src/file-manager/fm-icon-view.c:1726
 msgid "Toggle using a tighter layout scheme"
 msgstr "Trec'haoliñ evit arver ur c'henaozadur strishoc'h"
 
-#: src/file-manager/fm-icon-view.c:1728
+#: src/file-manager/fm-icon-view.c:1731
 msgid "Re_versed Order"
 msgstr "Urzh _tuginet"
 
-#: src/file-manager/fm-icon-view.c:1729
+#: src/file-manager/fm-icon-view.c:1732
 msgid "Display icons in the opposite order"
 msgstr "Diskouez an arlunioù en urzh tuginet"
 
-#: src/file-manager/fm-icon-view.c:1734
+#: src/file-manager/fm-icon-view.c:1737
 msgid "_Keep Aligned"
 msgstr "_Mirout desteudet"
 
-#: src/file-manager/fm-icon-view.c:1735
+#: src/file-manager/fm-icon-view.c:1738
 msgid "Keep icons lined up on a grid"
 msgstr "Mirout an arlunioù desteudet ouzh ur gael"
 
-#: src/file-manager/fm-icon-view.c:1745
+#: src/file-manager/fm-icon-view.c:1748
 msgid "_Manually"
 msgstr "Gant an _dorn"
 
-#: src/file-manager/fm-icon-view.c:1746
+#: src/file-manager/fm-icon-view.c:1749
 msgid "Leave icons wherever they are dropped"
 msgstr "Lezel an arlunioù el lec'h ma vezont laosket"
 
-#: src/file-manager/fm-icon-view.c:1751
+#: src/file-manager/fm-icon-view.c:1754
 msgid "By _Name"
 msgstr "Dre _anv"
 
-#: src/file-manager/fm-icon-view.c:1757
+#: src/file-manager/fm-icon-view.c:1760
 msgid "By _Size"
 msgstr "Dre _vent"
 
-#: src/file-manager/fm-icon-view.c:1763
+#: src/file-manager/fm-icon-view.c:1766
 msgid "By S_ize on Disk"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:1769
+#: src/file-manager/fm-icon-view.c:1772
 msgid "By _Type"
 msgstr "Dre _stumm"
 
-#: src/file-manager/fm-icon-view.c:1775
+#: src/file-manager/fm-icon-view.c:1778
 msgid "By Modification _Date"
 msgstr "Dre _zeiziad ar c'hemm"
 
-#: src/file-manager/fm-icon-view.c:1781
+#: src/file-manager/fm-icon-view.c:1784
 msgid "By _Emblems"
 msgstr "Dre _siell"
 
-#: src/file-manager/fm-icon-view.c:1787
+#: src/file-manager/fm-icon-view.c:1790
 msgid "By T_rash Time"
 msgstr "dre eu_r al lastez"
 
-#: src/file-manager/fm-icon-view.c:1793
+#: src/file-manager/fm-icon-view.c:1796
 msgid "By E_xtension"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:1794
+#: src/file-manager/fm-icon-view.c:1797
 msgid "Keep icons sorted by reverse extension segments in rows"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:1923
+#: src/file-manager/fm-icon-view.c:1926
 msgid "Restore Icon's Original Si_ze"
 msgstr "Adreiñ e _vent orin d'an arlun"
 
-#: src/file-manager/fm-icon-view.c:2405
+#: src/file-manager/fm-icon-view.c:2408
 #, c-format
 msgid "pointing at \"%s\""
 msgstr "o poentañ davit \"%s\""
 
 #. Translators: this is used in the view menu
-#: src/file-manager/fm-icon-view.c:3445
+#: src/file-manager/fm-icon-view.c:3540
 msgid "_Icons"
 msgstr "_Arlunioù"
 
-#: src/file-manager/fm-icon-view.c:3446
+#: src/file-manager/fm-icon-view.c:3541
 msgid "The icon view encountered an error."
 msgstr "Degouezhet ez eus bet ur fazi gant ar gwel dre arlunioù."
 
-#: src/file-manager/fm-icon-view.c:3447
+#: src/file-manager/fm-icon-view.c:3542
 msgid "The icon view encountered an error while starting up."
 msgstr ""
 "Degouezhet ez eus bet ur fazi gant ar gwel dre arlunioù e-pad ma oa o "
 "loc'hañ."
 
-#: src/file-manager/fm-icon-view.c:3448
+#: src/file-manager/fm-icon-view.c:3543
 msgid "Display this location with the icon view."
 msgstr "Skrammañ al lec'hiadur-mañ gant ar gwel dre arlunioù"
 
 #. Translators: this is used in the view menu
-#: src/file-manager/fm-icon-view.c:3460
+#: src/file-manager/fm-icon-view.c:3555
 msgid "_Compact"
 msgstr "_Fetis"
 
-#: src/file-manager/fm-icon-view.c:3461
+#: src/file-manager/fm-icon-view.c:3556
 msgid "The compact view encountered an error."
 msgstr "Degouezhet ez eus bet ur fazi gant ar gwel fetis."
 
-#: src/file-manager/fm-icon-view.c:3462
+#: src/file-manager/fm-icon-view.c:3557
 msgid "The compact view encountered an error while starting up."
 msgstr ""
 "Degouezhet ez eus bet ur fazi gant ar gwel fetis e-pad ma oa o loc'hañ."
 
-#: src/file-manager/fm-icon-view.c:3463
+#: src/file-manager/fm-icon-view.c:3558
 msgid "Display this location with the compact view."
 msgstr "Skrammañ al lec'hiadur-mañ dre ar gwel fetis."
 
@@ -7792,38 +7782,38 @@ msgstr "Skrammañ al lec'hiadur-mañ dre ar gwel fetis."
 msgid "(Empty)"
 msgstr "(Goullo)"
 
-#: src/file-manager/fm-list-view.c:2599
+#: src/file-manager/fm-list-view.c:2733
 #, c-format
 msgid "%s Visible Columns"
 msgstr "Bannoù hewel %s"
 
-#: src/file-manager/fm-list-view.c:2623
+#: src/file-manager/fm-list-view.c:2757
 msgid "Choose the order of information to appear in this folder:"
 msgstr "Dibab urzh an titouroù da ziskouez en teuliad-mañ :"
 
-#: src/file-manager/fm-list-view.c:2677
+#: src/file-manager/fm-list-view.c:2811
 msgid "Visible _Columns..."
 msgstr "_Bannoù hewel..."
 
-#: src/file-manager/fm-list-view.c:2678
+#: src/file-manager/fm-list-view.c:2812
 msgid "Select the columns visible in this folder"
 msgstr "Diuzañ ar bannoù hewel en teuliad-mañ"
 
 #. Translators: this is used in the view menu
-#: src/file-manager/fm-list-view.c:3539
+#: src/file-manager/fm-list-view.c:3673
 msgid "_List"
 msgstr "_Roll"
 
-#: src/file-manager/fm-list-view.c:3540
+#: src/file-manager/fm-list-view.c:3674
 msgid "The list view encountered an error."
 msgstr "Degouezhet ez eus bet ur fazi gant ar gwel dre roll."
 
-#: src/file-manager/fm-list-view.c:3541
+#: src/file-manager/fm-list-view.c:3675
 msgid "The list view encountered an error while starting up."
 msgstr ""
 "Degouezhet ez eus bet ur fazi gant ar gwel dre rolloù e-pad ma oa o loc'hañ."
 
-#: src/file-manager/fm-list-view.c:3542
+#: src/file-manager/fm-list-view.c:3676
 msgid "Display this location with the list view."
 msgstr "Skrammañ al lec'hiadur-mañ gant ar gwel dre roll"
 

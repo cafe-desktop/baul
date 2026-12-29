@@ -10,9 +10,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: baul 2.2.0\n"
+"Project-Id-Version: baul 2.3.0\n"
 "Report-Msgid-Bugs-To: https://cafe-desktop.org\n"
-"POT-Creation-Date: 2026-07-29 10:42+0200\n"
+"POT-Creation-Date: 2026-12-12 17:46+0100\n"
 "PO-Revision-Date: 2018-03-11 14:48+0000\n"
 "Last-Translator: BAgBAn <bagbanafzal@gmail.com>, 2019\n"
 "Language-Team: Urdu (https://www.transifex.com/cafe/teams/13566/ur/)\n"
@@ -456,21 +456,21 @@ msgid ""
 msgstr "چارس (chars) میں کرسر سے انتخاب کے متضاد کنارے کی حالت."
 
 #: eel/eel-editable-label.c:3092 libbaul-private/baul-clipboard.c:456
-#: src/file-manager/fm-directory-view.c:7422
-#: src/file-manager/fm-directory-view.c:7589
+#: src/file-manager/fm-directory-view.c:7537
+#: src/file-manager/fm-directory-view.c:7704
 #: src/file-manager/fm-tree-view.c:1317
 msgid "Cu_t"
 msgstr ""
 
 #: eel/eel-editable-label.c:3094 libbaul-private/baul-clipboard.c:461
-#: src/file-manager/fm-directory-view.c:7426
-#: src/file-manager/fm-directory-view.c:7593
+#: src/file-manager/fm-directory-view.c:7541
+#: src/file-manager/fm-directory-view.c:7708
 #: src/file-manager/fm-tree-view.c:1326
 msgid "_Copy"
 msgstr "_کاپی کریں"
 
 #: eel/eel-editable-label.c:3096 libbaul-private/baul-clipboard.c:466
-#: src/file-manager/fm-directory-view.c:7430
+#: src/file-manager/fm-directory-view.c:7545
 msgid "_Paste"
 msgstr ""
 
@@ -493,17 +493,17 @@ msgstr "مزید _تفصیلات دکھائیں"
 #: src/baul-connect-server-dialog.c:1119 src/baul-emblem-sidebar.c:295
 #: src/baul-emblem-sidebar.c:550 src/baul-location-dialog.c:199
 #: src/baul-property-browser.c:1118 src/baul-property-browser.c:1198
-#: src/file-manager/fm-directory-view.c:1215
-#: src/file-manager/fm-directory-view.c:1366
-#: src/file-manager/fm-directory-view.c:7070
-#: src/file-manager/fm-directory-view.c:10409
+#: src/file-manager/fm-directory-view.c:1216
+#: src/file-manager/fm-directory-view.c:1367
+#: src/file-manager/fm-directory-view.c:7185
+#: src/file-manager/fm-directory-view.c:10524
 msgid "_Cancel"
 msgstr "_ملتوی"
 
 #: eel/eel-stock-dialogs.c:241 libbaul-private/baul-open-with-dialog.c:986
 #: src/baul-location-dialog.c:204 src/baul-places-sidebar.c:2697
-#: src/file-manager/fm-directory-view.c:7386
-#: src/file-manager/fm-directory-view.c:8913
+#: src/file-manager/fm-directory-view.c:7501
+#: src/file-manager/fm-directory-view.c:9028
 #: src/file-manager/fm-tree-view.c:1277
 msgid "_Open"
 msgstr "_کھولیں"
@@ -521,7 +521,7 @@ msgstr "آپ ملتوی کے بٹن پر کلک کر کے اس عمل کو رو�
 #: libbaul-private/baul-mime-actions.c:1386 src/baul-emblem-sidebar.c:300
 #: src/baul-emblem-sidebar.c:555 src/baul-property-browser.c:1123
 #: src/baul-property-browser.c:1203 src/baul-query-editor.c:780
-#: src/file-manager/fm-directory-view.c:1220
+#: src/file-manager/fm-directory-view.c:1221
 msgid "_OK"
 msgstr ""
 
@@ -636,17 +636,17 @@ msgid "_Always perform this action"
 msgstr "_ہمیشہ یہی عمل انجام دیں"
 
 #: libbaul-private/baul-autorun.c:1171 src/baul-places-sidebar.c:2754
-#: src/file-manager/fm-directory-view.c:7513
-#: src/file-manager/fm-directory-view.c:7541
-#: src/file-manager/fm-directory-view.c:7622
+#: src/file-manager/fm-directory-view.c:7628
+#: src/file-manager/fm-directory-view.c:7656
+#: src/file-manager/fm-directory-view.c:7737
 #: src/file-manager/fm-tree-view.c:1375
 msgid "_Eject"
 msgstr "_نکالیں"
 
 #: libbaul-private/baul-autorun.c:1186 src/baul-places-sidebar.c:2747
-#: src/file-manager/fm-directory-view.c:7509
-#: src/file-manager/fm-directory-view.c:7537
-#: src/file-manager/fm-directory-view.c:7618
+#: src/file-manager/fm-directory-view.c:7624
+#: src/file-manager/fm-directory-view.c:7652
+#: src/file-manager/fm-directory-view.c:7733
 #: src/file-manager/fm-tree-view.c:1366
 msgid "_Unmount"
 msgstr "_ان ماؤنٹ کریں"
@@ -664,7 +664,7 @@ msgid "Paste the text stored on the clipboard"
 msgstr "کلپ بورڈ پر ذخیرہ کردہ متن پیسٹ کریں"
 
 #: libbaul-private/baul-clipboard.c:471
-#: src/file-manager/fm-directory-view.c:7442
+#: src/file-manager/fm-directory-view.c:7557
 msgid "Select _All"
 msgstr "منتخب _تمام"
 
@@ -686,7 +686,7 @@ msgstr "_طے شدہ استعمال کریں"
 
 #: libbaul-private/baul-column-utilities.c:46
 #: libbaul-private/baul-mime-application-chooser.c:276
-#: src/file-manager/fm-list-view.c:1837
+#: src/file-manager/fm-list-view.c:1971
 msgid "Name"
 msgstr "نام"
 
@@ -869,8 +869,8 @@ msgid "Set as _Background"
 msgstr "بطور _پس منظر مرتب کریں"
 
 #: libbaul-private/baul-dnd.c:823 libbaul-private/baul-dnd.c:876
-#: libbaul-private/baul-progress-info.c:849
-#: libbaul-private/baul-progress-info.c:850
+#: libbaul-private/baul-progress-info.c:691
+#: libbaul-private/baul-progress-info.c:692
 msgid "Cancel"
 msgstr "ملتوی"
 
@@ -1093,7 +1093,7 @@ msgstr "گروہ مرتب کرنے کی اجازت نہیں"
 msgid "Specified group '%s' doesn't exist"
 msgstr "متعین کردہ گروہ '%s' موجود نہیں"
 
-#: libbaul-private/baul-file.c:6207 src/file-manager/fm-directory-view.c:2393
+#: libbaul-private/baul-file.c:6207 src/file-manager/fm-directory-view.c:2394
 #, c-format
 msgid "%'u item"
 msgid_plural "%'u items"
@@ -1153,7 +1153,7 @@ msgid "link"
 msgstr "ربط"
 
 #: libbaul-private/baul-file.c:6786 libbaul-private/baul-file-operations.c:406
-#: src/file-manager/fm-directory-view.c:10655
+#: src/file-manager/fm-directory-view.c:10770
 #, c-format
 msgid "Link to %s"
 msgstr "ربط تا %s"
@@ -1319,9 +1319,9 @@ msgid "_Retry"
 msgstr "_دوبارہ کوشش کریں"
 
 #: libbaul-private/baul-file-operations.c:187 src/baul-emblem-sidebar.c:380
-#: src/file-manager/fm-directory-view.c:7474
-#: src/file-manager/fm-directory-view.c:7606
-#: src/file-manager/fm-directory-view.c:9065
+#: src/file-manager/fm-directory-view.c:7589
+#: src/file-manager/fm-directory-view.c:7721
+#: src/file-manager/fm-directory-view.c:9180
 #: src/file-manager/fm-tree-view.c:1355
 msgid "_Delete"
 msgstr "_حذف کریں"
@@ -1505,11 +1505,11 @@ msgstr " ("
 msgid " (%'d"
 msgstr " (%'d"
 
-#: libbaul-private/baul-file-operations.c:1375
+#: libbaul-private/baul-file-operations.c:1384
 msgid "Are you sure you want to permanently delete \"%B\" from the trash?"
 msgstr "کیا آپ واقعی \"%B\" کو ردی سے ہمیشہ کے لیے حذف کرنا چاہتے ہیں؟"
 
-#: libbaul-private/baul-file-operations.c:1378
+#: libbaul-private/baul-file-operations.c:1387
 #, c-format
 msgid ""
 "Are you sure you want to permanently delete the %'d selected item from the "
@@ -1520,30 +1520,30 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:1388
-#: libbaul-private/baul-file-operations.c:1454
+#: libbaul-private/baul-file-operations.c:1397
+#: libbaul-private/baul-file-operations.c:1463
 msgid "If you delete an item, it will be permanently lost."
 msgstr "اگر آپ نے اس عنصر کو حذف کیا تو یہ ہمیشہ کے لیے ضائع ہوجائے گا."
 
-#: libbaul-private/baul-file-operations.c:1408
+#: libbaul-private/baul-file-operations.c:1417
 msgid "Empty all items from Trash?"
 msgstr "کیا ردی سے تمام عناصر حذف کردیے جائیں؟"
 
-#: libbaul-private/baul-file-operations.c:1412
+#: libbaul-private/baul-file-operations.c:1421
 msgid "All items in the Trash will be permanently deleted."
 msgstr "ردی کے تمام عناصر مستقل طور پر حذف کردیے جائیں گے."
 
-#: libbaul-private/baul-file-operations.c:1415
-#: libbaul-private/baul-file-operations.c:2353 src/baul-places-sidebar.c:2791
+#: libbaul-private/baul-file-operations.c:1424
+#: libbaul-private/baul-file-operations.c:2361 src/baul-places-sidebar.c:2791
 #: src/baul-trash-bar.c:196
 msgid "Empty _Trash"
 msgstr "_ردی خالی کریں"
 
-#: libbaul-private/baul-file-operations.c:1442
+#: libbaul-private/baul-file-operations.c:1451
 msgid "Are you sure you want to permanently delete \"%B\"?"
 msgstr "کیا آپ واقعی \"%B\" کو ہمیشہ کے لیے حذف کرنا چاہتے ہیں؟"
 
-#: libbaul-private/baul-file-operations.c:1445
+#: libbaul-private/baul-file-operations.c:1454
 #, c-format
 msgid "Are you sure you want to permanently delete the %'d selected item?"
 msgid_plural ""
@@ -1551,54 +1551,54 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:1484
+#: libbaul-private/baul-file-operations.c:1493
 msgid "Are you sure you want to trash \"%B\"?"
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:1487
+#: libbaul-private/baul-file-operations.c:1496
 #, c-format
 msgid "Are you sure you want to trash the %'d selected item?"
 msgid_plural "Are you sure you want to trash the %'d selected items?"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:1496
+#: libbaul-private/baul-file-operations.c:1505
 msgid "Items moved to the trash may be recovered until the trash is emptied."
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:1499
+#: libbaul-private/baul-file-operations.c:1508
 msgid "Move to _Trash"
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:1529
+#: libbaul-private/baul-file-operations.c:1539
 #, c-format
 msgid "%'d file left to delete"
 msgid_plural "%'d files left to delete"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:1535
+#: libbaul-private/baul-file-operations.c:1545
 msgid "Deleting files"
 msgstr "فائلیں حذف کی جارہی ہیں"
 
 #. Translators: %T will expand to a time like "2 minutes".
 #. * The singular/plural form will be used depending on the remaining time (i.e. the %T argument).
 #.
-#: libbaul-private/baul-file-operations.c:1552
+#: libbaul-private/baul-file-operations.c:1562
 msgid "%T left"
 msgid_plural "%T left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:1620
-#: libbaul-private/baul-file-operations.c:1654
-#: libbaul-private/baul-file-operations.c:1693
-#: libbaul-private/baul-file-operations.c:1770
-#: libbaul-private/baul-file-operations.c:2599
+#: libbaul-private/baul-file-operations.c:1630
+#: libbaul-private/baul-file-operations.c:1664
+#: libbaul-private/baul-file-operations.c:1703
+#: libbaul-private/baul-file-operations.c:1780
+#: libbaul-private/baul-file-operations.c:2607
 msgid "Error while deleting."
 msgstr "حذف کرنے کے دوران غلطی."
 
-#: libbaul-private/baul-file-operations.c:1624
+#: libbaul-private/baul-file-operations.c:1634
 msgid ""
 "Files in the folder \"%B\" cannot be deleted because you do not have "
 "permissions to see them."
@@ -1606,19 +1606,19 @@ msgstr ""
 "فولڈر \"%B\" میں موجود فائلیں حذف نہیں کی جاسکتیں کیونکہ آپ کے پاس انہیں "
 "دیکھنے کے اجازے نہیں ہیں."
 
-#: libbaul-private/baul-file-operations.c:1627
-#: libbaul-private/baul-file-operations.c:2659
-#: libbaul-private/baul-file-operations.c:3654
+#: libbaul-private/baul-file-operations.c:1637
+#: libbaul-private/baul-file-operations.c:2667
+#: libbaul-private/baul-file-operations.c:3877
 msgid ""
 "There was an error getting information about the files in the folder \"%B\"."
 msgstr "فولڈر \"%B\" میں موجود فائلوں کے بارے میں معلومات حاصل کرنے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:1636
-#: libbaul-private/baul-file-operations.c:3663
+#: libbaul-private/baul-file-operations.c:1646
+#: libbaul-private/baul-file-operations.c:3886
 msgid "_Skip files"
 msgstr "فائلیں _پھلانگیں"
 
-#: libbaul-private/baul-file-operations.c:1657
+#: libbaul-private/baul-file-operations.c:1667
 msgid ""
 "The folder \"%B\" cannot be deleted because you do not have permissions to "
 "read it."
@@ -1626,70 +1626,70 @@ msgstr ""
 "فولڈر \"%B\" حذف نہیں کیا جاسکتا کیونکہ آپ کے پاس اسے پڑھنے کے اجازے نہیں "
 "ہیں."
 
-#: libbaul-private/baul-file-operations.c:1660
-#: libbaul-private/baul-file-operations.c:2698
-#: libbaul-private/baul-file-operations.c:3699
+#: libbaul-private/baul-file-operations.c:1670
+#: libbaul-private/baul-file-operations.c:2706
+#: libbaul-private/baul-file-operations.c:3922
 msgid "There was an error reading the folder \"%B\"."
 msgstr "فولڈر \"%B\" کو پڑھنے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:1694
+#: libbaul-private/baul-file-operations.c:1704
 msgid "Could not remove the folder %B."
 msgstr "فولڈر %B حذف نہیں کیا جاسکتا."
 
-#: libbaul-private/baul-file-operations.c:1771
+#: libbaul-private/baul-file-operations.c:1781
 msgid "There was an error deleting %B."
 msgstr "%B کو حذف کرنے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:1851
+#: libbaul-private/baul-file-operations.c:1861
 msgid "Moving files to trash"
 msgstr "فائلیں ردی میں منتقل کی جارہی ہیں"
 
-#: libbaul-private/baul-file-operations.c:1853
+#: libbaul-private/baul-file-operations.c:1863
 #, c-format
 msgid "%'d file left to trash"
 msgid_plural "%'d files left to trash"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:1910
+#: libbaul-private/baul-file-operations.c:1918
 msgid "Cannot move file to trash, do you want to delete immediately?"
 msgstr ""
 "فائل ردی میں منتقل نہیں کی جاسکتی، کیا آپ اسے فوری طور پر حذف کرنا چاہتے ہیں؟"
 
-#: libbaul-private/baul-file-operations.c:1911
+#: libbaul-private/baul-file-operations.c:1919
 msgid "The file \"%B\" cannot be moved to the trash."
 msgstr "فائل \"%B\" ردی میں منتقل نہیں کی جاسکتی."
 
-#: libbaul-private/baul-file-operations.c:2096
+#: libbaul-private/baul-file-operations.c:2104
 msgid "Trashing Files"
 msgstr "فائلیں ردی زدہ کی جارہی ہیں"
 
-#: libbaul-private/baul-file-operations.c:2098
+#: libbaul-private/baul-file-operations.c:2106
 msgid "Deleting Files"
 msgstr "فائلیں حذف کی جارہی ہیں"
 
-#: libbaul-private/baul-file-operations.c:2163 src/baul-places-sidebar.c:2266
+#: libbaul-private/baul-file-operations.c:2171 src/baul-places-sidebar.c:2266
 #: src/baul-places-sidebar.c:2302
 msgid "It is now safe to remove the drive"
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:2176
+#: libbaul-private/baul-file-operations.c:2184
 msgid "Unable to eject %V"
 msgstr "%V کو نکالنے سے قاصر"
 
-#: libbaul-private/baul-file-operations.c:2178
+#: libbaul-private/baul-file-operations.c:2186
 msgid "Unable to unmount %V"
 msgstr "%V کو ماؤنٹ کرنے سے قاصر"
 
-#: libbaul-private/baul-file-operations.c:2214 src/baul-places-sidebar.c:2336
+#: libbaul-private/baul-file-operations.c:2222 src/baul-places-sidebar.c:2336
 msgid "Writing data to the drive -- do not unplug"
 msgstr ""
 
-#: libbaul-private/baul-file-operations.c:2338
+#: libbaul-private/baul-file-operations.c:2346
 msgid "Do you want to empty the trash before you unmount?"
 msgstr "کیا آپ ان ماؤنٹ کرنے سے پہلے ردی خالی کرنا چاہتے ہیں؟"
 
-#: libbaul-private/baul-file-operations.c:2340
+#: libbaul-private/baul-file-operations.c:2348
 msgid ""
 "In order to regain the free space on this volume the trash must be emptied. "
 "All trashed items on the volume will be permanently lost."
@@ -1697,61 +1697,61 @@ msgstr ""
 "حُجم پر خالی جگہ کے حصول کے لیے لازم ہے کہ ردی خالی کردی جائے. حُجم پر تمام "
 "حذف شدہ عناصر ہمیشہ کے لیے ضائع ہوجائیں گے."
 
-#: libbaul-private/baul-file-operations.c:2347
+#: libbaul-private/baul-file-operations.c:2355
 msgid "Do _not Empty Trash"
 msgstr "ردی خالی _مت کریں"
 
-#: libbaul-private/baul-file-operations.c:2468
+#: libbaul-private/baul-file-operations.c:2476
 #, c-format
 msgid "Unable to mount %s"
 msgstr "%s کو ماؤنٹ نہیں کیا جاسکتا"
 
-#: libbaul-private/baul-file-operations.c:2546
+#: libbaul-private/baul-file-operations.c:2554
 #, c-format
 msgid "Preparing to copy %'d file (%S)"
 msgid_plural "Preparing to copy %'d files (%S)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:2552
+#: libbaul-private/baul-file-operations.c:2560
 #, c-format
 msgid "Preparing to move %'d file (%S)"
 msgid_plural "Preparing to move %'d files (%S)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:2558
+#: libbaul-private/baul-file-operations.c:2566
 #, c-format
 msgid "Preparing to delete %'d file (%S)"
 msgid_plural "Preparing to delete %'d files (%S)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:2564
+#: libbaul-private/baul-file-operations.c:2572
 #, c-format
 msgid "Preparing to trash %'d file"
 msgid_plural "Preparing to trash %'d files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:2595
-#: libbaul-private/baul-file-operations.c:3506
-#: libbaul-private/baul-file-operations.c:3646
-#: libbaul-private/baul-file-operations.c:3691
+#: libbaul-private/baul-file-operations.c:2603
+#: libbaul-private/baul-file-operations.c:3740
+#: libbaul-private/baul-file-operations.c:3869
+#: libbaul-private/baul-file-operations.c:3914
 msgid "Error while copying."
 msgstr "کاپی کرتے وقت غلطی."
 
-#: libbaul-private/baul-file-operations.c:2597
-#: libbaul-private/baul-file-operations.c:3644
-#: libbaul-private/baul-file-operations.c:3689
+#: libbaul-private/baul-file-operations.c:2605
+#: libbaul-private/baul-file-operations.c:3867
+#: libbaul-private/baul-file-operations.c:3912
 msgid "Error while moving."
 msgstr "منتقل کرتے وقت غلطی."
 
-#: libbaul-private/baul-file-operations.c:2601
+#: libbaul-private/baul-file-operations.c:2609
 msgid "Error while moving files to trash."
 msgstr "ردی میں فائلیں منتقل کرتے وقت غلطی."
 
-#: libbaul-private/baul-file-operations.c:2656
+#: libbaul-private/baul-file-operations.c:2664
 msgid ""
 "Files in the folder \"%B\" cannot be handled because you do not have "
 "permissions to see them."
@@ -1759,7 +1759,7 @@ msgstr ""
 "فولڈر \"%B\" میں موجود فائلیں ہینڈل نہیں کی جاسکتیں کیونکہ آپ کے پاس انہیں "
 "دیکھنے کے اجازے نہیں ہیں."
 
-#: libbaul-private/baul-file-operations.c:2695
+#: libbaul-private/baul-file-operations.c:2703
 msgid ""
 "The folder \"%B\" cannot be handled because you do not have permissions to "
 "read it."
@@ -1767,7 +1767,7 @@ msgstr ""
 "فولڈر \"%B\" ہینڈل نہیں کیا جاسکتا کیونکہ آپ کے پاس اسے پڑھنے کے اجازے نہیں "
 "ہیں."
 
-#: libbaul-private/baul-file-operations.c:2773
+#: libbaul-private/baul-file-operations.c:2781
 msgid ""
 "The file \"%B\" cannot be handled because you do not have permissions to "
 "read it."
@@ -1775,112 +1775,123 @@ msgstr ""
 "فائل \"%B\" ہینڈل نہیں کی جاسکتی کیونکہ آپ کے پاس اسے پڑھنے کے اجازے نہیں "
 "ہیں."
 
-#: libbaul-private/baul-file-operations.c:2776
+#: libbaul-private/baul-file-operations.c:2784
 msgid "There was an error getting information about \"%B\"."
 msgstr "\"%B\" کے بارے میں معلومات حاصل کرنے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:2876
-#: libbaul-private/baul-file-operations.c:2918
-#: libbaul-private/baul-file-operations.c:2951
-#: libbaul-private/baul-file-operations.c:2981
+#: libbaul-private/baul-file-operations.c:3087
+#: libbaul-private/baul-file-operations.c:3129
+#: libbaul-private/baul-file-operations.c:3177
+#: libbaul-private/baul-file-operations.c:3215
 msgid "Error while copying to \"%B\"."
 msgstr "\"%B\" کو کاپی کرتے وقت غلطی."
 
-#: libbaul-private/baul-file-operations.c:2880
+#: libbaul-private/baul-file-operations.c:3091
 msgid "You do not have permissions to access the destination folder."
 msgstr "سمت فولڈر تک رسائی کے لیے آپ کے پاس اجازے نہیں ہیں."
 
-#: libbaul-private/baul-file-operations.c:2882
+#: libbaul-private/baul-file-operations.c:3093
 msgid "There was an error getting information about the destination."
 msgstr "سمت کی معلومات حاصل کرنے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:2919
+#: libbaul-private/baul-file-operations.c:3130
 msgid "The destination is not a folder."
 msgstr "سمت فولڈر نہیں ہے."
 
-#: libbaul-private/baul-file-operations.c:2952
+#: libbaul-private/baul-file-operations.c:3178
 msgid ""
 "There is not enough space on the destination. Try to remove files to make "
 "space."
 msgstr ""
 "سمت میں کافی جگہ نہیں ہے. جگہ بنانے کے لیے کچھ فائلیں حذف کرنے کی کوشش کریں."
 
-#: libbaul-private/baul-file-operations.c:2954
+#: libbaul-private/baul-file-operations.c:3181
+#, c-format
+msgid ""
+"There is %S available, but %S is required.\n"
+"%S of that is needed by the other operation in progress."
+msgid_plural ""
+"There is %S available, but %S is required.\n"
+"%S of that is needed by the other %'d operations in progress."
+msgstr[0] ""
+msgstr[1] ""
+
+#: libbaul-private/baul-file-operations.c:3189
 #, c-format
 msgid "There is %S available, but %S is required."
 msgstr "فقط %S دستیاب ہے، جبکہ %S کی ضرورت ہے."
 
-#: libbaul-private/baul-file-operations.c:2982
+#: libbaul-private/baul-file-operations.c:3216
 msgid "The destination is read-only."
 msgstr "سمت صرف پڑھنے کے لیے ہے."
 
-#: libbaul-private/baul-file-operations.c:3040
+#: libbaul-private/baul-file-operations.c:3274
 msgid "Moving \"%B\" to \"%B\""
 msgstr "منتقل کیا جارہا ہے \"%B\" کو تا \"%B\""
 
-#: libbaul-private/baul-file-operations.c:3041
+#: libbaul-private/baul-file-operations.c:3275
 msgid "Copying \"%B\" to \"%B\""
 msgstr "کاپی کیا جارہا ہے \"%B\" کو تا \"%B\""
 
-#: libbaul-private/baul-file-operations.c:3046
+#: libbaul-private/baul-file-operations.c:3280
 msgid "Duplicating \"%B\""
 msgstr "\"%B\" کی نقل بنائی جارہی ہے"
 
-#: libbaul-private/baul-file-operations.c:3054
+#: libbaul-private/baul-file-operations.c:3288
 msgid "Moving %'d file (in \"%B\") to \"%B\""
 msgid_plural "Moving %'d files (in \"%B\") to \"%B\""
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:3058
+#: libbaul-private/baul-file-operations.c:3292
 msgid "Copying %'d file (in \"%B\") to \"%B\""
 msgid_plural "Copying %'d files (in \"%B\") to \"%B\""
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:3066
+#: libbaul-private/baul-file-operations.c:3300
 msgid "Duplicating %'d file (in \"%B\")"
 msgid_plural "Duplicating %'d files (in \"%B\")"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:3076
+#: libbaul-private/baul-file-operations.c:3310
 msgid "Moving %'d file to \"%B\""
 msgid_plural "Moving %'d files to \"%B\""
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:3080
+#: libbaul-private/baul-file-operations.c:3314
 msgid "Copying %'d file to \"%B\""
 msgid_plural "Copying %'d files to \"%B\""
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:3086
+#: libbaul-private/baul-file-operations.c:3320
 #, c-format
 msgid "Duplicating %'d file"
 msgid_plural "Duplicating %'d files"
 msgstr[0] ""
 msgstr[1] ""
 
-#. Translators: %S will expand to a size like "2 bytes" or "3 MB", so something like "4 kb of 4 MB"
-#: libbaul-private/baul-file-operations.c:3106
-#, c-format
-msgid "%S of %S"
-msgstr "%S برائے %S"
-
 #. Translators: %S will expand to a size like "2 bytes" or "3 MB", %T to a time duration like
 #. * "2 minutes". So the whole thing will be something like "2 kb of 4 MB -- 2 hours left (4kb/sec)"
 #. *
 #. * The singular/plural form will be used depending on the remaining time (i.e. the %T argument).
 #.
-#: libbaul-private/baul-file-operations.c:3119
+#: libbaul-private/baul-file-operations.c:3348
 msgid "%S of %S — %T left (%S/sec)"
 msgid_plural "%S of %S — %T left (%S/sec)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:3510
+#. Translators: %S will expand to a size like "2 bytes" or "3 MB", so something like "4 kb of 4 MB"
+#: libbaul-private/baul-file-operations.c:3359
+#, c-format
+msgid "%S of %S"
+msgstr "%S برائے %S"
+
+#: libbaul-private/baul-file-operations.c:3744
 msgid ""
 "The folder \"%B\" cannot be copied because you do not have permissions to "
 "create it in the destination."
@@ -1888,11 +1899,11 @@ msgstr ""
 "فولڈر \"%B\" کاپی نہیں کیا جاسکتا کیونکہ سمت (جہاں آپ کاپی کر رہے ہیں) میں "
 "آپ کو اسے بنانے کی اجازت نہیں ہے."
 
-#: libbaul-private/baul-file-operations.c:3513
+#: libbaul-private/baul-file-operations.c:3747
 msgid "There was an error creating the folder \"%B\"."
 msgstr "فولڈر \"%B\" بنانے میں غلطی تھی."
 
-#: libbaul-private/baul-file-operations.c:3651
+#: libbaul-private/baul-file-operations.c:3874
 msgid ""
 "Files in the folder \"%B\" cannot be copied because you do not have "
 "permissions to see them."
@@ -1900,7 +1911,7 @@ msgstr ""
 "فولڈر \"%B\" میں موجود فائلیں کاپی نہیں کی جاسکتیں کیونکہ آپ کو انہیں دیکھنے "
 "کی اجازت نہیں ہے."
 
-#: libbaul-private/baul-file-operations.c:3696
+#: libbaul-private/baul-file-operations.c:3919
 msgid ""
 "The folder \"%B\" cannot be copied because you do not have permissions to "
 "read it."
@@ -1908,157 +1919,157 @@ msgstr ""
 "فولڈر \"%B\" کاپی نہیں کیا جاسکتا کیونکہ آپ کے پاس اسے پڑھنے کے اجازے نہیں "
 "ہیں."
 
-#: libbaul-private/baul-file-operations.c:3741
-#: libbaul-private/baul-file-operations.c:4442
-#: libbaul-private/baul-file-operations.c:5037
+#: libbaul-private/baul-file-operations.c:3964
+#: libbaul-private/baul-file-operations.c:4826
+#: libbaul-private/baul-file-operations.c:5399
 msgid "Error while moving \"%B\"."
 msgstr "\"%B\" کو منتقل کرتے وقت غلطی."
 
-#: libbaul-private/baul-file-operations.c:3742
+#: libbaul-private/baul-file-operations.c:3965
 msgid "Could not remove the source folder."
 msgstr "مصدر فولڈر حذف نہیں کیا جاسکتا."
 
-#: libbaul-private/baul-file-operations.c:3827
-#: libbaul-private/baul-file-operations.c:3868
-#: libbaul-private/baul-file-operations.c:4444
-#: libbaul-private/baul-file-operations.c:4516
+#: libbaul-private/baul-file-operations.c:4050
+#: libbaul-private/baul-file-operations.c:4091
+#: libbaul-private/baul-file-operations.c:4828
+#: libbaul-private/baul-file-operations.c:4899
 msgid "Error while copying \"%B\"."
 msgstr "\"%B\" کو کاپی کرتے وقت غلطی."
 
-#: libbaul-private/baul-file-operations.c:3828
+#: libbaul-private/baul-file-operations.c:4051
 #, c-format
 msgid "Could not remove files from the already existing folder %F."
 msgstr "پہلے سے موجود فولڈر %F میں سے فائلیں حذف نہیں کی جاسکتیں."
 
-#: libbaul-private/baul-file-operations.c:3869
+#: libbaul-private/baul-file-operations.c:4092
 #, c-format
 msgid "Could not remove the already existing file %F."
 msgstr "پہلے سے موجود فائل %F کو حذف نہیں کیا جاسکتا."
 
-#: libbaul-private/baul-file-operations.c:4188
-#: libbaul-private/baul-file-operations.c:4883
+#: libbaul-private/baul-file-operations.c:4531
+#: libbaul-private/baul-file-operations.c:5246
 msgid "You cannot move a folder into itself."
 msgstr "آپ فولڈر کو اس کے اوپر منتقل نہیں کر سکتے."
 
-#: libbaul-private/baul-file-operations.c:4189
-#: libbaul-private/baul-file-operations.c:4884
+#: libbaul-private/baul-file-operations.c:4532
+#: libbaul-private/baul-file-operations.c:5247
 msgid "You cannot copy a folder into itself."
 msgstr "آپ فولڈر کو اس کے اوپر کاپی نہیں کر سکتے."
 
-#: libbaul-private/baul-file-operations.c:4190
-#: libbaul-private/baul-file-operations.c:4885
+#: libbaul-private/baul-file-operations.c:4533
+#: libbaul-private/baul-file-operations.c:5248
 msgid "The destination folder is inside the source folder."
 msgstr "سمت فولڈر مصدر فولڈر کے اندر ہے."
 
-#: libbaul-private/baul-file-operations.c:4221
+#: libbaul-private/baul-file-operations.c:4564
 msgid "You cannot move a file over itself."
 msgstr "آپ فائل کو اس کے خود پر منتقل نہیں کر سکتے."
 
-#: libbaul-private/baul-file-operations.c:4222
+#: libbaul-private/baul-file-operations.c:4565
 msgid "You cannot copy a file over itself."
 msgstr "آپ فائل کو اس کے خود پر کاپی نہیں کر سکتے."
 
-#: libbaul-private/baul-file-operations.c:4223
+#: libbaul-private/baul-file-operations.c:4566
 msgid "The source file would be overwritten by the destination."
 msgstr "مصدر فائل سمت سے دوبارہ لکھ دی جانی چاہیے تھی."
 
-#: libbaul-private/baul-file-operations.c:4446
+#: libbaul-private/baul-file-operations.c:4830
 #, c-format
 msgid "Could not remove the already existing file with the same name in %F."
 msgstr "%F میں پہلے سے موجود ایک ہی نام کی فائل کو حذف نہیں کیا جاسکتا."
 
-#: libbaul-private/baul-file-operations.c:4517
+#: libbaul-private/baul-file-operations.c:4900
 #, c-format
 msgid "There was an error copying the file into %F."
 msgstr "فائل %F میں کاپی کرنے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:4764
+#: libbaul-private/baul-file-operations.c:5127
 msgid "Copying Files"
 msgstr "فائلیں کاپی کی جارہی ہیں"
 
-#: libbaul-private/baul-file-operations.c:4793
+#: libbaul-private/baul-file-operations.c:5156
 msgid "Preparing to Move to \"%B\""
 msgstr "تیاری برائے منتقلی تا \"%B\""
 
-#: libbaul-private/baul-file-operations.c:4797
+#: libbaul-private/baul-file-operations.c:5160
 #, c-format
 msgid "Preparing to move %'d file"
 msgid_plural "Preparing to move %'d files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:5038
+#: libbaul-private/baul-file-operations.c:5400
 #, c-format
 msgid "There was an error moving the file into %F."
 msgstr "فائل کو %F منتقل کرنے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:5309
+#: libbaul-private/baul-file-operations.c:5669
 msgid "Moving Files"
 msgstr "فائلیں منتقل کی جارہی ہیں"
 
-#: libbaul-private/baul-file-operations.c:5340
+#: libbaul-private/baul-file-operations.c:5700
 msgid "Creating links in \"%B\""
 msgstr "\"%B\" میں ربط بنائے جارہے ہیں"
 
-#: libbaul-private/baul-file-operations.c:5344
+#: libbaul-private/baul-file-operations.c:5704
 #, c-format
 msgid "Making link to %'d file"
 msgid_plural "Making links to %'d files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-file-operations.c:5476
+#: libbaul-private/baul-file-operations.c:5836
 msgid "Error while creating link to %B."
 msgstr "ربط بنانے میں غلطی تا %B"
 
-#: libbaul-private/baul-file-operations.c:5478
+#: libbaul-private/baul-file-operations.c:5838
 msgid "Symbolic links only supported for local files"
 msgstr "علامتی روابط کی معاونت فقط مقامی فائلوں کے لیے ہے."
 
-#: libbaul-private/baul-file-operations.c:5481
+#: libbaul-private/baul-file-operations.c:5841
 msgid "The target doesn't support symbolic links."
 msgstr "ہدف علامتی روابط کی معاونت نہیں رکھتا."
 
-#: libbaul-private/baul-file-operations.c:5484
+#: libbaul-private/baul-file-operations.c:5844
 #, c-format
 msgid "There was an error creating the symlink in %F."
 msgstr "%F میں علامتی ربط بنانے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:5801
+#: libbaul-private/baul-file-operations.c:6157
 msgid "Setting permissions"
 msgstr "اجازے مرتب کیے جارہے ہیں"
 
 #. Translators: the initial name of a new folder
-#: libbaul-private/baul-file-operations.c:6062
+#: libbaul-private/baul-file-operations.c:6418
 msgid "untitled folder"
 msgstr "بے عُنوان فولڈر"
 
 #. Translators: the initial name of a new empty file
-#: libbaul-private/baul-file-operations.c:6070
+#: libbaul-private/baul-file-operations.c:6426
 msgid "new file"
 msgstr "نئی فائل"
 
-#: libbaul-private/baul-file-operations.c:6242
+#: libbaul-private/baul-file-operations.c:6597
 msgid "Error while creating directory %B."
 msgstr "ڈائریکٹری بنانے میں غلطی %B."
 
-#: libbaul-private/baul-file-operations.c:6244
+#: libbaul-private/baul-file-operations.c:6599
 msgid "Error while creating file %B."
 msgstr "فائل %B بنانے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:6246
+#: libbaul-private/baul-file-operations.c:6601
 #, c-format
 msgid "There was an error creating the directory in %F."
 msgstr "%F میں ڈائریکٹری بنانے میں غلطی."
 
-#: libbaul-private/baul-file-operations.c:6525
+#: libbaul-private/baul-file-operations.c:6879
 msgid "Emptying Trash"
 msgstr "ردی خالی کی جارہی ہے"
 
-#: libbaul-private/baul-file-operations.c:6574
-#: libbaul-private/baul-file-operations.c:6615
-#: libbaul-private/baul-file-operations.c:6650
-#: libbaul-private/baul-file-operations.c:6685
+#: libbaul-private/baul-file-operations.c:6926
+#: libbaul-private/baul-file-operations.c:6967
+#: libbaul-private/baul-file-operations.c:7002
+#: libbaul-private/baul-file-operations.c:7037
 msgid "Unable to mark launcher trusted (executable)"
 msgstr "لانچر کو بطور معتبر (قابلِ نفاذ) نشان زد کرنے سے قاصر"
 
@@ -2071,7 +2082,7 @@ msgstr "\"%s\" کے اصل مقام کا تعین نہیں ہوسکا"
 msgid "The item cannot be restored from trash"
 msgstr "عنصر ردی سے بحال نہیں ہوسکتا"
 
-#: libbaul-private/baul-icon-container.c:2921
+#: libbaul-private/baul-icon-container.c:2926
 msgid "The selection rectangle"
 msgstr "انتخاب کا مستطیل"
 
@@ -2095,10 +2106,10 @@ msgid "This link cannot be used, because its target \"%s\" doesn't exist."
 msgstr "یہ ربط استعمال نہیں ہوسکتا کیونکہ اس کا ہدف \"%s\" اب موجود نہیں رہا."
 
 #: libbaul-private/baul-mime-actions.c:751
-#: src/file-manager/fm-directory-view.c:7470
-#: src/file-manager/fm-directory-view.c:7602
-#: src/file-manager/fm-directory-view.c:8711
-#: src/file-manager/fm-directory-view.c:9044
+#: src/file-manager/fm-directory-view.c:7585
+#: src/file-manager/fm-directory-view.c:7717
+#: src/file-manager/fm-directory-view.c:8826
+#: src/file-manager/fm-directory-view.c:9159
 #: src/file-manager/fm-tree-view.c:1346
 msgid "Mo_ve to Trash"
 msgstr "ردی میں _منتقل کریں"
@@ -2126,7 +2137,7 @@ msgid "_Run"
 msgstr "_چلائیں"
 
 #: libbaul-private/baul-mime-actions.c:1190
-#: src/file-manager/fm-directory-view.c:658
+#: src/file-manager/fm-directory-view.c:659
 msgid "Are you sure you want to open all files?"
 msgstr "کیا آپ واقعی تمام فائلیں کھولنا چاہتے ہیں؟"
 
@@ -2144,10 +2155,10 @@ msgid_plural "This will open %d separate windows."
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-mime-actions.c:1277 src/baul-window-manage-views.c:2134
-#: src/baul-window-manage-views.c:2142 src/baul-window-manage-views.c:2162
-#: src/baul-window-manage-views.c:2176 src/baul-window-manage-views.c:2182
-#: src/baul-window-manage-views.c:2209
+#: libbaul-private/baul-mime-actions.c:1277 src/baul-window-manage-views.c:2356
+#: src/baul-window-manage-views.c:2364 src/baul-window-manage-views.c:2384
+#: src/baul-window-manage-views.c:2398 src/baul-window-manage-views.c:2404
+#: src/baul-window-manage-views.c:2431
 #, c-format
 msgid "Could not display \"%s\"."
 msgstr "\"%s\" کو ظاہر نہیں کیا جاسکتا."
@@ -2205,12 +2216,12 @@ msgstr "بطور _معتبر نشان زد کریں"
 
 #: libbaul-private/baul-mime-actions.c:2038
 #: libbaul-private/baul-mime-actions.c:2349
-#: src/file-manager/fm-directory-view.c:6446
+#: src/file-manager/fm-directory-view.c:6561
 msgid "Unable to mount location"
 msgstr "مقام کو ماؤنٹ کرنے سے قاصر"
 
 #: libbaul-private/baul-mime-actions.c:2437
-#: src/file-manager/fm-directory-view.c:6620
+#: src/file-manager/fm-directory-view.c:6735
 msgid "Unable to start location"
 msgstr "مقام کو چلانے میں قاصر"
 
@@ -2459,54 +2470,23 @@ msgstr ""
 msgid "Details: "
 msgstr "تفصیلات:"
 
-#: libbaul-private/baul-progress-info.c:246
+#: libbaul-private/baul-progress-info.c:329
 msgid "File Operations"
 msgstr "فائل کاروائی"
 
-#: libbaul-private/baul-progress-info.c:318
-msgid "paused"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:321
-msgid "pausing"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:324
-msgid "queued"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:327
-msgid "queuing"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:415
-#: libbaul-private/baul-progress-info.c:416
-msgid "Pause"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:421
-#: libbaul-private/baul-progress-info.c:422
-msgid "Resume"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:609
+#: libbaul-private/baul-progress-info.c:522
 #, c-format
 msgid "%'d file operation active"
 msgid_plural "%'d file operations active"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-progress-info.c:631
+#: libbaul-private/baul-progress-info.c:544
 msgid "Process completed"
 msgstr ""
 
-#: libbaul-private/baul-progress-info.c:806
-#: libbaul-private/baul-progress-info.c:807
-msgid "Queue"
-msgstr ""
-
-#: libbaul-private/baul-progress-info.c:1007
-#: libbaul-private/baul-progress-info.c:1028
+#: libbaul-private/baul-progress-info.c:837
+#: libbaul-private/baul-progress-info.c:858
 msgid "Preparing"
 msgstr "تیاری"
 
@@ -2522,372 +2502,372 @@ msgstr "تلاش کریں"
 msgid "Search for \"%s\""
 msgstr "تلاش برائے \"%s\""
 
-#: libbaul-private/baul-undostack-manager.c:1239
+#: libbaul-private/baul-undostack-manager.c:1256
 #, c-format
 msgid "Delete %d copied items"
 msgstr "کاپی کردہ %d عناصر حذف کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1242
-#: libbaul-private/baul-undostack-manager.c:1252
-#: libbaul-private/baul-undostack-manager.c:1283
+#: libbaul-private/baul-undostack-manager.c:1259
+#: libbaul-private/baul-undostack-manager.c:1269
+#: libbaul-private/baul-undostack-manager.c:1300
 #, c-format
 msgid "Delete '%s'"
 msgstr "'%s' کو حذف کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1249
+#: libbaul-private/baul-undostack-manager.c:1266
 #, c-format
 msgid "Delete %d duplicated items"
 msgstr "%d مثنی عناصر حذف کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1260
+#: libbaul-private/baul-undostack-manager.c:1277
 #, c-format
 msgid "Move %d items back to '%s'"
 msgstr "منتقل کریں %d عناصر واپس تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1264
+#: libbaul-private/baul-undostack-manager.c:1281
 #, c-format
 msgid "Move '%s' back to '%s'"
 msgstr "منتقل کریں '%s' کو واپس تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1273
-#: libbaul-private/baul-undostack-manager.c:1440
+#: libbaul-private/baul-undostack-manager.c:1290
+#: libbaul-private/baul-undostack-manager.c:1457
 #, c-format
 msgid "Rename '%s' as '%s'"
 msgstr "نام بدلیں '%s' کا بطور '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1292
-#: libbaul-private/baul-undostack-manager.c:1487
+#: libbaul-private/baul-undostack-manager.c:1309
+#: libbaul-private/baul-undostack-manager.c:1504
 #, c-format
 msgid "Restore %d items from trash"
 msgstr "ردی سے %d عناصر بحال کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1300
+#: libbaul-private/baul-undostack-manager.c:1317
 #, c-format
 msgid "Restore '%s' to '%s'"
 msgstr "بحال کریں '%s' کو تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1311
+#: libbaul-private/baul-undostack-manager.c:1328
 #, c-format
 msgid "Move %d items back to trash"
 msgstr "%d عناصر واپس ردی میں منتقل کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1314
+#: libbaul-private/baul-undostack-manager.c:1331
 #, c-format
 msgid "Move '%s' back to trash"
 msgstr "'%s' کو واپس ردی میں منتقل کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1323
+#: libbaul-private/baul-undostack-manager.c:1340
 #, c-format
 msgid "Delete links to %d items"
 msgstr "روابط حذف کریں تا %d عناصر"
 
-#: libbaul-private/baul-undostack-manager.c:1326
+#: libbaul-private/baul-undostack-manager.c:1343
 #, c-format
 msgid "Delete link to '%s'"
 msgstr "ربط حذف کریں تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1336
+#: libbaul-private/baul-undostack-manager.c:1353
 #, c-format
 msgid "Restore original permissions of items enclosed in '%s'"
 msgstr "ان عناصر کے اصل اجازوں کو جو '%s' میں احاطہ کردہ ہیں بحال کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1344
+#: libbaul-private/baul-undostack-manager.c:1361
 #, c-format
 msgid "Restore original permissions of '%s'"
 msgstr "اصل اجازے بحال کریں برائے '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1353
+#: libbaul-private/baul-undostack-manager.c:1370
 #, c-format
 msgid "Restore group of '%s' to '%s'"
 msgstr "بحال کریں گروہ برائے '%s' تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1363
+#: libbaul-private/baul-undostack-manager.c:1380
 #, c-format
 msgid "Restore owner of '%s' to '%s'"
 msgstr "مالک بحال کریں برائے '%s' تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1402
+#: libbaul-private/baul-undostack-manager.c:1419
 #, c-format
 msgid "Copy %d items to '%s'"
 msgstr "کاپی کریں %d عناصر تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1406
+#: libbaul-private/baul-undostack-manager.c:1423
 #, c-format
 msgid "Copy '%s' to '%s'"
 msgstr "کاپی کریں '%s' کو تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1414
+#: libbaul-private/baul-undostack-manager.c:1431
 #, c-format
 msgid "Duplicate of %d items in '%s'"
 msgstr "%d عناصر کا '%s' میں مثنی بنائیں"
 
-#: libbaul-private/baul-undostack-manager.c:1419
+#: libbaul-private/baul-undostack-manager.c:1436
 #, c-format
 msgid "Duplicate '%s' in '%s'"
 msgstr "'%s' کا '%s' میں مثنی بنائیں"
 
-#: libbaul-private/baul-undostack-manager.c:1427
+#: libbaul-private/baul-undostack-manager.c:1444
 #, c-format
 msgid "Move %d items to '%s'"
 msgstr "منتقل کریں %d عناصر تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1431
+#: libbaul-private/baul-undostack-manager.c:1448
 #, c-format
 msgid "Move '%s' to '%s'"
 msgstr "منتقل کریں '%s' کو تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1449
+#: libbaul-private/baul-undostack-manager.c:1466
 #, c-format
 msgid "Create new file '%s' from template "
 msgstr "سانچہ سے نئی فائل '%s' بنائیں"
 
-#: libbaul-private/baul-undostack-manager.c:1456
+#: libbaul-private/baul-undostack-manager.c:1473
 #, c-format
 msgid "Create an empty file '%s'"
 msgstr "خالی '%s' فائل بنائیں"
 
-#: libbaul-private/baul-undostack-manager.c:1463
+#: libbaul-private/baul-undostack-manager.c:1480
 #, c-format
 msgid "Create a new folder '%s'"
 msgstr "نیا '%s' فولڈر بنائیں"
 
-#: libbaul-private/baul-undostack-manager.c:1471
+#: libbaul-private/baul-undostack-manager.c:1488
 #, c-format
 msgid "Move %d items to trash"
 msgstr "ردی میں %d عناصر منتقل کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1477
+#: libbaul-private/baul-undostack-manager.c:1494
 #, c-format
 msgid "Move '%s' to trash"
 msgstr "فائل '%s' کو ردی میں منتقل کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1490
+#: libbaul-private/baul-undostack-manager.c:1507
 #, c-format
 msgid "Restore '%s' from trash"
 msgstr "ردی سے '%s' کو بحال کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1499
+#: libbaul-private/baul-undostack-manager.c:1516
 #, c-format
 msgid "Create links to %d items"
 msgstr "روابط بنائیں تا %d عناصر"
 
-#: libbaul-private/baul-undostack-manager.c:1502
+#: libbaul-private/baul-undostack-manager.c:1519
 #, c-format
 msgid "Create link to '%s'"
 msgstr "ربط بنائیں تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1511
+#: libbaul-private/baul-undostack-manager.c:1528
 #, c-format
 msgid "Set permissions of items enclosed in '%s'"
 msgstr "ان عناصر کے اجازے مرتب کریں جو '%s' میں احاطہ کردہ ہیں"
 
-#: libbaul-private/baul-undostack-manager.c:1519
+#: libbaul-private/baul-undostack-manager.c:1536
 #, c-format
 msgid "Set permissions of '%s'"
 msgstr "اجازے مرتب کریں برائے '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1528
+#: libbaul-private/baul-undostack-manager.c:1545
 #, c-format
 msgid "Set group of '%s' to '%s'"
 msgstr "گروپ سیٹ کریں برائے '%s' تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1538
+#: libbaul-private/baul-undostack-manager.c:1555
 #, c-format
 msgid "Set owner of '%s' to '%s'"
 msgstr "مالک سیٹ کریں برائے '%s' تا '%s'"
 
-#: libbaul-private/baul-undostack-manager.c:1570
+#: libbaul-private/baul-undostack-manager.c:1587
 #, c-format
 msgid "_Undo copy of %d item"
 msgid_plural "_Undo copy of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1575
+#: libbaul-private/baul-undostack-manager.c:1592
 #, c-format
 msgid "_Undo duplicate of %d item"
 msgid_plural "_Undo duplicate of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1580
+#: libbaul-private/baul-undostack-manager.c:1597
 #, c-format
 msgid "_Undo move of %d item"
 msgid_plural "_Undo move of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1585
+#: libbaul-private/baul-undostack-manager.c:1602
 #, c-format
 msgid "_Undo rename of %d item"
 msgid_plural "_Undo rename of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1589
+#: libbaul-private/baul-undostack-manager.c:1606
 msgid "_Undo creation of an empty file"
 msgstr "خالی فائل بنانا _کالعدم کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1592
+#: libbaul-private/baul-undostack-manager.c:1609
 msgid "_Undo creation of a file from template"
 msgstr "سانچہ سے فائل بنانا _کالعدم کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1596
+#: libbaul-private/baul-undostack-manager.c:1613
 #, c-format
 msgid "_Undo creation of %d folder"
 msgid_plural "_Undo creation of %d folders"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1601
+#: libbaul-private/baul-undostack-manager.c:1618
 #, c-format
 msgid "_Undo move to trash of %d item"
 msgid_plural "_Undo move to trash of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1606
+#: libbaul-private/baul-undostack-manager.c:1623
 #, c-format
 msgid "_Undo restore from trash of %d item"
 msgid_plural "_Undo restore from trash of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1611
+#: libbaul-private/baul-undostack-manager.c:1628
 #, c-format
 msgid "_Undo create link to %d item"
 msgid_plural "_Undo create link to %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1616
+#: libbaul-private/baul-undostack-manager.c:1633
 #, c-format
 msgid "_Undo delete of %d item"
 msgid_plural "_Undo delete of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1621
+#: libbaul-private/baul-undostack-manager.c:1638
 #, c-format
 msgid "Undo recursive change permissions of %d item"
 msgid_plural "Undo recursive change permissions of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1627
+#: libbaul-private/baul-undostack-manager.c:1644
 #, c-format
 msgid "Undo change permissions of %d item"
 msgid_plural "Undo change permissions of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1632
+#: libbaul-private/baul-undostack-manager.c:1649
 #, c-format
 msgid "Undo change group of %d item"
 msgid_plural "Undo change group of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1637
+#: libbaul-private/baul-undostack-manager.c:1654
 #, c-format
 msgid "Undo change owner of %d item"
 msgid_plural "Undo change owner of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1665
+#: libbaul-private/baul-undostack-manager.c:1682
 #, c-format
 msgid "_Redo copy of %d item"
 msgid_plural "_Redo copy of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1670
+#: libbaul-private/baul-undostack-manager.c:1687
 #, c-format
 msgid "_Redo duplicate of %d item"
 msgid_plural "_Redo duplicate of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1675
+#: libbaul-private/baul-undostack-manager.c:1692
 #, c-format
 msgid "_Redo move of %d item"
 msgid_plural "_Redo move of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1680
+#: libbaul-private/baul-undostack-manager.c:1697
 #, c-format
 msgid "_Redo rename of %d item"
 msgid_plural "_Redo rename of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1684
+#: libbaul-private/baul-undostack-manager.c:1701
 msgid "_Redo creation of an empty file"
 msgstr "خالی فائل بنانے کا ا_عادہ کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1687
+#: libbaul-private/baul-undostack-manager.c:1704
 msgid "_Redo creation of a file from template"
 msgstr "سانچہ سے فائل بنانے کا ا_عادہ کریں"
 
-#: libbaul-private/baul-undostack-manager.c:1691
+#: libbaul-private/baul-undostack-manager.c:1708
 #, c-format
 msgid "_Redo creation of %d folder"
 msgid_plural "_Redo creation of %d folders"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1696
+#: libbaul-private/baul-undostack-manager.c:1713
 #, c-format
 msgid "_Redo move to trash of %d item"
 msgid_plural "_Redo move to trash of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1701
+#: libbaul-private/baul-undostack-manager.c:1718
 #, c-format
 msgid "_Redo restore from trash of %d item"
 msgid_plural "_Redo restore from trash of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1706
+#: libbaul-private/baul-undostack-manager.c:1723
 #, c-format
 msgid "_Redo create link to %d item"
 msgid_plural "_Redo create link to %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1711
+#: libbaul-private/baul-undostack-manager.c:1728
 #, c-format
 msgid "_Redo delete of %d item"
 msgid_plural "_Redo delete of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1716
+#: libbaul-private/baul-undostack-manager.c:1733
 #, c-format
 msgid "Redo recursive change permissions of %d item"
 msgid_plural "Redo recursive change permissions of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1722
+#: libbaul-private/baul-undostack-manager.c:1739
 #, c-format
 msgid "Redo change permissions of %d item"
 msgid_plural "Redo change permissions of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1727
+#: libbaul-private/baul-undostack-manager.c:1744
 #, c-format
 msgid "Redo change group of %d item"
 msgid_plural "Redo change group of %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: libbaul-private/baul-undostack-manager.c:1732
+#: libbaul-private/baul-undostack-manager.c:1749
 #, c-format
 msgid "Redo change owner of %d item"
 msgid_plural "Redo change owner of %d items"
@@ -3350,11 +3330,22 @@ msgstr ""
 msgid "If set to true, Baul will show desktop notifications."
 msgstr ""
 
-#: libbaul-private/org.cafe.baul.gschema.xml:277
+#: libbaul-private/org.cafe.baul.gschema.xml:274
+msgid "Keep the progress window centered"
+msgstr ""
+
+#: libbaul-private/org.cafe.baul.gschema.xml:275
+msgid ""
+"If set to true, Baul keeps the file operations progress window centered on "
+"every size change. If set to false, the window is only centered when it is "
+"shown for the first time."
+msgstr ""
+
+#: libbaul-private/org.cafe.baul.gschema.xml:282
 msgid "List of possible captions on icons"
 msgstr "آئکنز پر ممکنہ کیپشنز کی فہرست"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:278
+#: libbaul-private/org.cafe.baul.gschema.xml:283
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -3368,45 +3359,45 @@ msgstr ""
 "\"owner\", \"group\", \"permissions\", \"octal_permissions\" اور "
 "\"mime_type\"."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:286
+#: libbaul-private/org.cafe.baul.gschema.xml:291
 msgid "Use tighter layout in new windows"
 msgstr "نئے دریچوں میں چست خاکہ استعمال کریں"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:287
+#: libbaul-private/org.cafe.baul.gschema.xml:292
 msgid "If true, icons will be laid out tighter by default in new windows."
 msgstr "اگر فعال ہو، نئے دریچوں میں آئکن طے شدہ طور پر چست کردیے جائیں گے."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:291
+#: libbaul-private/org.cafe.baul.gschema.xml:296
 msgid "Put labels beside icons"
 msgstr "لیبل آئکنز کے ساتھ لگائیں"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:292
+#: libbaul-private/org.cafe.baul.gschema.xml:297
 msgid ""
 "If true, labels will be placed beside icons rather than underneath them."
 msgstr "اگر فعال ہو، لیبل آئکن کے نیچے کی بجائے اس کی سائڈ میں لگائے جائیں گے."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:296
+#: libbaul-private/org.cafe.baul.gschema.xml:301
 msgid "Default icon zoom level"
 msgstr "آئکن کا طے شدہ تقارب درجہ"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:297
+#: libbaul-private/org.cafe.baul.gschema.xml:302
 msgid "Default zoom level used by the icon view."
 msgstr "طے شدہ تقارب درجہ جو آئکن منظر میں استعمال ہوتا ہے."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:301
+#: libbaul-private/org.cafe.baul.gschema.xml:306
 msgid "Default Thumbnail Icon Size"
 msgstr "تصویرچوں کی آئکن کا طے شدہ حجم"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:302
+#: libbaul-private/org.cafe.baul.gschema.xml:307
 msgid "The default size of an icon for a thumbnail in the icon view."
 msgstr "آئکن منظر میں تصویرچہ کی آئکن کا طے شدہ حجم."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:306
-#: libbaul-private/org.cafe.baul.gschema.xml:425
+#: libbaul-private/org.cafe.baul.gschema.xml:311
+#: libbaul-private/org.cafe.baul.gschema.xml:430
 msgid "Text Ellipsis Limit"
 msgstr "متن کی تقدیر الفاظ کی حد"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:307
+#: libbaul-private/org.cafe.baul.gschema.xml:312
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
 "ellipses, depending on the zoom level. Each of the list entries is of the "
@@ -3438,19 +3429,19 @@ msgstr ""
 "سطح: بڑی چھوٹی (33٪)، چھوٹے (50٪)، چھوٹے (66٪)، معیاری (100٪)، (150٪)، بڑا "
 "(200٪)، سب سے بڑی (400٪)"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:332
+#: libbaul-private/org.cafe.baul.gschema.xml:337
 msgid "Default compact view zoom level"
 msgstr "طے شدہ چُست منظر تقارب درجہ"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:333
+#: libbaul-private/org.cafe.baul.gschema.xml:338
 msgid "Default zoom level used by the compact view."
 msgstr "طے شدہ تقارب درجہ جو چُست منظر میں استعمال ہوتا ہے."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:337
+#: libbaul-private/org.cafe.baul.gschema.xml:342
 msgid "All columns have same width"
 msgstr "تمام کالم ایک ہی چوڑائی رکھتے ہیں"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:338
+#: libbaul-private/org.cafe.baul.gschema.xml:343
 msgid ""
 "If this preference is set, all columns in the compact view have the same "
 "width. Otherwise, the width of each column is determined seperately."
@@ -3458,35 +3449,35 @@ msgstr ""
 "اگر یہ ترجیح متعین کی گئی، چُست منظر میں تمام کالم ایک ہی چوڑائی کے حامل ہوں "
 "گے، بصورتِ دیگر ہر کالم کی چوڑائی الگ ہوگی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:345
+#: libbaul-private/org.cafe.baul.gschema.xml:350
 msgid "Default list zoom level"
 msgstr "فہرست کا طے شدہ تقارب درجہ"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:346
+#: libbaul-private/org.cafe.baul.gschema.xml:351
 msgid "Default zoom level used by the list view."
 msgstr "طے شدہ تقارب درجہ جو فہرست منظر میں استعمال ہوتا ہے."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:350
+#: libbaul-private/org.cafe.baul.gschema.xml:355
 msgid "Default list of columns visible in the list view"
 msgstr "فہرست منظر میں نظر آنے والے کالموں کی طے شدہ فہرست"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:351
+#: libbaul-private/org.cafe.baul.gschema.xml:356
 msgid "Default list of columns visible in the list view."
 msgstr "فہرست منظر میں نظر آنے والے کالموں کی طے شدہ فہرست."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:355
+#: libbaul-private/org.cafe.baul.gschema.xml:360
 msgid "Default column order in the list view"
 msgstr "فہرست منظر میں طے شدہ کالم کی ترتیب"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:356
+#: libbaul-private/org.cafe.baul.gschema.xml:361
 msgid "Default column order in the list view."
 msgstr "فہرست منظر میں طے شدہ کالم کی ترتیب."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:367
+#: libbaul-private/org.cafe.baul.gschema.xml:372
 msgid "Only show folders in the tree side pane"
 msgstr "بغلی پٹی کے شجرہ میں صرف فولڈر دکھائیں"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:368
+#: libbaul-private/org.cafe.baul.gschema.xml:373
 msgid ""
 "If set to true, Baul will only show folders in the tree side pane. Otherwise "
 "it will show both folders and files."
@@ -3494,19 +3485,19 @@ msgstr ""
 "اگر فعال کیا گیا، کاجا بغلی پٹی میں صرف شجری فولڈر دکھائے گا. بصورتِ دیگر وہ "
 "فولڈر اور فائلیں دونوں دکھائے گا."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:375
+#: libbaul-private/org.cafe.baul.gschema.xml:380
 msgid "Desktop font"
 msgstr "ڈیسک ٹاپ فونٹ"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:376
+#: libbaul-private/org.cafe.baul.gschema.xml:381
 msgid "The font description used for the icons on the desktop."
 msgstr ""
 
-#: libbaul-private/org.cafe.baul.gschema.xml:380
+#: libbaul-private/org.cafe.baul.gschema.xml:385
 msgid "Home icon visible on desktop"
 msgstr "گھر کی آئکن ڈیسک ٹاپ پر نظر آئے"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:381
+#: libbaul-private/org.cafe.baul.gschema.xml:386
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
@@ -3514,11 +3505,11 @@ msgstr ""
 "اگر یہ فعال کیا گیا تو گھر کے فولڈر سے مربوط ایک آئکن ڈیسک ٹاپ پر رکھ دی "
 "جائے گی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:385
+#: libbaul-private/org.cafe.baul.gschema.xml:390
 msgid "Computer icon visible on desktop"
 msgstr "کمپیوٹر کی آئکن ڈیسک ٹاپ پر نظر آئے"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:386
+#: libbaul-private/org.cafe.baul.gschema.xml:391
 msgid ""
 "If this is set to true, an icon linking to the computer location will be put "
 "on the desktop."
@@ -3526,33 +3517,33 @@ msgstr ""
 "اگر یہ فعال کیا گیا تو کمپیوٹر کے مقامات سے مربوط ایک آئکن ڈیسک ٹاپ پر رکھ "
 "دی جائے گی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:390
+#: libbaul-private/org.cafe.baul.gschema.xml:395
 msgid "Trash icon visible on desktop"
 msgstr "ردی کی آئکن ڈیسک ٹاپ پر نظر آئے"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:391
+#: libbaul-private/org.cafe.baul.gschema.xml:396
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
 msgstr ""
 "اگر یہ فعال کیا گیا تو ردی سے مربوط ایک آئکن ڈیسک ٹاپ پر رکھ دی جائے گی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:395
+#: libbaul-private/org.cafe.baul.gschema.xml:400
 msgid "Show mounted volumes on the desktop"
 msgstr "ماؤنٹ کردہ حُجم ڈیسک ٹاپ پر دکھائیں"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:396
+#: libbaul-private/org.cafe.baul.gschema.xml:401
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
 msgstr ""
 "اگر یہ فعال کیا گیا تو تمام ماؤنٹ شُدہ حُجم کی آئکن ڈیسک ٹاپ پر رکھ دی جائے گی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:400
+#: libbaul-private/org.cafe.baul.gschema.xml:405
 msgid "Network Servers icon visible on the desktop"
 msgstr "نیٹ ورک سرور آئکن ڈیسک ٹاپ پر نظر آئے"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:401
+#: libbaul-private/org.cafe.baul.gschema.xml:406
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
@@ -3560,11 +3551,11 @@ msgstr ""
 "اگر یہ فعال کیا گیا تو نیٹ ورک سرور منظر سے مربوط ایک آئکن ڈیسک ٹاپ پر رکھ "
 "دی جائے گی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:405
+#: libbaul-private/org.cafe.baul.gschema.xml:410
 msgid "Desktop computer icon name"
 msgstr "ڈیسک ٹاپ کی کمپیوٹر آئکن کا نام"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:406
+#: libbaul-private/org.cafe.baul.gschema.xml:411
 msgid ""
 "This name can be set if you want a custom name for the computer icon on the "
 "desktop."
@@ -3572,11 +3563,11 @@ msgstr ""
 "ڈیسک ٹاپ پر کمپیوٹر کی آئکن کا نام بدلا جاسکتا ہے اگر آپ کوئی مخصوص نام "
 "استعمال کرنا چاہیں."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:410
+#: libbaul-private/org.cafe.baul.gschema.xml:415
 msgid "Desktop home icon name"
 msgstr "ڈیسک ٹاپ کی گھر آئکن کا نام"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:411
+#: libbaul-private/org.cafe.baul.gschema.xml:416
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
@@ -3584,11 +3575,11 @@ msgstr ""
 "ڈیسک ٹاپ پر گھر کے فولڈر کی آئکن کا نام بدلا جاسکتا ہے اگر آپ کوئی مخصوص نام "
 "استعمال کرنا چاہیں."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:415
+#: libbaul-private/org.cafe.baul.gschema.xml:420
 msgid "Desktop trash icon name"
 msgstr "ڈیسک ٹاپ کی ردی آئکن کا نام"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:416
+#: libbaul-private/org.cafe.baul.gschema.xml:421
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
@@ -3596,11 +3587,11 @@ msgstr ""
 "ڈیسک ٹاپ پر ردی کی آئکن کا نام بدلا جاسکتا ہے اگر آپ کوئی مخصوص نام استعمال "
 "کرنا چاہیں."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:420
+#: libbaul-private/org.cafe.baul.gschema.xml:425
 msgid "Network servers icon name"
 msgstr "نیٹ ورک سرور آئکن کا نام"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:421
+#: libbaul-private/org.cafe.baul.gschema.xml:426
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -3608,7 +3599,7 @@ msgstr ""
 "ڈیسک ٹاپ پر نیٹ ورک سرور کی آئکن کا نام بدلا جاسکتا ہے اگر آپ کوئی مخصوص نام "
 "استعمال کرنا چاہیں."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:426
+#: libbaul-private/org.cafe.baul.gschema.xml:431
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -3620,78 +3611,78 @@ msgstr ""
 "سے تجاوز نہیں کرے گا. اگر عدد 0 یا اس سے چھوٹا ہوا، ظاہر ہونے والی سطور پر "
 "کوئی حد نافذ نہیں کی جائے گی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:433
+#: libbaul-private/org.cafe.baul.gschema.xml:438
 msgid "The geometry string for a navigation window."
 msgstr "گشت دریچے کے لیے ہندسہ ڈورا."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:434
+#: libbaul-private/org.cafe.baul.gschema.xml:439
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
 msgstr "گشت دریچوں کے لیے محفوظ کردہ ہندسہ اور نظیر ڈورے پر مشتمل ڈورا."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:438
+#: libbaul-private/org.cafe.baul.gschema.xml:443
 msgid "Whether the navigation window should be maximized."
 msgstr "کیا گشت دریچہ بڑا ہونا چاہیے."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:439
+#: libbaul-private/org.cafe.baul.gschema.xml:444
 msgid "Whether the navigation window should be maximized by default."
 msgstr "کیا گشت دریچے کو طے شُدہ طور پر بڑا ہونا چاہیے."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:443
+#: libbaul-private/org.cafe.baul.gschema.xml:448
 msgid "Width of the side pane"
 msgstr "بغلی پٹی کی چوڑائی"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:444
+#: libbaul-private/org.cafe.baul.gschema.xml:449
 msgid "The default width of the side pane in new windows."
 msgstr "نئے دریچوں میں بغلی جھروکے کی طے شدہ چوڑائی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:448
+#: libbaul-private/org.cafe.baul.gschema.xml:453
 msgid "Show toolbar in new windows"
 msgstr "نئے دریچوں میں اوزار پٹی دکھائیں"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:449
+#: libbaul-private/org.cafe.baul.gschema.xml:454
 msgid "If set to true, newly opened windows will have toolbars visible."
 msgstr "اگر فعال کیا گیا، نئے کھلنے والے دریچوں کی اوزار پٹی پوشیدہ ہوگی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:453
+#: libbaul-private/org.cafe.baul.gschema.xml:458
 msgid "Show location bar in new windows"
 msgstr "نئے دریچوں میں مقام پٹی دکھائیں"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:454
+#: libbaul-private/org.cafe.baul.gschema.xml:459
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr "اگر فعال کیا گیا، نئے کھلنے والے دریچوں کی مقام پٹی پوشیدہ ہوگی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:458
+#: libbaul-private/org.cafe.baul.gschema.xml:463
 msgid "Show status bar in new windows"
 msgstr "نئے دریچوں میں حالت پٹی دکھائیں"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:459
+#: libbaul-private/org.cafe.baul.gschema.xml:464
 msgid "If set to true, newly opened windows will have the status bar visible."
 msgstr "اگر فعال کیا گیا، نئے کھلنے والے دریچوں کی حالت پٹی پوشیدہ ہوگی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:463
+#: libbaul-private/org.cafe.baul.gschema.xml:468
 msgid "Show side pane in new windows"
 msgstr "نئے دریچوں میں بغلی پٹی دکھائیں"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:464
+#: libbaul-private/org.cafe.baul.gschema.xml:469
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr "اگر فعال کیا گیا، نئے کھلنے والے دریچوں کی بغلی پٹی پوشیدہ ہوگی."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:484
+#: libbaul-private/org.cafe.baul.gschema.xml:489
 msgid "Side pane view"
 msgstr "بغلی جھروکہ منظر"
 
-#: libbaul-private/org.cafe.baul.gschema.xml:485
+#: libbaul-private/org.cafe.baul.gschema.xml:490
 msgid "The side pane view to show in newly opened windows."
 msgstr "نئے کھلنے والے دریچوں میں دکھنے کے لیے بغلی جھروکا منظر."
 
-#: libbaul-private/org.cafe.baul.gschema.xml:492
+#: libbaul-private/org.cafe.baul.gschema.xml:497
 msgid "List of extensions in disabled state."
 msgstr ""
 
-#: libbaul-private/org.cafe.baul.gschema.xml:493
+#: libbaul-private/org.cafe.baul.gschema.xml:498
 msgid "This list contains the extensions that are currently de-activated."
 msgstr ""
 
@@ -3996,7 +3987,7 @@ msgstr "پسندیدہ مدون کریں"
 #: src/baul-emblem-sidebar.c:305 src/baul-emblem-sidebar.c:560
 #: src/baul-file-management-properties.ui:305 src/baul-location-dialog.c:194
 #: src/baul-property-browser.c:389 src/baul-window-menus.c:839
-#: src/file-manager/fm-directory-view.c:1210
+#: src/file-manager/fm-directory-view.c:1211
 #: src/file-manager/fm-properties-window.c:5233
 msgid "_Help"
 msgstr "_ہدایات"
@@ -4007,7 +3998,7 @@ msgstr ""
 
 #: src/baul-bookmarks-window.ui:93 src/baul-file-management-properties.ui:321
 #: src/baul-property-browser.c:397 src/baul-window-menus.c:841
-#: src/file-manager/fm-list-view.c:2608
+#: src/file-manager/fm-list-view.c:2742
 #: src/file-manager/fm-properties-window.c:5238
 msgid "_Close"
 msgstr "_بند کریں"
@@ -4087,7 +4078,7 @@ msgid "Continue"
 msgstr "جاری رکھیٖں"
 
 #: src/baul-connect-server-dialog.c:717 src/baul-location-dialog.c:105
-#: src/file-manager/fm-directory-view.c:1184
+#: src/file-manager/fm-directory-view.c:1185
 #: src/file-manager/fm-properties-window.c:5475
 msgid "There was an error displaying help."
 msgstr "ہدایات کو دکھاتے ہوئے غلطی ہوئی ہے."
@@ -4266,21 +4257,21 @@ msgstr ""
 #. * of navigation windows and in the preferences dialog
 #: src/baul-file-management-properties.ui:44
 #: src/file-manager/fm-icon-container.c:623
-#: src/file-manager/fm-icon-view.c:3443
+#: src/file-manager/fm-icon-view.c:3538
 msgid "Icon View"
 msgstr "آئکن منظر"
 
 #. Translators: this is used in the view selection dropdown
 #. * of navigation windows and in the preferences dialog
 #: src/baul-file-management-properties.ui:47
-#: src/file-manager/fm-list-view.c:1896 src/file-manager/fm-list-view.c:3537
+#: src/file-manager/fm-list-view.c:2030 src/file-manager/fm-list-view.c:3671
 msgid "List View"
 msgstr "فہرست منتظر"
 
 #. Translators: this is used in the view selection dropdown
 #. * of navigation windows and in the preferences dialog
 #: src/baul-file-management-properties.ui:50
-#: src/file-manager/fm-icon-view.c:3458
+#: src/file-manager/fm-icon-view.c:3553
 msgid "Compact View"
 msgstr "چُست منظر"
 
@@ -4865,7 +4856,7 @@ msgstr "جو فائل آپ نے چھوڑی ہے وہ تصویر نہیں ہے."
 msgid "You can only use images as custom icons."
 msgstr "آپ مخصوص آئکن کے طور پر صرف تصاویر استعمال کر سکتے ہیں."
 
-#: src/baul-information-panel.c:754 src/file-manager/fm-directory-view.c:4512
+#: src/baul-information-panel.c:754 src/file-manager/fm-directory-view.c:4607
 #, c-format
 msgid "Open With %s"
 msgstr "کھولیں بذریعہ %s"
@@ -4892,10 +4883,6 @@ msgstr "مقام کھولیں"
 #: src/baul-location-dialog.c:172
 msgid "_Location:"
 msgstr "_مقام:"
-
-#: src/baul-navigation-action.c:145
-msgid "folder removed"
-msgstr ""
 
 #: src/baul-navigation-window.c:794
 #, c-format
@@ -5025,7 +5012,7 @@ msgstr "_اگلا ٹیب"
 msgid "Activate next tab"
 msgstr "اگلا ٹیب فعال کریں"
 
-#: src/baul-navigation-window-menus.c:861 src/baul-navigation-window-pane.c:391
+#: src/baul-navigation-window-menus.c:861 src/baul-navigation-window-pane.c:355
 msgid "Move Tab _Left"
 msgstr "ٹیب _بائیں طرف منتقل کریں"
 
@@ -5033,7 +5020,7 @@ msgstr "ٹیب _بائیں طرف منتقل کریں"
 msgid "Move current tab to left"
 msgstr "حالیہ ٹیب کو دائیں طرف منتقل کریں"
 
-#: src/baul-navigation-window-menus.c:866 src/baul-navigation-window-pane.c:399
+#: src/baul-navigation-window-menus.c:866 src/baul-navigation-window-pane.c:363
 msgid "Move Tab _Right"
 msgstr "ٹیب _دائیں طرف منتقل کریں"
 
@@ -5133,15 +5120,15 @@ msgstr "_دیکھیں بطور"
 msgid "_Search"
 msgstr "_تلاش"
 
-#: src/baul-navigation-window-pane.c:260
+#: src/baul-navigation-window-pane.c:224
 msgid "Toggle between button and text-based location bar"
 msgstr "بٹن اور مبنی بر متن مقام پٹی کے ما بین تبدیلی"
 
-#: src/baul-navigation-window-pane.c:381
+#: src/baul-navigation-window-pane.c:345
 msgid "_New Tab"
 msgstr "نیا _ٹیب"
 
-#: src/baul-navigation-window-pane.c:410
+#: src/baul-navigation-window-pane.c:374
 msgid "_Close Tab"
 msgstr "_ٹیب بند کریں"
 
@@ -5195,25 +5182,25 @@ msgid "Browse the contents of the network"
 msgstr "نیٹ ورک کا مواد دیکھیں"
 
 #: src/baul-places-sidebar.c:1813 src/baul-places-sidebar.c:2775
-#: src/file-manager/fm-directory-view.c:7521
-#: src/file-manager/fm-directory-view.c:7549
-#: src/file-manager/fm-directory-view.c:7630
-#: src/file-manager/fm-directory-view.c:8316
-#: src/file-manager/fm-directory-view.c:8320
-#: src/file-manager/fm-directory-view.c:8408
-#: src/file-manager/fm-directory-view.c:8412
-#: src/file-manager/fm-directory-view.c:8518
-#: src/file-manager/fm-directory-view.c:8522
+#: src/file-manager/fm-directory-view.c:7636
+#: src/file-manager/fm-directory-view.c:7664
+#: src/file-manager/fm-directory-view.c:7745
+#: src/file-manager/fm-directory-view.c:8431
+#: src/file-manager/fm-directory-view.c:8435
+#: src/file-manager/fm-directory-view.c:8523
+#: src/file-manager/fm-directory-view.c:8527
+#: src/file-manager/fm-directory-view.c:8633
+#: src/file-manager/fm-directory-view.c:8637
 msgid "_Start"
 msgstr "_چلائیں"
 
 #: src/baul-places-sidebar.c:1814 src/baul-places-sidebar.c:2782
-#: src/baul-window-menus.c:866 src/file-manager/fm-directory-view.c:7525
-#: src/file-manager/fm-directory-view.c:7553
-#: src/file-manager/fm-directory-view.c:7634
-#: src/file-manager/fm-directory-view.c:8345
-#: src/file-manager/fm-directory-view.c:8437
-#: src/file-manager/fm-directory-view.c:8547
+#: src/baul-window-menus.c:866 src/file-manager/fm-directory-view.c:7640
+#: src/file-manager/fm-directory-view.c:7668
+#: src/file-manager/fm-directory-view.c:7749
+#: src/file-manager/fm-directory-view.c:8460
+#: src/file-manager/fm-directory-view.c:8552
+#: src/file-manager/fm-directory-view.c:8662
 msgid "_Stop"
 msgstr "_روکیں"
 
@@ -5221,9 +5208,9 @@ msgstr "_روکیں"
 msgid "_Power On"
 msgstr "_پاور آن کریں"
 
-#: src/baul-places-sidebar.c:1822 src/file-manager/fm-directory-view.c:8349
-#: src/file-manager/fm-directory-view.c:8441
-#: src/file-manager/fm-directory-view.c:8551
+#: src/baul-places-sidebar.c:1822 src/file-manager/fm-directory-view.c:8464
+#: src/file-manager/fm-directory-view.c:8556
+#: src/file-manager/fm-directory-view.c:8666
 msgid "_Safely Remove Drive"
 msgstr "ڈرائیو م_حفوظ انداز میں نکالیں"
 
@@ -5243,14 +5230,14 @@ msgstr "متعدد-ڈسک آلہ _چلائیں"
 msgid "_Stop Multi-disk Device"
 msgstr "متعدد-ڈسک آلہ _بند کریں"
 
-#: src/baul-places-sidebar.c:1834 src/file-manager/fm-directory-view.c:8424
-#: src/file-manager/fm-directory-view.c:8534
+#: src/baul-places-sidebar.c:1834 src/file-manager/fm-directory-view.c:8539
+#: src/file-manager/fm-directory-view.c:8649
 msgid "_Unlock Drive"
 msgstr "ڈرائیو _غیر مقفل کریں"
 
-#: src/baul-places-sidebar.c:1835 src/file-manager/fm-directory-view.c:8361
-#: src/file-manager/fm-directory-view.c:8453
-#: src/file-manager/fm-directory-view.c:8563
+#: src/baul-places-sidebar.c:1835 src/file-manager/fm-directory-view.c:8476
+#: src/file-manager/fm-directory-view.c:8568
+#: src/file-manager/fm-directory-view.c:8678
 msgid "_Lock Drive"
 msgstr "ڈرائیو م_قفل کریں"
 
@@ -5269,16 +5256,16 @@ msgstr "میڈیا کی تبدیلیوں کے لیے %s کو شمار کرنے �
 msgid "Unable to stop %s"
 msgstr "%s کو روکنے میں ناکامی"
 
-#: src/baul-places-sidebar.c:2704 src/file-manager/fm-directory-view.c:7398
-#: src/file-manager/fm-directory-view.c:7579
-#: src/file-manager/fm-directory-view.c:8656
-#: src/file-manager/fm-directory-view.c:8990
+#: src/baul-places-sidebar.c:2704 src/file-manager/fm-directory-view.c:7513
+#: src/file-manager/fm-directory-view.c:7694
+#: src/file-manager/fm-directory-view.c:8771
+#: src/file-manager/fm-directory-view.c:9105
 #: src/file-manager/fm-tree-view.c:1286
 msgid "Open in New _Tab"
 msgstr "نئے _ٹیب میں کھولیں"
 
-#: src/baul-places-sidebar.c:2711 src/file-manager/fm-directory-view.c:8633
-#: src/file-manager/fm-directory-view.c:8951
+#: src/baul-places-sidebar.c:2711 src/file-manager/fm-directory-view.c:8748
+#: src/file-manager/fm-directory-view.c:9066
 #: src/file-manager/fm-tree-view.c:1295
 msgid "Open in New _Window"
 msgstr "نئے _دریچے میں کھولیں"
@@ -5291,21 +5278,21 @@ msgstr "حذف کریں"
 msgid "Rename..."
 msgstr "نام بدلیں..."
 
-#: src/baul-places-sidebar.c:2740 src/file-manager/fm-directory-view.c:7505
-#: src/file-manager/fm-directory-view.c:7533
-#: src/file-manager/fm-directory-view.c:7614
+#: src/baul-places-sidebar.c:2740 src/file-manager/fm-directory-view.c:7620
+#: src/file-manager/fm-directory-view.c:7648
+#: src/file-manager/fm-directory-view.c:7729
 msgid "_Mount"
 msgstr "_ماؤنٹ کریں"
 
-#: src/baul-places-sidebar.c:2761 src/file-manager/fm-directory-view.c:7529
-#: src/file-manager/fm-directory-view.c:7557
-#: src/file-manager/fm-directory-view.c:7638
+#: src/baul-places-sidebar.c:2761 src/file-manager/fm-directory-view.c:7644
+#: src/file-manager/fm-directory-view.c:7672
+#: src/file-manager/fm-directory-view.c:7753
 msgid "_Detect Media"
 msgstr "میڈیا _دریافت کریں"
 
-#: src/baul-places-sidebar.c:2768 src/file-manager/fm-directory-view.c:7517
-#: src/file-manager/fm-directory-view.c:7545
-#: src/file-manager/fm-directory-view.c:7626
+#: src/baul-places-sidebar.c:2768 src/file-manager/fm-directory-view.c:7632
+#: src/file-manager/fm-directory-view.c:7660
+#: src/file-manager/fm-directory-view.c:7741
 msgid "_Format"
 msgstr "_فارمیٹ کریں"
 
@@ -5711,7 +5698,7 @@ msgid "Locate documents and folders on this computer by name or content"
 msgstr "نام یا مواد سے اس کمپیوٹر میں دستاویزات اور فولڈر تلاش کریں"
 
 #: src/baul-trash-bar.c:203 src/file-manager/fm-desktop-icon-view.c:781
-#: src/file-manager/fm-directory-view.c:7419
+#: src/file-manager/fm-directory-view.c:7534
 msgid "Delete all items in the Trash"
 msgstr "ردی میں موجود تمام عناصر حذف کریں"
 
@@ -5735,69 +5722,69 @@ msgstr ""
 msgid "Bookmark for Nonexistent Location"
 msgstr "پسندیدہ برائے غیر موجود مقام"
 
-#: src/baul-window-manage-views.c:812
+#: src/baul-window-manage-views.c:886
 msgid "You can choose another view or go to a different location."
 msgstr "آپ دوسرا منظر منتخب کر سکتے ہیں یا دوسرے مقام پر جاسکتے ہیں."
 
-#: src/baul-window-manage-views.c:831
+#: src/baul-window-manage-views.c:905
 msgid "The location cannot be displayed with this viewer."
 msgstr "مقام اس ناظر کے ذریعہ نہیں دیکھا جاسکتا."
 
-#: src/baul-window-manage-views.c:1442
+#: src/baul-window-manage-views.c:1664
 msgid "Content View"
 msgstr "مواد مشاہدہ"
 
-#: src/baul-window-manage-views.c:1443
+#: src/baul-window-manage-views.c:1665
 msgid "View of the current folder"
 msgstr "حالیہ فولڈر کا مشاہدہ"
 
-#: src/baul-window-manage-views.c:2137
+#: src/baul-window-manage-views.c:2359
 msgid "Baul has no installed viewer capable of displaying the folder."
 msgstr "کاجا کے پاس ایسا کوئی ناظر نصب نہیں ہے جو فولڈر کو دکھانے کے قابل ہو."
 
-#: src/baul-window-manage-views.c:2145
+#: src/baul-window-manage-views.c:2367
 msgid "The location is not a folder."
 msgstr "مقام فولڈر نہیں ہے."
 
-#: src/baul-window-manage-views.c:2154
+#: src/baul-window-manage-views.c:2376
 #, c-format
 msgid "Could not find \"%s\"."
 msgstr "\"%s\" تلاش نہیں کیا جاسکتا."
 
-#: src/baul-window-manage-views.c:2157
+#: src/baul-window-manage-views.c:2379
 msgid "Please check the spelling and try again."
 msgstr "ازراہِ کرم املاء چیک کر کے دوبارہ کوشش فرمائیں."
 
-#: src/baul-window-manage-views.c:2166
+#: src/baul-window-manage-views.c:2388
 #, c-format
 msgid "Baul cannot handle \"%s\" locations."
 msgstr "کاجا \"%s\" مقامات کو ہینڈل نہیں کرسکتا."
 
-#: src/baul-window-manage-views.c:2171
+#: src/baul-window-manage-views.c:2393
 msgid "Baul cannot handle this kind of location."
 msgstr "کاجا اس قسم کے مقامات کو ہینڈل نہیں کرسکتا."
 
-#: src/baul-window-manage-views.c:2178
+#: src/baul-window-manage-views.c:2400
 msgid "Unable to mount the location."
 msgstr "مقام کو ماؤنٹ کرنے سے قاصر."
 
-#: src/baul-window-manage-views.c:2184
+#: src/baul-window-manage-views.c:2406
 msgid "Access was denied."
 msgstr "رسائی روک دی گئی."
 
-#: src/baul-window-manage-views.c:2193
+#: src/baul-window-manage-views.c:2415
 #, c-format
 msgid "Could not display \"%s\", because the host could not be found."
 msgstr "\"%s\" کو نہیں دکھایا جاسکتا، کیونکہ میزبان (ہوسٹ) نہیں پایا گیا."
 
-#: src/baul-window-manage-views.c:2195
+#: src/baul-window-manage-views.c:2417
 msgid ""
 "Check that the spelling is correct and that your proxy settings are correct."
 msgstr ""
 "دیکھیں کہ کیا آپ کی املاء درست ہے اور یہ کہ کیا آپ کی پراکسی کی ترتیبات بھی "
 "درست ہیں."
 
-#: src/baul-window-manage-views.c:2211
+#: src/baul-window-manage-views.c:2433
 #, c-format
 msgid ""
 "Error: %s\n"
@@ -5981,8 +5968,8 @@ msgstr "_سرور سے متصل ہوں..."
 msgid "Connect to a remote computer or shared disk"
 msgstr "بعید کمپیوٹر یا شیئر کردہ ڈِسک سے متصل ہوں"
 
-#: src/baul-window-menus.c:921 src/file-manager/fm-directory-view.c:7654
-#: src/file-manager/fm-directory-view.c:7658
+#: src/baul-window-menus.c:921 src/file-manager/fm-directory-view.c:7769
+#: src/file-manager/fm-directory-view.c:7773
 msgid "_Home Folder"
 msgstr "_گھر کا فولڈر"
 
@@ -6109,18 +6096,18 @@ msgid "Background"
 msgstr "پس منظر"
 
 #: src/file-manager/fm-desktop-icon-view.c:747
-#: src/file-manager/fm-directory-view.c:7418
-#: src/file-manager/fm-directory-view.c:9113
+#: src/file-manager/fm-directory-view.c:7533
+#: src/file-manager/fm-directory-view.c:9228
 msgid "E_mpty Trash"
 msgstr "_ردی خالی کریں"
 
 #: src/file-manager/fm-desktop-icon-view.c:761
-#: src/file-manager/fm-directory-view.c:7382
+#: src/file-manager/fm-directory-view.c:7497
 msgid "Create L_auncher..."
 msgstr "_لانچر بنائیں"
 
 #: src/file-manager/fm-desktop-icon-view.c:763
-#: src/file-manager/fm-directory-view.c:7383
+#: src/file-manager/fm-directory-view.c:7498
 msgid "Create a new launcher"
 msgstr "نیا لانچر بنائیں"
 
@@ -6144,8 +6131,8 @@ msgid "Desktop View"
 msgstr ""
 
 #: src/file-manager/fm-desktop-icon-view.c:881
-#: src/file-manager/fm-directory-view.c:7662
-#: src/file-manager/fm-directory-view.c:7666
+#: src/file-manager/fm-directory-view.c:7777
+#: src/file-manager/fm-directory-view.c:7781
 msgid "_Desktop"
 msgstr "_ڈیسک ٹاپ"
 
@@ -6161,66 +6148,66 @@ msgstr "چلتے وقت ڈیسک ٹاپ ناظر کو غلطی درپیش ہوئ
 msgid "Display this location with the desktop view."
 msgstr ""
 
-#: src/file-manager/fm-directory-view.c:660
+#: src/file-manager/fm-directory-view.c:661
 #, c-format
 msgid "This will open %'d separate tab."
 msgid_plural "This will open %'d separate tabs."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:663
+#: src/file-manager/fm-directory-view.c:664
 #, c-format
 msgid "This will open %'d separate window."
 msgid_plural "This will open %'d separate windows."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:1205
+#: src/file-manager/fm-directory-view.c:1206
 msgid "Select Items Matching"
 msgstr "لاحقوں سے فائلیں منتخب کریں"
 
-#: src/file-manager/fm-directory-view.c:1229
+#: src/file-manager/fm-directory-view.c:1230
 msgid "_Pattern:"
 msgstr "_نمونہ:"
 
-#: src/file-manager/fm-directory-view.c:1236
+#: src/file-manager/fm-directory-view.c:1237
 msgid "Examples: "
 msgstr "مثالیں:"
 
-#: src/file-manager/fm-directory-view.c:1362
+#: src/file-manager/fm-directory-view.c:1363
 msgid "Save Search as"
 msgstr "تلاش محفوظ کریں بنام"
 
-#: src/file-manager/fm-directory-view.c:1370
+#: src/file-manager/fm-directory-view.c:1371
 msgid "_Save"
 msgstr "_محفوظ کریں"
 
-#: src/file-manager/fm-directory-view.c:1389
+#: src/file-manager/fm-directory-view.c:1390
 msgid "Search _name:"
 msgstr "تلاش کا _عنوان:"
 
-#: src/file-manager/fm-directory-view.c:1405
+#: src/file-manager/fm-directory-view.c:1406
 msgid "_Folder:"
 msgstr "_فولڈر:"
 
-#: src/file-manager/fm-directory-view.c:1410
+#: src/file-manager/fm-directory-view.c:1411
 msgid "Select Folder to Save Search In"
 msgstr "تلاش محفوظ کرنے کے لیے فولڈر منتخب کریں"
 
-#: src/file-manager/fm-directory-view.c:2306
-#: src/file-manager/fm-directory-view.c:2343
+#: src/file-manager/fm-directory-view.c:2307
+#: src/file-manager/fm-directory-view.c:2344
 #, c-format
 msgid "\"%s\" selected"
 msgstr "\"%s\" منتخب کردہ"
 
-#: src/file-manager/fm-directory-view.c:2308
+#: src/file-manager/fm-directory-view.c:2309
 #, c-format
 msgid "%'d folder selected"
 msgid_plural "%'d folders selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:2318
+#: src/file-manager/fm-directory-view.c:2319
 #, c-format
 msgid " (containing %'d item)"
 msgid_plural " (containing %'d items)"
@@ -6228,21 +6215,21 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. Translators: this is preceded with a string of form 'N folders' (N more than 1)
-#: src/file-manager/fm-directory-view.c:2329
+#: src/file-manager/fm-directory-view.c:2330
 #, c-format
 msgid " (containing a total of %'d item)"
 msgid_plural " (containing a total of %'d items)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:2346
+#: src/file-manager/fm-directory-view.c:2347
 #, c-format
 msgid "%'d item selected"
 msgid_plural "%'d items selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:2353
+#: src/file-manager/fm-directory-view.c:2354
 #, c-format
 msgid "%'d other item selected"
 msgid_plural "%'d other items selected"
@@ -6254,67 +6241,67 @@ msgstr[1] ""
 #. * first message gives the number of items selected;
 #. * the message in parentheses the size of those items.
 #.
-#: src/file-manager/fm-directory-view.c:2372
+#: src/file-manager/fm-directory-view.c:2373
 #, c-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
-#: src/file-manager/fm-directory-view.c:2385
+#: src/file-manager/fm-directory-view.c:2386
 #, c-format
 msgid "Free space: %s"
 msgstr "خالی جگہ: %s"
 
-#: src/file-manager/fm-directory-view.c:2396
+#: src/file-manager/fm-directory-view.c:2397
 #, c-format
 msgid "%s, Free space: %s"
 msgstr "%s, خالی جگہ: %s"
 
-#: src/file-manager/fm-directory-view.c:2411
+#: src/file-manager/fm-directory-view.c:2412
 #, c-format
 msgid "%s, %s"
 msgstr "%s, %s"
 
-#: src/file-manager/fm-directory-view.c:2430
-#: src/file-manager/fm-directory-view.c:2444
+#: src/file-manager/fm-directory-view.c:2431
+#: src/file-manager/fm-directory-view.c:2445
 #, c-format
 msgid "%s%s, %s"
 msgstr "%s%s, %s"
 
-#: src/file-manager/fm-directory-view.c:2457
+#: src/file-manager/fm-directory-view.c:2458
 #, c-format
 msgid "%s%s, %s, %s"
 msgstr "%s%s, %s, %s"
 
-#: src/file-manager/fm-directory-view.c:4514
+#: src/file-manager/fm-directory-view.c:4609
 #, c-format
 msgid "Use \"%s\" to open the selected item"
 msgid_plural "Use \"%s\" to open the selected items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:4603
+#: src/file-manager/fm-directory-view.c:4698
 msgid "Open parent location"
 msgstr ""
 
-#: src/file-manager/fm-directory-view.c:4604
+#: src/file-manager/fm-directory-view.c:4699
 msgid "Open parent location for the selected item"
 msgstr ""
 
-#: src/file-manager/fm-directory-view.c:5466
+#: src/file-manager/fm-directory-view.c:5561
 #, c-format
 msgid "Run \"%s\" on any selected items"
 msgstr "کسی بھی منتخب کردہ عناصر پر \"%s\" چلائیں"
 
-#: src/file-manager/fm-directory-view.c:5719
+#: src/file-manager/fm-directory-view.c:5814
 #, c-format
 msgid "Create Document from template \"%s\""
 msgstr "سانچہ \"%s\" سے نئی دستاویز بنائیں"
 
-#: src/file-manager/fm-directory-view.c:5971
+#: src/file-manager/fm-directory-view.c:6066
 msgid "All executable files in this folder will appear in the Scripts menu."
 msgstr "اس فولڈر کی تمام قابلِ نفاذ فائلیں سکرپٹ فہرست میں نظر آئیں گی."
 
-#: src/file-manager/fm-directory-view.c:5973
+#: src/file-manager/fm-directory-view.c:6068
 msgid ""
 "Choosing a script from the menu will run that script with any selected items "
 "as input."
@@ -6322,7 +6309,7 @@ msgstr ""
 "فہرست (مینیو) سے سکرپٹ منتخب کرنے پر وہ سکرپٹ منتخب کردہ عناصر کے ساتھ بطور "
 "ماداخل چل پڑے گا."
 
-#: src/file-manager/fm-directory-view.c:5975
+#: src/file-manager/fm-directory-view.c:6070
 msgid ""
 "All executable files in this folder will appear in the Scripts menu. "
 "Choosing a script from the menu will run that script.\n"
@@ -6380,19 +6367,19 @@ msgstr ""
 "BAUL_SCRIPT_NEXT_PANE_CURRENT_URI: منقسم منظر دریچے کے غیر فعال جھروکے میں "
 "روابط برائے حالیہ مقام"
 
-#: src/file-manager/fm-directory-view.c:6045
+#: src/file-manager/fm-directory-view.c:6140
 #: src/file-manager/fm-tree-view.c:1019
 #, c-format
 msgid "\"%s\" will be moved if you select the Paste command"
 msgstr "اگر آپ نے پیسٹ کمانڈ منتخب کی تو \"%s\" کو منتقل کردیا جائے گا"
 
-#: src/file-manager/fm-directory-view.c:6049
+#: src/file-manager/fm-directory-view.c:6144
 #: src/file-manager/fm-tree-view.c:1025
 #, c-format
 msgid "\"%s\" will be copied if you select the Paste command"
 msgstr "اگر آپ نے پیسٹ کمانڈ منتخب کی تو \"%s\" کاپی کردیا جائے گا"
 
-#: src/file-manager/fm-directory-view.c:6056
+#: src/file-manager/fm-directory-view.c:6151
 #, c-format
 msgid "The %'d selected item will be moved if you select the Paste command"
 msgid_plural ""
@@ -6400,7 +6387,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:6063
+#: src/file-manager/fm-directory-view.c:6158
 #, c-format
 msgid "The %'d selected item will be copied if you select the Paste command"
 msgid_plural ""
@@ -6408,152 +6395,152 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:6249
+#: src/file-manager/fm-directory-view.c:6344
 #: src/file-manager/fm-tree-view.c:1065
 msgid "There is nothing on the clipboard to paste."
 msgstr "کلپ بورڈ میں پیسٹ کرنے کے لیے کچھ نہیں ہے."
 
-#: src/file-manager/fm-directory-view.c:6467
+#: src/file-manager/fm-directory-view.c:6582
 msgid "Unable to unmount location"
 msgstr "مقام ان ماؤنٹ کرنے سے قاصر"
 
-#: src/file-manager/fm-directory-view.c:6488
+#: src/file-manager/fm-directory-view.c:6603
 msgid "Unable to eject location"
 msgstr "مقام نکالنے سے قاصر"
 
-#: src/file-manager/fm-directory-view.c:6503
+#: src/file-manager/fm-directory-view.c:6618
 msgid "Unable to stop drive"
 msgstr "ڈرائیو روکنے سے قاصر"
 
-#: src/file-manager/fm-directory-view.c:7063
+#: src/file-manager/fm-directory-view.c:7178
 #, c-format
 msgid "Connect to Server %s"
 msgstr "سرور %s سے متصل ہوں"
 
-#: src/file-manager/fm-directory-view.c:7075
-#: src/file-manager/fm-directory-view.c:8324
-#: src/file-manager/fm-directory-view.c:8416
-#: src/file-manager/fm-directory-view.c:8526
+#: src/file-manager/fm-directory-view.c:7190
+#: src/file-manager/fm-directory-view.c:8439
+#: src/file-manager/fm-directory-view.c:8531
+#: src/file-manager/fm-directory-view.c:8641
 msgid "_Connect"
 msgstr "_متصل ہوں"
 
-#: src/file-manager/fm-directory-view.c:7089
+#: src/file-manager/fm-directory-view.c:7204
 msgid "Link _name:"
 msgstr "ربط کا _نام:"
 
-#: src/file-manager/fm-directory-view.c:7360
+#: src/file-manager/fm-directory-view.c:7475
 msgid "Create _Document"
 msgstr "_دستاویز بنائیں"
 
-#: src/file-manager/fm-directory-view.c:7361
+#: src/file-manager/fm-directory-view.c:7476
 msgid "Open Wit_h"
 msgstr "کھولیں _بذریعہ"
 
-#: src/file-manager/fm-directory-view.c:7362
+#: src/file-manager/fm-directory-view.c:7477
 msgid "Choose a program with which to open the selected item"
 msgstr "منتخب کردہ عنصر کو کھولنے کے لیے کوئی پروگرام منتخب کریں"
 
-#: src/file-manager/fm-directory-view.c:7364
-#: src/file-manager/fm-directory-view.c:7643
+#: src/file-manager/fm-directory-view.c:7479
+#: src/file-manager/fm-directory-view.c:7758
 #: src/file-manager/fm-tree-view.c:1388
 msgid "_Properties"
 msgstr "_خصوصیات"
 
-#: src/file-manager/fm-directory-view.c:7365
-#: src/file-manager/fm-directory-view.c:9100
+#: src/file-manager/fm-directory-view.c:7480
+#: src/file-manager/fm-directory-view.c:9215
 msgid "View or modify the properties of each selected item"
 msgstr "ہر منتخب کردہ عنصر کی خصوصیات دیکھیں اور ان کی تدوین کریں"
 
-#: src/file-manager/fm-directory-view.c:7372
+#: src/file-manager/fm-directory-view.c:7487
 #: src/file-manager/fm-tree-view.c:1306
 msgid "Create _Folder"
 msgstr "_فولڈر بنائیں"
 
-#: src/file-manager/fm-directory-view.c:7373
+#: src/file-manager/fm-directory-view.c:7488
 msgid "Create a new empty folder inside this folder"
 msgstr "اس فولڈر کے اندر ایک نیا خالی فولڈر بنائیں"
 
-#: src/file-manager/fm-directory-view.c:7375
+#: src/file-manager/fm-directory-view.c:7490
 msgid "No templates installed"
 msgstr "سانچے نصب نہیں ہیں"
 
 #. Translators: this is used to indicate that a file doesn't contain anything
 #. label, accelerator
-#: src/file-manager/fm-directory-view.c:7378
+#: src/file-manager/fm-directory-view.c:7493
 msgid "_Empty File"
 msgstr "_خالی فائل"
 
-#: src/file-manager/fm-directory-view.c:7379
+#: src/file-manager/fm-directory-view.c:7494
 msgid "Create a new empty file inside this folder"
 msgstr "اس فولڈر کے اندر ایک نئی خالی فائل بنائیں"
 
-#: src/file-manager/fm-directory-view.c:7387
+#: src/file-manager/fm-directory-view.c:7502
 msgid "Open the selected item in this window"
 msgstr "منتخب کردہ عنصر اس دریچہ میں کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7394
-#: src/file-manager/fm-directory-view.c:7575
+#: src/file-manager/fm-directory-view.c:7509
+#: src/file-manager/fm-directory-view.c:7690
 msgid "Open in Navigation Window"
 msgstr "ملاحی دریچے میں کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7395
+#: src/file-manager/fm-directory-view.c:7510
 msgid "Open each selected item in a navigation window"
 msgstr "ہر منتخب کردہ عنصر کو نئے دریچے میں کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7399
+#: src/file-manager/fm-directory-view.c:7514
 msgid "Open each selected item in a new tab"
 msgstr "ہر منتخب کردہ عنصر کو نئے ٹیب میں کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7402
-#: src/file-manager/fm-directory-view.c:7584
+#: src/file-manager/fm-directory-view.c:7517
+#: src/file-manager/fm-directory-view.c:7699
 msgid "Open in _Folder Window"
 msgstr "_فولڈر دریچے میں کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7403
+#: src/file-manager/fm-directory-view.c:7518
 msgid "Open each selected item in a folder window"
 msgstr "ہر منتخب کردہ عنصر کو فولڈر دریچے میں کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7406
+#: src/file-manager/fm-directory-view.c:7521
 msgid "Other _Application..."
 msgstr "دیگر ا_طلاقیہ..."
 
-#: src/file-manager/fm-directory-view.c:7407
-#: src/file-manager/fm-directory-view.c:7411
+#: src/file-manager/fm-directory-view.c:7522
+#: src/file-manager/fm-directory-view.c:7526
 msgid "Choose another application with which to open the selected item"
 msgstr "کوئی دیگر اطلاقیہ منتخب کریں جس سے منتخب کردہ عنصر کو کھولا جاسکے"
 
-#: src/file-manager/fm-directory-view.c:7410
+#: src/file-manager/fm-directory-view.c:7525
 msgid "Open With Other _Application..."
 msgstr "دیگر ا_طلاقیے سے کھولیں..."
 
-#: src/file-manager/fm-directory-view.c:7414
+#: src/file-manager/fm-directory-view.c:7529
 msgid "_Open Scripts Folder"
 msgstr "سکرپٹ فولڈر _کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7415
+#: src/file-manager/fm-directory-view.c:7530
 msgid "Show the folder containing the scripts that appear in this menu"
 msgstr "وہ فولڈر کھولیں جس میں اس فہرست میں ظاہر ہونے والا سکرپٹ موجود ہے"
 
-#: src/file-manager/fm-directory-view.c:7423
+#: src/file-manager/fm-directory-view.c:7538
 msgid "Prepare the selected files to be moved with a Paste command"
 msgstr "منتخب کردہ فائلوں کو پیسٹ کمانڈ سے منتقلی کے لیے تیار کریں"
 
-#: src/file-manager/fm-directory-view.c:7427
+#: src/file-manager/fm-directory-view.c:7542
 msgid "Prepare the selected files to be copied with a Paste command"
 msgstr "منتخب کردہ فائلوں کو پیسٹ کمانڈ سے کاپی کے لیے تیار کریں"
 
-#: src/file-manager/fm-directory-view.c:7431
+#: src/file-manager/fm-directory-view.c:7546
 msgid "Move or copy files previously selected by a Cut or Copy command"
 msgstr ""
 "سابقہ منتخب کردہ فائلوں کو کٹ یا کاپی کمانڈ کے ذریعے منتقل یا کاپی کریں"
 
-#: src/file-manager/fm-directory-view.c:7436
-#: src/file-manager/fm-directory-view.c:7597
+#: src/file-manager/fm-directory-view.c:7551
+#: src/file-manager/fm-directory-view.c:7712
 #: src/file-manager/fm-tree-view.c:1335
 msgid "_Paste Into Folder"
 msgstr "فولڈر کے اندر _پیسٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7437
+#: src/file-manager/fm-directory-view.c:7552
 msgid ""
 "Move or copy files previously selected by a Cut or Copy command into the "
 "selected folder"
@@ -6561,205 +6548,205 @@ msgstr ""
 "سابقہ منتخب کردہ فائلوں کو کٹ یا کاپی کمانڈ کے ذریعے منتخب کردہ فولڈر میں "
 "منتقل یا کاپی کریں"
 
-#: src/file-manager/fm-directory-view.c:7439
+#: src/file-manager/fm-directory-view.c:7554
 msgid "Cop_y to"
 msgstr "_کاپی کریں تا"
 
-#: src/file-manager/fm-directory-view.c:7440
+#: src/file-manager/fm-directory-view.c:7555
 msgid "M_ove to"
 msgstr "_منتقل کریں تا"
 
-#: src/file-manager/fm-directory-view.c:7443
+#: src/file-manager/fm-directory-view.c:7558
 msgid "Select all items in this window"
 msgstr "اس دریچے کے تمام عناصر منتخب کریں"
 
-#: src/file-manager/fm-directory-view.c:7446
+#: src/file-manager/fm-directory-view.c:7561
 msgid "Select I_tems Matching..."
 msgstr "لا_حقوں سے انتخاب..."
 
-#: src/file-manager/fm-directory-view.c:7447
+#: src/file-manager/fm-directory-view.c:7562
 msgid "Select items in this window matching a given pattern"
 msgstr "اس دریچے میں فائلیں لاحقوں کے اعتبار سے منتخب کریں"
 
-#: src/file-manager/fm-directory-view.c:7450
+#: src/file-manager/fm-directory-view.c:7565
 msgid "_Invert Selection"
 msgstr "انتخاب -معکوس کریں"
 
-#: src/file-manager/fm-directory-view.c:7451
+#: src/file-manager/fm-directory-view.c:7566
 msgid "Select all and only the items that are not currently selected"
 msgstr "اس وقت غیر منتخب کردہ تمام عناصر منتخب کرین"
 
-#: src/file-manager/fm-directory-view.c:7454
+#: src/file-manager/fm-directory-view.c:7569
 msgid "D_uplicate"
 msgstr "_نقل بنائیں"
 
-#: src/file-manager/fm-directory-view.c:7455
+#: src/file-manager/fm-directory-view.c:7570
 msgid "Duplicate each selected item"
 msgstr "ہر منتخب کردہ عنصر کی نقل بنائیں"
 
-#: src/file-manager/fm-directory-view.c:7458
-#: src/file-manager/fm-directory-view.c:9084
+#: src/file-manager/fm-directory-view.c:7573
+#: src/file-manager/fm-directory-view.c:9199
 msgid "Ma_ke Link"
 msgid_plural "Ma_ke Links"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:7459
+#: src/file-manager/fm-directory-view.c:7574
 msgid "Create a symbolic link for each selected item"
 msgstr "ہر منتخب کردہ عنصر کا علامتی ربط بنائیں"
 
-#: src/file-manager/fm-directory-view.c:7462
+#: src/file-manager/fm-directory-view.c:7577
 msgid "_Rename..."
 msgstr "_نام بدلیں"
 
-#: src/file-manager/fm-directory-view.c:7463
+#: src/file-manager/fm-directory-view.c:7578
 msgid "Rename selected item"
 msgstr "منتخب کردہ عنصر کا نام تبدیل کریں"
 
-#: src/file-manager/fm-directory-view.c:7471
-#: src/file-manager/fm-directory-view.c:9045
+#: src/file-manager/fm-directory-view.c:7586
+#: src/file-manager/fm-directory-view.c:9160
 msgid "Move each selected item to the Trash"
 msgstr "ہر منتخب کردہ عنصر کو ردی میں منتقل کریں"
 
-#: src/file-manager/fm-directory-view.c:7475
+#: src/file-manager/fm-directory-view.c:7590
 msgid "Delete each selected item, without moving to the Trash"
 msgstr "ہر منتخب کردہ عنصر کو بغیر ردی میں منتقل کیے حذف کریں"
 
-#: src/file-manager/fm-directory-view.c:7478
-#: src/file-manager/fm-directory-view.c:7610
+#: src/file-manager/fm-directory-view.c:7593
+#: src/file-manager/fm-directory-view.c:7725
 msgid "_Restore"
 msgstr "_بحال کریں"
 
-#: src/file-manager/fm-directory-view.c:7482
+#: src/file-manager/fm-directory-view.c:7597
 msgid "_Undo"
 msgstr "_منسوخ کریں"
 
-#: src/file-manager/fm-directory-view.c:7483
-#: src/file-manager/fm-directory-view.c:11264
+#: src/file-manager/fm-directory-view.c:7598
+#: src/file-manager/fm-directory-view.c:11379
 msgid "Undo the last action"
 msgstr "آخری عمل کالعدم کریں"
 
-#: src/file-manager/fm-directory-view.c:7486
+#: src/file-manager/fm-directory-view.c:7601
 msgid "_Redo"
 msgstr "ا_عادہ کریں"
 
-#: src/file-manager/fm-directory-view.c:7487
-#: src/file-manager/fm-directory-view.c:11282
+#: src/file-manager/fm-directory-view.c:7602
+#: src/file-manager/fm-directory-view.c:11397
 msgid "Redo the last undone action"
 msgstr "آخری عمل کا اعادہ کریں"
 
-#: src/file-manager/fm-directory-view.c:7497
+#: src/file-manager/fm-directory-view.c:7612
 msgid "Reset View to _Defaults"
 msgstr "منظر _طے شدہ پر لائیں"
 
-#: src/file-manager/fm-directory-view.c:7498
+#: src/file-manager/fm-directory-view.c:7613
 msgid "Reset sorting order and zoom level to match preferences for this view"
 msgstr "ترتیب اور تقارب کا درجہ اس منظر کی ترجیحات پر لائیں"
 
-#: src/file-manager/fm-directory-view.c:7501
+#: src/file-manager/fm-directory-view.c:7616
 msgid "Connect To This Server"
 msgstr "اس سرور سے متصل ہوں"
 
-#: src/file-manager/fm-directory-view.c:7502
+#: src/file-manager/fm-directory-view.c:7617
 msgid "Make a permanent connection to this server"
 msgstr "اس سرور سے مستقل اتصال بنائیں"
 
-#: src/file-manager/fm-directory-view.c:7506
+#: src/file-manager/fm-directory-view.c:7621
 msgid "Mount the selected volume"
 msgstr "منتخب کردہ حُجم کو ماؤنٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7510
+#: src/file-manager/fm-directory-view.c:7625
 msgid "Unmount the selected volume"
 msgstr "منتخب کردہ حُجم کو ان ماؤنٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7514
+#: src/file-manager/fm-directory-view.c:7629
 msgid "Eject the selected volume"
 msgstr "منتخب کردہ حُجم کو نکالیں"
 
-#: src/file-manager/fm-directory-view.c:7518
+#: src/file-manager/fm-directory-view.c:7633
 msgid "Format the selected volume"
 msgstr "منتخب کردہ حُجم کو فارمیٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7522
+#: src/file-manager/fm-directory-view.c:7637
 msgid "Start the selected volume"
 msgstr "منتخب کردہ حُجم کو چلائیں"
 
-#: src/file-manager/fm-directory-view.c:7526
-#: src/file-manager/fm-directory-view.c:8548
+#: src/file-manager/fm-directory-view.c:7641
+#: src/file-manager/fm-directory-view.c:8663
 msgid "Stop the selected volume"
 msgstr "منتخب کردہ حُجم کو روکیں"
 
-#: src/file-manager/fm-directory-view.c:7530
-#: src/file-manager/fm-directory-view.c:7558
-#: src/file-manager/fm-directory-view.c:7639
+#: src/file-manager/fm-directory-view.c:7645
+#: src/file-manager/fm-directory-view.c:7673
+#: src/file-manager/fm-directory-view.c:7754
 msgid "Detect media in the selected drive"
 msgstr "منتخب کردہ ڈرائیو میں میڈیا دریافت کریں"
 
-#: src/file-manager/fm-directory-view.c:7534
+#: src/file-manager/fm-directory-view.c:7649
 msgid "Mount the volume associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ حُجم کو ماؤنٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7538
+#: src/file-manager/fm-directory-view.c:7653
 msgid "Unmount the volume associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ حُجم کو ان ماؤنٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7542
+#: src/file-manager/fm-directory-view.c:7657
 msgid "Eject the volume associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ حُجم کو نکالیں"
 
-#: src/file-manager/fm-directory-view.c:7546
+#: src/file-manager/fm-directory-view.c:7661
 msgid "Format the volume associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ حُجم کو فارمیٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7550
+#: src/file-manager/fm-directory-view.c:7665
 msgid "Start the volume associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ حُجم کو چلائیں"
 
-#: src/file-manager/fm-directory-view.c:7554
+#: src/file-manager/fm-directory-view.c:7669
 msgid "Stop the volume associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ حُجم کو روکیں"
 
-#: src/file-manager/fm-directory-view.c:7561
+#: src/file-manager/fm-directory-view.c:7676
 msgid "Open File and Close window"
 msgstr "فائل کھولیں اور دریچہ بند کریں"
 
-#: src/file-manager/fm-directory-view.c:7565
+#: src/file-manager/fm-directory-view.c:7680
 msgid "Sa_ve Search"
 msgstr "تلاش م_حفوظ کریں"
 
-#: src/file-manager/fm-directory-view.c:7566
+#: src/file-manager/fm-directory-view.c:7681
 msgid "Save the edited search"
 msgstr "تدوین کردہ تلاش محفوظ کریں"
 
-#: src/file-manager/fm-directory-view.c:7569
+#: src/file-manager/fm-directory-view.c:7684
 msgid "Sa_ve Search As..."
 msgstr "تلاش مح_فوظ کریں بنام..."
 
-#: src/file-manager/fm-directory-view.c:7570
+#: src/file-manager/fm-directory-view.c:7685
 msgid "Save the current search as a file"
 msgstr "حالیہ تلاش بطور فائل محفوظ کریں"
 
-#: src/file-manager/fm-directory-view.c:7576
+#: src/file-manager/fm-directory-view.c:7691
 msgid "Open this folder in a navigation window"
 msgstr "یہ فولڈر ملاحی دریچے میں کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7580
+#: src/file-manager/fm-directory-view.c:7695
 msgid "Open this folder in a new tab"
 msgstr "یہ فولڈر نئے ٹیب میں کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7585
+#: src/file-manager/fm-directory-view.c:7700
 msgid "Open this folder in a folder window"
 msgstr "یہ فولڈر، فولڈر دریچے میں کھولیں"
 
-#: src/file-manager/fm-directory-view.c:7590
+#: src/file-manager/fm-directory-view.c:7705
 msgid "Prepare this folder to be moved with a Paste command"
 msgstr "اس فولڈر کو پیسٹ کمانڈ کے ذریعے منتقل ہونے کے لیے تیار کریں"
 
-#: src/file-manager/fm-directory-view.c:7594
+#: src/file-manager/fm-directory-view.c:7709
 msgid "Prepare this folder to be copied with a Paste command"
 msgstr "اس فولڈر کو پیسٹ کمانڈ کے ذریعے کاپی ہونے کے لیے تیار کریں"
 
-#: src/file-manager/fm-directory-view.c:7598
+#: src/file-manager/fm-directory-view.c:7713
 msgid ""
 "Move or copy files previously selected by a Cut or Copy command into this "
 "folder"
@@ -6767,349 +6754,349 @@ msgstr ""
 "سابقہ منتخب کردہ فائلوں کو کٹ یا کاپی کمانڈ کے ذریعے اس فولڈر میں منتقل یا "
 "کاپی کریں"
 
-#: src/file-manager/fm-directory-view.c:7603
+#: src/file-manager/fm-directory-view.c:7718
 msgid "Move this folder to the Trash"
 msgstr "یہ فولڈر ردی میں منتقل کریں"
 
-#: src/file-manager/fm-directory-view.c:7607
+#: src/file-manager/fm-directory-view.c:7722
 msgid "Delete this folder, without moving to the Trash"
 msgstr "یہ فولڈر ردی میں منتقل کیے بغیر حذف کریں"
 
-#: src/file-manager/fm-directory-view.c:7615
+#: src/file-manager/fm-directory-view.c:7730
 msgid "Mount the volume associated with this folder"
 msgstr "اس فولڈر سے متعلقہ حُجم کو ماؤنٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7619
+#: src/file-manager/fm-directory-view.c:7734
 msgid "Unmount the volume associated with this folder"
 msgstr "اس فولڈر سے متعلقہ حُجم کو ان ماؤنٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7623
+#: src/file-manager/fm-directory-view.c:7738
 msgid "Eject the volume associated with this folder"
 msgstr "اس فولڈر سے متعلقہ حُجم کو نکالیں"
 
-#: src/file-manager/fm-directory-view.c:7627
+#: src/file-manager/fm-directory-view.c:7742
 msgid "Format the volume associated with this folder"
 msgstr "اس فولڈر سے متعلقہ حُجم کو فارمیٹ کریں"
 
-#: src/file-manager/fm-directory-view.c:7631
+#: src/file-manager/fm-directory-view.c:7746
 msgid "Start the volume associated with this folder"
 msgstr "اس فولڈر سے متعلقہ حُجم کو چلائیں"
 
-#: src/file-manager/fm-directory-view.c:7635
+#: src/file-manager/fm-directory-view.c:7750
 msgid "Stop the volume associated with this folder"
 msgstr "اس فولڈر سے متعلقہ حُجم کو روکیں"
 
-#: src/file-manager/fm-directory-view.c:7644
+#: src/file-manager/fm-directory-view.c:7759
 msgid "View or modify the properties of this folder"
 msgstr "اس فولڈر کی خصوصیات دیکھیں یا مدون کریں"
 
-#: src/file-manager/fm-directory-view.c:7647
-#: src/file-manager/fm-directory-view.c:7650
+#: src/file-manager/fm-directory-view.c:7762
+#: src/file-manager/fm-directory-view.c:7765
 msgid "_Other pane"
 msgstr "_دوسرا جھروکا"
 
-#: src/file-manager/fm-directory-view.c:7648
+#: src/file-manager/fm-directory-view.c:7763
 msgid "Copy the current selection to the other pane in the window"
 msgstr "انتخاب اس دریچے کے دوسرے جھروکے میں کاپی کریں"
 
-#: src/file-manager/fm-directory-view.c:7651
+#: src/file-manager/fm-directory-view.c:7766
 msgid "Move the current selection to the other pane in the window"
 msgstr "انتخاب اس دریچے کے دوسرے جھروکے میں منتقل کریں"
 
-#: src/file-manager/fm-directory-view.c:7655
+#: src/file-manager/fm-directory-view.c:7770
 msgid "Copy the current selection to the home folder"
 msgstr "حالیہ انتخاب گھر کے فولڈر میں کاپی کریں"
 
-#: src/file-manager/fm-directory-view.c:7659
+#: src/file-manager/fm-directory-view.c:7774
 msgid "Move the current selection to the home folder"
 msgstr "حالیہ انتخاب گھر کے فولڈر میں منتقل کریں"
 
-#: src/file-manager/fm-directory-view.c:7663
+#: src/file-manager/fm-directory-view.c:7778
 msgid "Copy the current selection to the desktop"
 msgstr "حالیہ انتخاب ڈیسک ٹاپ پر کاپی کریں"
 
-#: src/file-manager/fm-directory-view.c:7667
+#: src/file-manager/fm-directory-view.c:7782
 msgid "Move the current selection to the desktop"
 msgstr "حالیہ انتخاب ڈیسک ٹاپ پر منتقل کریں"
 
 #. Translators: %s is a directory
-#: src/file-manager/fm-directory-view.c:7753
+#: src/file-manager/fm-directory-view.c:7868
 #, c-format
 msgid "Run or manage scripts from %s"
 msgstr "سکرپٹ چلائیں یا ان کی ادارت کریں از %s"
 
-#: src/file-manager/fm-directory-view.c:7755
+#: src/file-manager/fm-directory-view.c:7870
 msgid "_Scripts"
 msgstr "_سکرپٹس"
 
-#: src/file-manager/fm-directory-view.c:8164
+#: src/file-manager/fm-directory-view.c:8279
 #, c-format
 msgid "Move the open folder out of the trash to \"%s\""
 msgstr "کھلے فولڈر کو ردی سے باہر منتقل کریں تا \"%s\""
 
-#: src/file-manager/fm-directory-view.c:8167
+#: src/file-manager/fm-directory-view.c:8282
 #, c-format
 msgid "Move the selected folder out of the trash to \"%s\""
 msgid_plural "Move the selected folders out of the trash to \"%s\""
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:8171
+#: src/file-manager/fm-directory-view.c:8286
 msgid "Move the selected folder out of the trash"
 msgid_plural "Move the selected folders out of the trash"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:8177
+#: src/file-manager/fm-directory-view.c:8292
 #, c-format
 msgid "Move the selected file out of the trash to \"%s\""
 msgid_plural "Move the selected files out of the trash to \"%s\""
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:8181
+#: src/file-manager/fm-directory-view.c:8296
 msgid "Move the selected file out of the trash"
 msgid_plural "Move the selected files out of the trash"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:8187
+#: src/file-manager/fm-directory-view.c:8302
 #, c-format
 msgid "Move the selected item out of the trash to \"%s\""
 msgid_plural "Move the selected items out of the trash to \"%s\""
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:8191
+#: src/file-manager/fm-directory-view.c:8306
 msgid "Move the selected item out of the trash"
 msgid_plural "Move the selected items out of the trash"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:8317
-#: src/file-manager/fm-directory-view.c:8321
-#: src/file-manager/fm-directory-view.c:8519
-#: src/file-manager/fm-directory-view.c:8523
+#: src/file-manager/fm-directory-view.c:8432
+#: src/file-manager/fm-directory-view.c:8436
+#: src/file-manager/fm-directory-view.c:8634
+#: src/file-manager/fm-directory-view.c:8638
 msgid "Start the selected drive"
 msgstr "منتخب کردہ ڈرائیو چلائیں"
 
-#: src/file-manager/fm-directory-view.c:8325
-#: src/file-manager/fm-directory-view.c:8527
+#: src/file-manager/fm-directory-view.c:8440
+#: src/file-manager/fm-directory-view.c:8642
 msgid "Connect to the selected drive"
 msgstr "منتخب کردہ ڈرائیو سے متصل ہوں"
 
-#: src/file-manager/fm-directory-view.c:8328
-#: src/file-manager/fm-directory-view.c:8420
-#: src/file-manager/fm-directory-view.c:8530
+#: src/file-manager/fm-directory-view.c:8443
+#: src/file-manager/fm-directory-view.c:8535
+#: src/file-manager/fm-directory-view.c:8645
 msgid "_Start Multi-disk Drive"
 msgstr "متعدد ڈسک-ڈرائیو _چلائیں"
 
-#: src/file-manager/fm-directory-view.c:8329
-#: src/file-manager/fm-directory-view.c:8531
+#: src/file-manager/fm-directory-view.c:8444
+#: src/file-manager/fm-directory-view.c:8646
 msgid "Start the selected multi-disk drive"
 msgstr "منتخب کردہ متعدد-ڈسک ڈرائیو چلائیں"
 
-#: src/file-manager/fm-directory-view.c:8332
+#: src/file-manager/fm-directory-view.c:8447
 msgid "U_nlock Drive"
 msgstr "ڈرائیو غیر _مقفل کریں"
 
-#: src/file-manager/fm-directory-view.c:8333
-#: src/file-manager/fm-directory-view.c:8535
+#: src/file-manager/fm-directory-view.c:8448
+#: src/file-manager/fm-directory-view.c:8650
 msgid "Unlock the selected drive"
 msgstr "منتخب کردہ ڈرائیو غیر مقفل کریں"
 
-#: src/file-manager/fm-directory-view.c:8346
+#: src/file-manager/fm-directory-view.c:8461
 msgid "Stop the selected drive"
 msgstr "منتخب کردہ ڈرائیو روکیں"
 
-#: src/file-manager/fm-directory-view.c:8350
-#: src/file-manager/fm-directory-view.c:8552
+#: src/file-manager/fm-directory-view.c:8465
+#: src/file-manager/fm-directory-view.c:8667
 msgid "Safely remove the selected drive"
 msgstr "منتخب کردہ ڈرائیو محفوظ طریقے سے نکالیں"
 
-#: src/file-manager/fm-directory-view.c:8353
-#: src/file-manager/fm-directory-view.c:8445
-#: src/file-manager/fm-directory-view.c:8555
+#: src/file-manager/fm-directory-view.c:8468
+#: src/file-manager/fm-directory-view.c:8560
+#: src/file-manager/fm-directory-view.c:8670
 msgid "_Disconnect"
 msgstr "اتصال من_طع کریں"
 
-#: src/file-manager/fm-directory-view.c:8354
-#: src/file-manager/fm-directory-view.c:8556
+#: src/file-manager/fm-directory-view.c:8469
+#: src/file-manager/fm-directory-view.c:8671
 msgid "Disconnect the selected drive"
 msgstr "منتخب کردہ ڈرائیو غیر متصل کریں"
 
-#: src/file-manager/fm-directory-view.c:8357
-#: src/file-manager/fm-directory-view.c:8449
-#: src/file-manager/fm-directory-view.c:8559
+#: src/file-manager/fm-directory-view.c:8472
+#: src/file-manager/fm-directory-view.c:8564
+#: src/file-manager/fm-directory-view.c:8674
 msgid "_Stop Multi-disk Drive"
 msgstr "متعدد-ڈسک ڈرائیو ر_وکیں"
 
-#: src/file-manager/fm-directory-view.c:8358
-#: src/file-manager/fm-directory-view.c:8560
+#: src/file-manager/fm-directory-view.c:8473
+#: src/file-manager/fm-directory-view.c:8675
 msgid "Stop the selected multi-disk drive"
 msgstr "منتخب کردہ متعدد-ڈسک ڈرائیو روکیں"
 
-#: src/file-manager/fm-directory-view.c:8362
-#: src/file-manager/fm-directory-view.c:8564
+#: src/file-manager/fm-directory-view.c:8477
+#: src/file-manager/fm-directory-view.c:8679
 msgid "Lock the selected drive"
 msgstr "منتخب کردہ ڈرائیو مقفل کریں"
 
-#: src/file-manager/fm-directory-view.c:8409
-#: src/file-manager/fm-directory-view.c:8413
+#: src/file-manager/fm-directory-view.c:8524
+#: src/file-manager/fm-directory-view.c:8528
 msgid "Start the drive associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ ڈرائیو چلائیں"
 
-#: src/file-manager/fm-directory-view.c:8417
+#: src/file-manager/fm-directory-view.c:8532
 msgid "Connect to the drive associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ ڈرائیو متصل کریں"
 
-#: src/file-manager/fm-directory-view.c:8421
+#: src/file-manager/fm-directory-view.c:8536
 msgid "Start the multi-disk drive associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ متعدد-ڈسک ڈرائیو چلائیں"
 
-#: src/file-manager/fm-directory-view.c:8425
+#: src/file-manager/fm-directory-view.c:8540
 msgid "Unlock the drive associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ ڈرائیو غیر مقفل کریں"
 
-#: src/file-manager/fm-directory-view.c:8438
+#: src/file-manager/fm-directory-view.c:8553
 msgid "_Stop the drive associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ ڈرائیو _روکیں"
 
-#: src/file-manager/fm-directory-view.c:8442
+#: src/file-manager/fm-directory-view.c:8557
 msgid "Safely remove the drive associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ ڈرائیو محفوظ طور پر نکالیں"
 
-#: src/file-manager/fm-directory-view.c:8446
+#: src/file-manager/fm-directory-view.c:8561
 msgid "Disconnect the drive associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ ڈرائیو غیر متصل کریں"
 
-#: src/file-manager/fm-directory-view.c:8450
+#: src/file-manager/fm-directory-view.c:8565
 msgid "Stop the multi-disk drive associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ متعدد-ڈسک ڈرائیو روکیں"
 
-#: src/file-manager/fm-directory-view.c:8454
+#: src/file-manager/fm-directory-view.c:8569
 msgid "Lock the drive associated with the open folder"
 msgstr "کھلے فولڈر سے متعلقہ ڈرائیو مقفل کریں"
 
-#: src/file-manager/fm-directory-view.c:8635
-#: src/file-manager/fm-directory-view.c:8960
+#: src/file-manager/fm-directory-view.c:8750
+#: src/file-manager/fm-directory-view.c:9075
 msgid "Browse in New _Window"
 msgstr "نئے _دریچے میں دیکھیں"
 
-#: src/file-manager/fm-directory-view.c:8641
-#: src/file-manager/fm-directory-view.c:8970
+#: src/file-manager/fm-directory-view.c:8756
+#: src/file-manager/fm-directory-view.c:9085
 msgid "_Browse Folder"
 msgid_plural "_Browse Folders"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:8658
-#: src/file-manager/fm-directory-view.c:8999
+#: src/file-manager/fm-directory-view.c:8773
+#: src/file-manager/fm-directory-view.c:9114
 msgid "Browse in New _Tab"
 msgstr "نئے _ٹیب میں دیکھیں"
 
-#: src/file-manager/fm-directory-view.c:8707
-#: src/file-manager/fm-directory-view.c:9040
+#: src/file-manager/fm-directory-view.c:8822
+#: src/file-manager/fm-directory-view.c:9155
 msgid "_Delete Permanently"
 msgstr "ہمیشہ کے لیے _حذف کریں"
 
-#: src/file-manager/fm-directory-view.c:8708
+#: src/file-manager/fm-directory-view.c:8823
 msgid "Delete the open folder permanently"
 msgstr "کھلا فولڈر ہمیشہ کے لیے حذف کریں"
 
-#: src/file-manager/fm-directory-view.c:8712
+#: src/file-manager/fm-directory-view.c:8827
 msgid "Move the open folder to the Trash"
 msgstr "کھلا فولڈر ردی میں منتقل کریں"
 
-#: src/file-manager/fm-directory-view.c:8900
+#: src/file-manager/fm-directory-view.c:9015
 #, c-format
 msgid "_Open With %s"
 msgstr "_کھولیں بذریعہ %s"
 
-#: src/file-manager/fm-directory-view.c:8953
+#: src/file-manager/fm-directory-view.c:9068
 #, c-format
 msgid "Open in %'d New _Window"
 msgid_plural "Open in %'d New _Windows"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:8962
+#: src/file-manager/fm-directory-view.c:9077
 #, c-format
 msgid "Browse in %'d New _Window"
 msgid_plural "Browse in %'d New _Windows"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:8992
+#: src/file-manager/fm-directory-view.c:9107
 #, c-format
 msgid "Open in %'d New _Tab"
 msgid_plural "Open in %'d New _Tabs"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:9001
+#: src/file-manager/fm-directory-view.c:9116
 #, c-format
 msgid "Browse in %'d New _Tab"
 msgid_plural "Browse in %'d New _Tabs"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/file-manager/fm-directory-view.c:9041
+#: src/file-manager/fm-directory-view.c:9156
 msgid "Delete all selected items permanently"
 msgstr "تمام منتخب کردہ عناصر مستقل طور پر حذف کردیں"
 
-#: src/file-manager/fm-directory-view.c:9098
+#: src/file-manager/fm-directory-view.c:9213
 msgid "View or modify the properties of the open folder"
 msgstr "کھلے فولڈر کی خصوصیات دیکھیں اور انہیں مدون کریں"
 
-#: src/file-manager/fm-directory-view.c:10400
+#: src/file-manager/fm-directory-view.c:10515
 msgid "Download location?"
 msgstr "ڈاؤنلوڈ مقام؟"
 
-#: src/file-manager/fm-directory-view.c:10403
+#: src/file-manager/fm-directory-view.c:10518
 msgid "You can download it or make a link to it."
 msgstr "آپ اسے ڈاؤنلوڈ کر سکتے ہیں یا اس تک ایک ربط بنا سکتے ہیں."
 
-#: src/file-manager/fm-directory-view.c:10406
+#: src/file-manager/fm-directory-view.c:10521
 msgid "Make a _Link"
 msgstr "_ربط بنائیں"
 
-#: src/file-manager/fm-directory-view.c:10413
+#: src/file-manager/fm-directory-view.c:10528
 msgid "_Download"
 msgstr "_اتاریں"
 
-#: src/file-manager/fm-directory-view.c:10570
-#: src/file-manager/fm-directory-view.c:10629
-#: src/file-manager/fm-directory-view.c:10742
+#: src/file-manager/fm-directory-view.c:10685
+#: src/file-manager/fm-directory-view.c:10744
+#: src/file-manager/fm-directory-view.c:10857
 msgid "Drag and drop is not supported."
 msgstr "گھسیٹنے اور چھوڑنے کی معاونت نہیں ہے."
 
-#: src/file-manager/fm-directory-view.c:10571
+#: src/file-manager/fm-directory-view.c:10686
 msgid "Drag and drop is only supported on local file systems."
 msgstr "گھسیٹنے اور چھوڑنے کی معاونت فقط مقامی فائل نظام میں ہے."
 
-#: src/file-manager/fm-directory-view.c:10630
-#: src/file-manager/fm-directory-view.c:10743
+#: src/file-manager/fm-directory-view.c:10745
+#: src/file-manager/fm-directory-view.c:10858
 msgid "An invalid drag type was used."
 msgstr "گھسیٹنے کی ناموزوں نوعیت استعمال کی گئی تھی."
 
 #. Translators: This is the filename used for when you dnd text to a directory
-#: src/file-manager/fm-directory-view.c:10820
+#: src/file-manager/fm-directory-view.c:10935
 msgid "dropped text.txt"
 msgstr "چھوڑی گئی text.txt"
 
 #. Translators: This is the filename used for when you dnd raw
 #. * data to a directory, if the source didn't supply a name.
 #.
-#: src/file-manager/fm-directory-view.c:10866
+#: src/file-manager/fm-directory-view.c:10981
 msgid "dropped data"
 msgstr "چھوڑا گیا ڈیٹا"
 
-#: src/file-manager/fm-directory-view.c:11263
+#: src/file-manager/fm-directory-view.c:11378
 msgid "Undo"
 msgstr "کالعدم کریں"
 
-#: src/file-manager/fm-directory-view.c:11281
+#: src/file-manager/fm-directory-view.c:11396
 msgid "Redo"
 msgstr "اعادہ کریں"
 
@@ -7242,212 +7229,212 @@ msgstr "اجازے تبدیل نہیں ہوسکتے."
 msgid "Renaming \"%s\" to \"%s\"."
 msgstr "نام بدلا جارہا ہے \"%s\" سے تا \"%s\"."
 
-#: src/file-manager/fm-icon-view.c:130
+#: src/file-manager/fm-icon-view.c:133
 msgid "by _Name"
 msgstr "_نام سے"
 
-#: src/file-manager/fm-icon-view.c:131 src/file-manager/fm-icon-view.c:1752
+#: src/file-manager/fm-icon-view.c:134 src/file-manager/fm-icon-view.c:1755
 msgid "Keep icons sorted by name in rows"
 msgstr "آئکنز کو نام سے صفوں میں مرتب رکھیں"
 
-#: src/file-manager/fm-icon-view.c:137
+#: src/file-manager/fm-icon-view.c:140
 msgid "by _Size"
 msgstr "_حجم سے"
 
-#: src/file-manager/fm-icon-view.c:138 src/file-manager/fm-icon-view.c:1758
+#: src/file-manager/fm-icon-view.c:141 src/file-manager/fm-icon-view.c:1761
 msgid "Keep icons sorted by size in rows"
 msgstr "آئکنز کو حجم سے صفوں میں مرتب رکھیں"
 
-#: src/file-manager/fm-icon-view.c:144
+#: src/file-manager/fm-icon-view.c:147
 msgid "by S_ize on Disk"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:145 src/file-manager/fm-icon-view.c:1764
+#: src/file-manager/fm-icon-view.c:148 src/file-manager/fm-icon-view.c:1767
 msgid "Keep icons sorted by disk usage in rows"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:151
+#: src/file-manager/fm-icon-view.c:154
 msgid "by _Type"
 msgstr "نو_عیت سے"
 
-#: src/file-manager/fm-icon-view.c:152 src/file-manager/fm-icon-view.c:1770
+#: src/file-manager/fm-icon-view.c:155 src/file-manager/fm-icon-view.c:1773
 msgid "Keep icons sorted by type in rows"
 msgstr "آئکنز کو نوعیت سے صفوں میں مرتب رکھیں"
 
-#: src/file-manager/fm-icon-view.c:158
+#: src/file-manager/fm-icon-view.c:161
 msgid "by Modification _Date"
 msgstr "تاری_خِ تبدیلی سے"
 
-#: src/file-manager/fm-icon-view.c:159 src/file-manager/fm-icon-view.c:1776
+#: src/file-manager/fm-icon-view.c:162 src/file-manager/fm-icon-view.c:1779
 msgid "Keep icons sorted by modification date in rows"
 msgstr "آئکنز کو تاریخِ تبدیلی سے صفوں میں مرتب رکھیں"
 
-#: src/file-manager/fm-icon-view.c:165
+#: src/file-manager/fm-icon-view.c:168
 msgid "by _Emblems"
 msgstr "_علامتوں سے"
 
-#: src/file-manager/fm-icon-view.c:166 src/file-manager/fm-icon-view.c:1782
+#: src/file-manager/fm-icon-view.c:169 src/file-manager/fm-icon-view.c:1785
 msgid "Keep icons sorted by emblems in rows"
 msgstr "آئکنز کو علامتوں سے صفوں میں مرتب رکھیں"
 
-#: src/file-manager/fm-icon-view.c:172
+#: src/file-manager/fm-icon-view.c:175
 msgid "by T_rash Time"
 msgstr "_ردی کے وقت سے"
 
-#: src/file-manager/fm-icon-view.c:173 src/file-manager/fm-icon-view.c:1788
+#: src/file-manager/fm-icon-view.c:176 src/file-manager/fm-icon-view.c:1791
 msgid "Keep icons sorted by trash time in rows"
 msgstr "آئکنز کو ردی کےوقت سے صفوں میں مرتب رکھیں"
 
-#: src/file-manager/fm-icon-view.c:179
+#: src/file-manager/fm-icon-view.c:182
 msgid "by E_xtension"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:180
+#: src/file-manager/fm-icon-view.c:183
 msgid "Keep icons sorted by reversed extension segments in rows"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:791
+#: src/file-manager/fm-icon-view.c:794
 msgid "_Organize Desktop by Name"
 msgstr "ڈیسک ٹاپ کو نام سے _منظم کریں"
 
-#: src/file-manager/fm-icon-view.c:1701
+#: src/file-manager/fm-icon-view.c:1704
 msgid "Arran_ge Items"
 msgstr "عناصر کو ت_رتیب دیں"
 
-#: src/file-manager/fm-icon-view.c:1703
+#: src/file-manager/fm-icon-view.c:1706
 msgid "Resize Icon..."
 msgstr "آئن کا حجم بدلیں..."
 
-#: src/file-manager/fm-icon-view.c:1704
+#: src/file-manager/fm-icon-view.c:1707
 msgid "Make the selected icon resizable"
 msgstr "منتخب کردہ آئکن لچک پذیر بنائیں"
 
-#: src/file-manager/fm-icon-view.c:1708 src/file-manager/fm-icon-view.c:1922
+#: src/file-manager/fm-icon-view.c:1711 src/file-manager/fm-icon-view.c:1925
 msgid "Restore Icons' Original Si_zes"
 msgstr "آئکن کا اصل ح_جم بحال کریں"
 
-#: src/file-manager/fm-icon-view.c:1709
+#: src/file-manager/fm-icon-view.c:1712
 msgid "Restore each selected icon to its original size"
 msgstr "ہر منتخب کردہ آئکن کا اصل حجم بحال کریں"
 
-#: src/file-manager/fm-icon-view.c:1713
+#: src/file-manager/fm-icon-view.c:1716
 msgid "_Organize by Name"
 msgstr "_نام سے منظم کریں"
 
-#: src/file-manager/fm-icon-view.c:1714
+#: src/file-manager/fm-icon-view.c:1717
 msgid "Reposition icons to better fit in the window and avoid overlapping"
 msgstr ""
 "آئکنز دوبارہ حالت دین تاکہ دریچے میں بہتر طور پر فٹ ہوسکیں اور اوور لیپنگ سے "
 "گریز کیا جاسکے"
 
-#: src/file-manager/fm-icon-view.c:1722
+#: src/file-manager/fm-icon-view.c:1725
 msgid "Compact _Layout"
 msgstr "چُست _خاکہ"
 
-#: src/file-manager/fm-icon-view.c:1723
+#: src/file-manager/fm-icon-view.c:1726
 msgid "Toggle using a tighter layout scheme"
 msgstr "چُست خاکہ استعمال کریں"
 
-#: src/file-manager/fm-icon-view.c:1728
+#: src/file-manager/fm-icon-view.c:1731
 msgid "Re_versed Order"
 msgstr "_عکسی ترتیب"
 
-#: src/file-manager/fm-icon-view.c:1729
+#: src/file-manager/fm-icon-view.c:1732
 msgid "Display icons in the opposite order"
 msgstr "آئکن متضاد ترتیب میں دکھاتا ہے"
 
-#: src/file-manager/fm-icon-view.c:1734
+#: src/file-manager/fm-icon-view.c:1737
 msgid "_Keep Aligned"
 msgstr "سیدھ میں _رکھیں"
 
-#: src/file-manager/fm-icon-view.c:1735
+#: src/file-manager/fm-icon-view.c:1738
 msgid "Keep icons lined up on a grid"
 msgstr "آئکن صف بند اور مرتب رکھیں"
 
-#: src/file-manager/fm-icon-view.c:1745
+#: src/file-manager/fm-icon-view.c:1748
 msgid "_Manually"
 msgstr "_دستی"
 
-#: src/file-manager/fm-icon-view.c:1746
+#: src/file-manager/fm-icon-view.c:1749
 msgid "Leave icons wherever they are dropped"
 msgstr "آئکن وہیں رہنے دیں جہاں انہیں چھوڑا جائے"
 
-#: src/file-manager/fm-icon-view.c:1751
+#: src/file-manager/fm-icon-view.c:1754
 msgid "By _Name"
 msgstr "_نام سے"
 
-#: src/file-manager/fm-icon-view.c:1757
+#: src/file-manager/fm-icon-view.c:1760
 msgid "By _Size"
 msgstr "_حجم سے"
 
-#: src/file-manager/fm-icon-view.c:1763
+#: src/file-manager/fm-icon-view.c:1766
 msgid "By S_ize on Disk"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:1769
+#: src/file-manager/fm-icon-view.c:1772
 msgid "By _Type"
 msgstr "_نوعیت سے"
 
-#: src/file-manager/fm-icon-view.c:1775
+#: src/file-manager/fm-icon-view.c:1778
 msgid "By Modification _Date"
 msgstr "تبدیلی کی _تاریخ سے"
 
-#: src/file-manager/fm-icon-view.c:1781
+#: src/file-manager/fm-icon-view.c:1784
 msgid "By _Emblems"
 msgstr "_علامتوں سے"
 
-#: src/file-manager/fm-icon-view.c:1787
+#: src/file-manager/fm-icon-view.c:1790
 msgid "By T_rash Time"
 msgstr "ر_دی کے وقت سے"
 
-#: src/file-manager/fm-icon-view.c:1793
+#: src/file-manager/fm-icon-view.c:1796
 msgid "By E_xtension"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:1794
+#: src/file-manager/fm-icon-view.c:1797
 msgid "Keep icons sorted by reverse extension segments in rows"
 msgstr ""
 
-#: src/file-manager/fm-icon-view.c:1923
+#: src/file-manager/fm-icon-view.c:1926
 msgid "Restore Icon's Original Si_ze"
 msgstr "آئکن کا اصل _حجم بحال کریں"
 
-#: src/file-manager/fm-icon-view.c:2405
+#: src/file-manager/fm-icon-view.c:2408
 #, c-format
 msgid "pointing at \"%s\""
 msgstr "ارتکاز بر \"%s\""
 
 #. Translators: this is used in the view menu
-#: src/file-manager/fm-icon-view.c:3445
+#: src/file-manager/fm-icon-view.c:3540
 msgid "_Icons"
 msgstr "_آئکنز"
 
-#: src/file-manager/fm-icon-view.c:3446
+#: src/file-manager/fm-icon-view.c:3541
 msgid "The icon view encountered an error."
 msgstr "آئکن منظر کو غلطی درپیش ہوئی."
 
-#: src/file-manager/fm-icon-view.c:3447
+#: src/file-manager/fm-icon-view.c:3542
 msgid "The icon view encountered an error while starting up."
 msgstr "چلتے وقت آئکن منظر کو غلطی درپیش ہوئی."
 
-#: src/file-manager/fm-icon-view.c:3448
+#: src/file-manager/fm-icon-view.c:3543
 msgid "Display this location with the icon view."
 msgstr "یہ مقام آئکن منظر میں دکھائیں."
 
 #. Translators: this is used in the view menu
-#: src/file-manager/fm-icon-view.c:3460
+#: src/file-manager/fm-icon-view.c:3555
 msgid "_Compact"
 msgstr "_چُست"
 
-#: src/file-manager/fm-icon-view.c:3461
+#: src/file-manager/fm-icon-view.c:3556
 msgid "The compact view encountered an error."
 msgstr "چُست منظر کو غلطی درپیش ہے."
 
-#: src/file-manager/fm-icon-view.c:3462
+#: src/file-manager/fm-icon-view.c:3557
 msgid "The compact view encountered an error while starting up."
 msgstr "چلتے وقت چُست منظر کو کوئی غلطی درپیش ہوئی ہے."
 
-#: src/file-manager/fm-icon-view.c:3463
+#: src/file-manager/fm-icon-view.c:3558
 msgid "Display this location with the compact view."
 msgstr "یہ مقام چُست منظر میں دکھائیں"
 
@@ -7455,37 +7442,37 @@ msgstr "یہ مقام چُست منظر میں دکھائیں"
 msgid "(Empty)"
 msgstr "(خالی)"
 
-#: src/file-manager/fm-list-view.c:2599
+#: src/file-manager/fm-list-view.c:2733
 #, c-format
 msgid "%s Visible Columns"
 msgstr "%s ظاہر کالم"
 
-#: src/file-manager/fm-list-view.c:2623
+#: src/file-manager/fm-list-view.c:2757
 msgid "Choose the order of information to appear in this folder:"
 msgstr "اس فولڈر میں نظر آنے کے لیے معلومات کی ترتیب منتخب کریں:"
 
-#: src/file-manager/fm-list-view.c:2677
+#: src/file-manager/fm-list-view.c:2811
 msgid "Visible _Columns..."
 msgstr "ظاہر _کالم..."
 
-#: src/file-manager/fm-list-view.c:2678
+#: src/file-manager/fm-list-view.c:2812
 msgid "Select the columns visible in this folder"
 msgstr "اس فولڈر میں ظاہر کالم منتخب کریں"
 
 #. Translators: this is used in the view menu
-#: src/file-manager/fm-list-view.c:3539
+#: src/file-manager/fm-list-view.c:3673
 msgid "_List"
 msgstr "_فہرست"
 
-#: src/file-manager/fm-list-view.c:3540
+#: src/file-manager/fm-list-view.c:3674
 msgid "The list view encountered an error."
 msgstr "فہرست منظر کو غلطی درپیش ہوئی."
 
-#: src/file-manager/fm-list-view.c:3541
+#: src/file-manager/fm-list-view.c:3675
 msgid "The list view encountered an error while starting up."
 msgstr "چلتے وقت فہرست منظر کو غلطی درپیش ہوئی"
 
-#: src/file-manager/fm-list-view.c:3542
+#: src/file-manager/fm-list-view.c:3676
 msgid "Display this location with the list view."
 msgstr "یہ مقام فہرست منظر میں دکھائیں."
 
