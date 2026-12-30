@@ -1,3 +1,45 @@
+### baul 2.3.0
+
+  * Search:
+    - Results update in real time as matching files appear or change on
+      disk, and stay in sync with filesystem events.
+    - Result tooltips show the path, relative to the search location.
+    - Searches remember the view used (list or icons).
+  * Interactive search (type-ahead):
+    - F2 while the interactive search is open closes the popup and starts
+      renaming the selected item, in both icon and list views,
+      pre-selecting the same name part as a normal rename.
+    - The popup is non-modal, stays inside the monitor workarea and
+      dismisses on focus-out.
+    - New keys: Ctrl+F10 opens the background menu, Ctrl+Tab moves the
+      focus out, Shift+Return closes. Fixed key handling and an event
+      leak while searching.
+  * Back/Forward history:
+    - History is capped at 100 entries (FIFO). Fixed chain corruption on
+      same-location jumps and swapped lists when going forward.
+    - Folders that no longer exist stay visible in the menus; menus are
+      rebuilt on every show; path bar clicks count as new navigations.
+  * File operations and progress window:
+    - Local and cross-device moves stream the data, so the reported
+      transfer rate is real; the ETA is not computed from a zero rate.
+    - Only one free-space warning per destination; in-flight operations
+      are accounted; the other operations are cancelled while a warning
+      is open.
+    - The progress window re-centers on size changes (new setting
+      "auto-center-progress-window"), caps at 85% of the monitor height
+      and scrolls long operation lists.
+    - Operation dialogs are transient for the window group.
+    - Removed the pause and queue system inherited from caja.
+  * Undo:
+    - Undo lists rebuild in linear time, and emptied-trash actions are
+      cleaned without per-key allocations; fixed leaks.
+  * Miscellaneous:
+    - Avoid ghost entries from stale file info
+    - Bookmark menu fixes (leak, NULL return)
+    - Code cleanups
+    - ci: some improvements
+  * Update translations
+
 ### baul 2.2.0
 
   * port from GdkPixbuf to CdkPixbuf
